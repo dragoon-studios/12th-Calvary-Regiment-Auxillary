@@ -1,0 +1,27 @@
+class GVEST(light): TKE_GenVest1{
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] URF Light Vest";
+    class ItemInfo: ItemInfo{
+        LIGHT_VEST_PROTECTION;
+    };
+};
+class GVEST(medium): OPTRE_Ins_URF_Armor1{
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] URF Medium Vest";
+    class ItemInfo: ItemInfo{
+        MEDIUM_VEST_PROTECTION;
+    };
+};
+class GVEST(heavy): TCP_V_M43A_GungnirL_1_Base{
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] URF Heavy Vest";
+    class ItemInfo: ItemInfo{
+        HEAVY_VEST_PROTECTION;
+    };
+};
