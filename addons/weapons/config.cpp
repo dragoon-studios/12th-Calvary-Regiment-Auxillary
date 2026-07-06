@@ -11,7 +11,7 @@ class CfgPatches {
             ITEM_LIST
         };
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {QE_ADDON(common)};
+        requiredAddons[] = {};
         author = AUTHOR;
         authors[] = {""};
         url = ECSTRING(main,URL);

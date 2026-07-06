@@ -1,0 +1,2 @@
+PREP(SelectCamo);
+PREP(canSelectCamo);
