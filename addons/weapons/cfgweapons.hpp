@@ -1,7 +1,5 @@
 class CfgWeapons
 {
-	class LinkedItems;
-	class LinkedItemsAcc;
 	class CTGCY_M45T_BLANK;
 	class TCP_launch_M319;
 	class TCP_hgun_Pistol_FlareGun;
@@ -11,7 +9,6 @@ class CfgWeapons
 	class TCP_srifle_SRS99;
 	class DMNS_M380_30mm_autocannon;
 	class DMNS_M247H_Coax;
-	//WIP Weapons
 	class TCP_srifle_M392;
 	class TCP_arifle_M6J;
 	class TCP_SMG_M7;
@@ -60,7 +57,7 @@ class CfgWeapons
 		displayName="[12th] M295 SPR 9.5mm";
 		baseWeapon=QGVAR(M295);
 		handAnim[] = {"OFP2_ManSkeleton","\OPTRE_Weapons\BR\data\anim\bmr_handanim.rtm","Spartan_ManSkeleton","\OPTRE_MJOLNIR\data\anims\OPTRE_anims\Weapons\bmr_handanim_Spartan.rtm"};
-		model = "\OPTRE_Weapons\BR\BMR";
+		model = "\OPTRE_Weapons\BR\BMR.p3d";
 		reloadAction = "GestureReloadBR55";
 		hiddenSelections[] = {"camo"};
 		hiddenSelectionsTextures[] = {"OPTRE_Weapons\br\data\BMR_co.paa"};

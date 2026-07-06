@@ -1,8 +1,42 @@
-[config]
-math_could_be_unquoted = false
-file_type = false
+# Prevents using the listed commands, gives an error on build
+[sqf.banned_commands]
+options.banned = [
 
-[sqf]
-format_args = false
-extra_not = false
-var_all_caps = false
+]
+
+# Gives an error on **release** if these are defined(good to catch accidentally leaving shit on)
+[sqf.banned_macros]
+options.release = [
+    "DEBUG_MODE_FULL",
+    "DISABLE_COMPILE_CACHE"
+]
+
+# `_this call ...` is slower than `call ...` and does the same thing, this catches it
+[sqf.this_call]
+enabled = true
+
+# Errors on undefined variables
+[sqf.undefined]
+enabled = true
+options.check_orphan_code = true
+
+[sqf.unused]
+enabled = true # many false positives without DEBUG_MODE_FULL
+options.check_params = false
+
+# Catches if you shadow a variable from a higher scope
+# private _foo = "bar"
+# call { private _foo = "" }; // shadowing variable from above scope
+[sqf.shadowed]
+enabled = false
+
+# Catches variables that aren't private'd
+[sqf.not_private]
+enabled = true
+
+[config.file_type]
+options.allow_no_extension = false
+
+[stringtables.usage]
+options.ignore_unused = true
+
