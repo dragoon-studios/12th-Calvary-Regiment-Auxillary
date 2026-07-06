@@ -239,7 +239,7 @@ class ModelRef:
             data_str = data_str + "\n\t\t\t};\n"
 
 
-        return '\t\tclass {} {{\n\t\t\tlabel = {};\n\t\t\tauthor = "Ramsey";\n\t\t\toptions[] = {{{}}};\n{}\t\t}};'.format(self.name,self.label,options,data_str)
+        return '\t\tclass {} {{\n\t\t\tlabel = {};\n\t\t\tauthor = "Undead";\n\t\t\toptions[] = {{{}}};\n{}\t\t}};'.format(self.name,self.label,options,data_str)
 
 class ConfigBin:
     def __init__(self, data, prefix, addon, path):

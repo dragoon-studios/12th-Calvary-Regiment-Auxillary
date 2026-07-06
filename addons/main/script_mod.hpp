@@ -1,10 +1,10 @@
 
 
 #define MAINPREFIX z
-#define PREFIX meow
+#define PREFIX cavaux
 
-#define AUTHOR QUOTE(Hell's Kitchen Incorporated)
-#define MOD_NAME_BEAUTIFIED QUOTE(Meow Core)
+#define AUTHOR QUOTE(Argyle)
+#define MOD_NAME_BEAUTIFIED QUOTE(12th Calvary Auxillery)
 
 #include "script_version.hpp"
 
@@ -24,14 +24,14 @@
 
 #ifdef SUBCOMPONENT
     #ifdef SUBCOMPONENT_BEAUTIFIED
-        #define COMPONENT_NAME QUOTE(Meow Core - SUBCOMPONENT_BEAUTIFIED)
+        #define COMPONENT_NAME QUOTE(12th Calvary Auxillery - SUBCOMPONENT_BEAUTIFIED)
     #else
-        #define COMPONENT_NAME QUOTE(Meow Core - SUBCOMPONENT)
+        #define COMPONENT_NAME QUOTE(12th Calvary Auxillery - SUBCOMPONENT)
     #endif
 #else
     #ifdef COMPONENT_BEAUTIFIED
-        #define COMPONENT_NAME QUOTE(Meow Core - COMPONENT_BEAUTIFIED)
+        #define COMPONENT_NAME QUOTE(12th Calvary Auxillery - COMPONENT_BEAUTIFIED)
     #else
-        #define COMPONENT_NAME QUOTE(Meow Core - COMPONENT)
+        #define COMPONENT_NAME QUOTE(12th Calvary Auxillery - COMPONENT)
     #endif
 #endif
