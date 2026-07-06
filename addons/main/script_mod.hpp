@@ -1,7 +1,7 @@
 
 
 #define MAINPREFIX z
-#define PREFIX cavaux
+#define PREFIX cra
 
 #define AUTHOR QUOTE(Argyle)
 #define MOD_NAME_BEAUTIFIED QUOTE(12th Calvary Auxillery)
