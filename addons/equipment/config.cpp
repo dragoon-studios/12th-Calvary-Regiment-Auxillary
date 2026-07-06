@@ -19,3 +19,5 @@ class CfgPatches {
     };
 };
 
+#include "CfgWeapons.hpp"
+#include "XtdGearModels.hpp"
