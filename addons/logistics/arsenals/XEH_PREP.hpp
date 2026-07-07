@@ -1,0 +1,10 @@
+PREP(empty);
+PREP(getAllUnitTraits);
+PREP(getUnitTrait);
+PREP(initArsenal);
+PREP(initDefaultLoadouts);
+PREP(insertArmouryActions);
+PREP(parseLists);
+PREP(postInit);
+PREP(setArmoury);
+PREP(setUnitTrait);

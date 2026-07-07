@@ -14,7 +14,7 @@ class GUNIT(Base): O_Soldier_base_F
 	displayName = "Base";
 	modelSides[] = {0, 1, 2, 3, 4, 5, 6, 7};
 	uniformClass = QGUNIFORM(Base);
-	backpack = QGBACKPACK(jetpack);
+	backpack = "TCP_B_M2_Buttpack_Green";
 	model = "\A3\characters_F\BLUFOR\b_soldier_01.p3d";
 	hiddenSelections[] = {"Camo","insignia"};
 	hiddenSelectionsTextures[] = {"\A3\Characters_F_Exp\BLUFOR\Data\U_BT_Soldier_F_tna_co.paa"};	
@@ -22,7 +22,10 @@ class GUNIT(Base): O_Soldier_base_F
 	editorCategory = QUOTE(ADDON);
 	editorSubcategory = QGVAR(edsubcat_infantry);
 	side = 0;
-
+	weapons[] = {"TCP_arifle_MA5B","Throw","Put"};
+	respawnWeapons[] = {"TCP_arifle_MA5B","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_60Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_60Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace

@@ -15,9 +15,10 @@ class CfgWeapons {
 	class OPTRE_Ins_URF_Helmet1: H_HelmetB {
 		class ItemInfo;
 	};
+	class TKE_Helmet_Base;
 	class TKE_FCFRebelHelm: TKE_Helmet_Base {
 		class ItemInfo;
-	};;
+	};
 	class TKE_FCFHelm_BASE: TKE_Helmet_Base {
 		class ItemInfo;
 	};

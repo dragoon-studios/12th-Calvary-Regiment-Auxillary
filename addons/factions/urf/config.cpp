@@ -24,7 +24,6 @@ class CfgPatches {
 #include "CfgWeapons.hpp"
 #include "CfgVehicles.hpp"
 #include "CfgGlasses.hpp"
-#include "XtdGearModels.hpp"
 
 class CfgFactionClasses {
 	class EGVAR(faction,urf) {
@@ -32,4 +31,16 @@ class CfgFactionClasses {
 		side = 0;
 		priority = 1;
 	};
+};
+
+class CfgEditorSubcategories {
+    class EGVAR(edsubcat,infantry) {
+        displayName = "Infantry";
+    };
+};
+
+class CfgEditorCategories {
+    class EGVAR(edcat,urf) {
+        displayName = "[12th] United Rebel Front";
+    };
 };

@@ -18,7 +18,3 @@ class CfgPatches {
         VERSION_CONFIG;
     };
 };
-
-#include "CfgMagazineWells.hpp"
-#include "CfgMagazines.hpp"
-#include "CfgWeapons.hpp"
