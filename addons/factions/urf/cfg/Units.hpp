@@ -17,11 +17,16 @@ class GUNIT(Base): O_Soldier_base_F
 	backpack = "TCP_B_M2_Buttpack_Green";
 	model = "\A3\characters_F\BLUFOR\b_soldier_01.p3d";
 	hiddenSelections[] = {"Camo","insignia"};
-	hiddenSelectionsTextures[] = {"\A3\Characters_F_Exp\BLUFOR\Data\U_BT_Soldier_F_tna_co.paa"};	
+	hiddenSelectionsTextures[] = {QPATHTOF(data\uniform.paa)};	
+	hiddenSelectionsMaterials[] = {"\TKE_Kuiper_Engagements\TKE_Uniforms\data\TKE_uniform.rvmat"};
 	faction = QEGVAR(faction,urf);
-	editorCategory = QUOTE(ADDON);
+	editorCategory = QEGVAR(edcat,urf);
 	editorSubcategory = QGVAR(edsubcat_infantry);
 	side = 0;
+	identityTypes[] = {QGVAR(Insurrectionist),QGVAR(Insurrectionist_Gear),"LanguageENG_F"};
+	class EventHandlers: DefaultEventHandlers {
+		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;};";
+	};
 	weapons[] = {"TCP_arifle_MA5B","Throw","Put"};
 	respawnWeapons[] = {"TCP_arifle_MA5B","Throw","Put"};
 	magazines[] = {MACRO_REPEAT_4("TCP_60Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
@@ -200,14 +205,47 @@ class GUNIT(Base): O_Soldier_base_F
 	};
 	BASICMEDICAL;
 	headgearList[] = {
-		QGHELMET(light), 0.9,
-		"TCP_H_Beret_Red", 0.4,
-		"TCP_H_boonieHat_Black", 0.4,
-		"TCP_H_boonieHat_Folded_Left_Black", 0.4,
-		"TCP_H_boonieHat_Folded_Right_Black", 0.4,
-		"TCP_H_boonieHat_Folded_Black", 0.4,
-		"TCP_H_PatrolCap_Green", 0.4,
-		"TCP_H_UtilityCap_Green", 0.4,
-		"H_Beret_blk", 0.4
+		QGHELMET(medium), 0.6,
+		QGHELMET(mediumv2), 0.6,
+		QGHELMET(mediumv3), 0.6,
+		QGHELMET(mediumv4), 0.6,
+		QGHELMET(mediumv5), 0.6,
+		QGHELMET(mediumv6), 0.6,
+		QGHELMET(mediumv7), 0.6,
+		QGHELMET(mediumv8), 0.6,
+		QGHELMET(mediumv9), 0.6,
+		QGHELMET(mediumv10), 0.6,
+		QGHELMET(mediumv11), 0.6,
+		QGHELMET(mediumv12), 0.6,
+		QGHELMET(mediumv13), 0.6,
+		QGHELMET(mediumv14), 0.6,
+		QGHELMET(mediumv15), 0.6,
+		QGHELMET(mediumv16), 0.6,
+		QGHELMET(mediumv17), 0.6,
+		QGHELMET(mediumv18), 0.6,
+		QGHELMET(mediumv19), 0.6,
+		QGHELMET(mediumv20), 0.6,
+		QGHELMET(mediumv21), 0.6,
+		QGHELMET(mediumv22), 0.6,
+		QGHELMET(mediumv23), 0.6,
+		QGHELMET(mediumv24), 0.6,
+		QGHELMET(mediumv25), 0.6,
+		QGHELMET(mediumv26), 0.6,
+		QGHELMET(mediumv27), 0.6,
+		QGHELMET(mediumv28), 0.6,
+		QGHELMET(mediumv29), 0.6,
+		QGHELMET(mediumv30), 0.6,
+		QGHELMET(mediumv31), 0.6,
+		QGHELMET(mediumv32), 0.6
 	};
+};
+
+class GUNIT(rifleman): GUNIT(Base)
+{
+	scope = 2;
+	scopeArsenal = 2;
+	author = AUTHOR;
+	displayName = "Rifleman";
+	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };

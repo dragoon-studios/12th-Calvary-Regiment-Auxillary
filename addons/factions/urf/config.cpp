@@ -24,6 +24,9 @@ class CfgPatches {
 #include "CfgWeapons.hpp"
 #include "CfgVehicles.hpp"
 #include "CfgGlasses.hpp"
+#include "CfgFaces.hpp"
+#include "CfgEventHandlers.hpp"
+#include "ACE_Tags.hpp"
 
 class CfgFactionClasses {
 	class EGVAR(faction,urf) {

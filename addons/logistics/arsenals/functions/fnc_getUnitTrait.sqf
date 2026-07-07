@@ -20,6 +20,7 @@ Example:
 
 Author:
 	Mokka
+	    Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_unit", "_trait"];
@@ -33,7 +34,7 @@ switch (_trait) do {
 	};
 
 	case "engineer": {
-		_hasTrait = [_unit] call mti_common_fnc_isDemo;
+		_hasTrait = [_unit] call FUNC(isDemo)
 	};
 
 	case "pilot": {

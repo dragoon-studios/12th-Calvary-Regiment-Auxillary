@@ -12,7 +12,7 @@ class CfgWeapons {
 		class ItemInfo;
 	};
 	class H_HelmetB;
-	class OPTRE_Ins_URF_Helmet1: H_HelmetB {
+	class WOLFoT_TcP_Ins_Rebel_DCH_OD: H_HelmetB {
 		class ItemInfo;
 	};
 	class TKE_Helmet_Base;
@@ -22,7 +22,11 @@ class CfgWeapons {
 	class TKE_FCFHelm_BASE: TKE_Helmet_Base {
 		class ItemInfo;
 	};
-
+    class ACE_SpraypaintBlack;
+    class GVAR(Spraycan): ACE_SpraypaintBlack {
+        author = AUTHOR;
+        displayName="[URF] Spraycan";
+    };
     #include "cfg\Helmets.hpp"
     #include "cfg\NVGs.hpp"
     #include "cfg\Uniforms.hpp"

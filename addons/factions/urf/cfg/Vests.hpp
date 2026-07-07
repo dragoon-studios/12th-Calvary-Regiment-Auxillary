@@ -12,6 +12,7 @@ class GVEST(medium): OPTRE_Ins_URF_Armor1{
     scopeArsenal = 2;
     author = AUTHOR;
     displayName = "[12th] URF Medium Vest";
+    hiddenSelectionsTextures[] = {QPATHTOF(data\plates_CO.paa),QPATHTOF(data\Thighs_CO.paa),"OPTRE_Ins_Units\URF\data\underarmor_co.paa","optre_ins_units\urf\data\attachments_co.paa"};
     class ItemInfo: ItemInfo{
         MEDIUM_VEST_PROTECTION;
     };

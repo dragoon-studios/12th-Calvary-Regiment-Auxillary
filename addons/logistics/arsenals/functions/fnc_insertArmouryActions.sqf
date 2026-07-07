@@ -20,6 +20,7 @@ Example:
 
 Author:
 	Mokka
+	    Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_object","_player"];

@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 
 /*
-Function: baw_logistics_arsenals_fnc_postInit
+Function: cra_logistics_arsenals_fnc_postInit
 
 Description:
     Post-init stuff to make preset arsenals.
@@ -14,11 +14,12 @@ Return Value:
 
 Example:
     (begin example)
-        [cursorObject] call baw_logistics_arsenals_fnc_postInit;
+        [cursorObject] call cra_logistics_arsenals_fnc_postInit;
     (end)
 
 Author:
 	Mokka
+        Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_object"];

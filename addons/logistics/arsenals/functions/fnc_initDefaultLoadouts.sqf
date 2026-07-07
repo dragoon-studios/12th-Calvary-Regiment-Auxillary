@@ -18,6 +18,7 @@ Example:
 
 Author:
 	Mokka
+	    Adapted from Moktech Industries Core by Ramsey
 */
 
 // todo: move these to config so SOB AUX can populate them? for now, exit silently
