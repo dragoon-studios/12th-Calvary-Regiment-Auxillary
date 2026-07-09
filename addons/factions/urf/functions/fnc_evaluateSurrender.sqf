@@ -80,8 +80,8 @@ private _evalLoop = [{
     {
         if (side _x getFriend side _leader < 0.6 && {alive _x} && {!(_x in _enemyVehicles)}) then {
             _enemyVehicles pushBack _x;
-            private _vehThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _x >> "cost");
-            private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _x >> "threat");
+            private _vehThreat = getNumber (configOf _x >> "cost");
+            private _threatArray = getArray (configOf _x >> "threat");
             if (count _threatArray >= 3) then {
                 _enemyThreat = _enemyThreat + (_vehThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
             } else {
@@ -97,8 +97,8 @@ private _evalLoop = [{
             if (_vehicle != _x && {!(_vehicle in _enemyVehicles)}) then {
                 // Vehicle threat (if not already counted)
                 _enemyVehicles pushBack _vehicle;
-                private _vehThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _vehicle >> "cost");
-                private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _vehicle >> "threat");
+                private _vehThreat = getNumber (configOf _vehicle >> "cost");
+                private _threatArray = getArray (configOf _vehicle >> "threat");
                 if (count _threatArray >= 3) then {
                     _enemyThreat = _enemyThreat + (_vehThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
                 } else {
@@ -106,8 +106,8 @@ private _evalLoop = [{
                 };
             } else {
                 // Infantry threat
-                private _unitThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _x >> "cost");
-                private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _x >> "threat");
+                private _unitThreat = getNumber (configOf _x >> "cost");
+                private _threatArray = getArray (configOf _x >> "threat");
                 if (count _threatArray >= 3) then {
                     _enemyThreat = _enemyThreat + (_unitThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
                 } else {
@@ -126,8 +126,8 @@ private _evalLoop = [{
     {
         if (side _x getFriend side _leader >= 0.6 && {alive _x} && {!(_x in _friendlyVehicles)}) then {
             _friendlyVehicles pushBack _x;
-            private _vehThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _x >> "cost");
-            private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _x >> "threat");
+            private _vehThreat = getNumber (configOf _x >> "cost");
+            private _threatArray = getArray (configOf _x >> "threat");
             if (count _threatArray >= 3) then {
                 _friendlyThreat = _friendlyThreat + (_vehThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
             } else {
@@ -155,8 +155,8 @@ private _evalLoop = [{
             if (_vehicle != _x && {!(_vehicle in _friendlyVehicles)}) then {
                 // Vehicle threat (if not already counted)
                 _friendlyVehicles pushBack _vehicle;
-                private _vehThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _vehicle >> "cost");
-                private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _vehicle >> "threat");
+                private _vehThreat = getNumber (configOf _vehicle >> "cost");
+                private _threatArray = getArray (configOf _vehicle >> "threat");
                 if (count _threatArray >= 3) then {
                     _friendlyThreat = _friendlyThreat + (_vehThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
                 } else {
@@ -164,8 +164,8 @@ private _evalLoop = [{
                 };
             } else {
                 // Infantry threat
-                private _unitThreat = getNumber (configFile >> "CfgVehicles" >> typeOf _x >> "cost");
-                private _threatArray = getArray (configFile >> "CfgVehicles" >> typeOf _x >> "threat");
+                private _unitThreat = getNumber (configOf _x >> "cost");
+                private _threatArray = getArray (configOf _x >> "threat");
                 if (count _threatArray >= 3) then {
                     _friendlyThreat = _friendlyThreat + (_unitThreat * ((_threatArray select 0) + (_threatArray select 1) + (_threatArray select 2)) / 3);
                 } else {
@@ -178,8 +178,8 @@ private _evalLoop = [{
     // If group has AT, reduce enemy armor threat by 40%
     if (_hasAT) then {
         {
-            if (vehicle _x != _x) then {
-                private _vehThreatArray = getArray (configFile >> "CfgVehicles" >> typeOf (vehicle _x) >> "threat");
+            if !isNull objectParent _x then {
+                private _vehThreatArray = getArray (configOf (vehicle _x) >> "threat");
                 if (count _vehThreatArray >= 3) then {
                     private _armorThreat = (_vehThreatArray select 1) * 0.4;
                     _enemyThreat = _enemyThreat - _armorThreat;
@@ -203,12 +203,12 @@ private _evalLoop = [{
             _leaderPos set [2, 0];
             private _buildings = nearestObjects [_leaderPos, ["House", "Building"], 150];
             _buildings = _buildings select {
-                (count (_x buildingPos -1) > 0) && 
+                _x buildingPos -1 isNotEqualTo [] && 
                 {!isObjectHidden _x} &&
                 {alive _x}
             };
             
-            if (count _buildings > 0) then {
+            if (_buildings isNotEqualTo []) then {
                 _garrisonPos = _leaderPos;
                 // 30% chance to garrison if buildings available
                 if (random 1 < 0.3) then {

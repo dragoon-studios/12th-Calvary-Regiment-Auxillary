@@ -14,7 +14,7 @@ class GUNIT(Base): O_Soldier_base_F
 	displayName = "Base";
 	modelSides[] = {0, 1, 2, 3, 4, 5, 6, 7};
 	uniformClass = QGUNIFORM(Base);
-	backpack = "TCP_B_M2_Buttpack_Green";
+	backpack = "TCP_B_Marksman_3_M43_Medium_Rucksack_Assault_Green";
 	model = "\A3\characters_F\BLUFOR\b_soldier_01.p3d";
 	hiddenSelections[] = {"Camo","insignia"};
 	hiddenSelectionsTextures[] = {QPATHTOF(data\uniform.paa)};	
@@ -27,10 +27,10 @@ class GUNIT(Base): O_Soldier_base_F
 	class EventHandlers: DefaultEventHandlers {
 		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;};";
 	};
-	weapons[] = {"TCP_arifle_MA5B","Throw","Put"};
-	respawnWeapons[] = {"TCP_arifle_MA5B","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_60Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_60Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	weapons[] = {QEGVAR(weapon,MA5A),"Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,MA5A),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace
@@ -205,7 +205,7 @@ class GUNIT(Base): O_Soldier_base_F
 	};
 	BASICMEDICAL;
 	headgearList[] = {
-		QGHELMET(medium), 0.6,
+		QGHELMET(medium), 0.9,
 		QGHELMET(mediumv2), 0.6,
 		QGHELMET(mediumv3), 0.6,
 		QGHELMET(mediumv4), 0.6,
@@ -243,9 +243,130 @@ class GUNIT(Base): O_Soldier_base_F
 class GUNIT(rifleman): GUNIT(Base)
 {
 	scope = 2;
-	scopeArsenal = 2;
+	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman";
 	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+};
+class GUNIT(breacher): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Breacher";
+	weapons[] = {"TCP_sgun_M45","Throw","Put"};
+	respawnWeapons[] = {"TCP_sgun_M45","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),"HandGrenade","HandGrenade"};
+	backpack = "TCP_B_Rifleman_5_M2_Buttpack_Green";
+};
+class GUNIT(marksman): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Marksman";
+	weapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag_Dual"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag_Dual"),"HandGrenade","HandGrenade"};
+	headgearList[] = {
+		QGHELMET(medium), 0.3,
+		QGHELMET(mediumv2), 0.3,
+		QGHELMET(mediumv3), 0.3,
+		QGHELMET(mediumv4), 0.3,
+		QGHELMET(mediumv5), 0.3,
+		QGHELMET(mediumv6), 0.3,
+		QGHELMET(mediumv7), 0.3,
+		QGHELMET(mediumv8), 0.3,
+		QGHELMET(mediumv9), 0.3,
+		QGHELMET(mediumv10), 0.3,
+		QGHELMET(mediumv11), 0.3,
+		QGHELMET(mediumv12), 0.3,
+		QGHELMET(mediumv13), 0.3,
+		"TCP_H_boonieHat_Folded_Left_Woodland", 0.6,
+		"TCP_H_boonieHat_Folded_Right_Woodland", 0.6,
+		"TCP_H_boonieHat_Folded_Woodland", 0.6,
+		"TCP_H_boonieHat_Black", 0.6,
+		"TCP_H_boonieHat_Folded_Left_Black", 0.6,
+		"TCP_H_boonieHat_Folded_Right_Black", 0.6,
+		"TCP_H_boonieHat_Folded_Black", 0.6,
+		"H_Watchcap_khk", 0.6,
+	};
+	backpack = "TCP_B_Marksman_3_M43_Medium_Rucksack_Field_M35_Buttpack_Green";
+};
+class GUNIT(radio): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Radio Operator";
+	backpack = "TCP_B_Rifleman_5_ANPRC171_Olive";
+	weapons[] = {"TCP_arifle_M6J","Throw","Put"};
+	respawnWeapons[] = {"TCP_arifle_M6J","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"HandGrenade","HandGrenade"};
+};
+class GUNIT(autorifleman): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Autorifleman";
+	weapons[] = {"TCP_LMG_M731","Throw","Put"};
+	respawnWeapons[] = {"TCP_LMG_M731","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"HandGrenade","HandGrenade"};
+	backpack = "TCP_B_Autorifleman_1_M43_Medium_Rucksack_Assault_M2_Buttpack_Olive";
+};
+class GUNIT(lightat): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Rifleman (Light AT)";
+	weapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_HEAT_mag"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_HEAT_mag"};
+};
+class GUNIT(lightaa): GUNIT(lightat)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Rifleman (Light AA)";
+	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_AA_mag"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_AA_mag"};
+};
+class GUNIT(at): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Rifleman (AT)";
+	weapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M41_SSR","Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M41_SSR","Throw","Put"};
+	backpack = QGBACKPACK(at_predef);
+};
+class GUNIT(aa): GUNIT(at)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "AA Specialist";
+	backpack = QGBACKPACK(aa_predef);
+};
+class GUNIT(sniper): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Sniper";
+	weapons[] = {QEGVAR(weapon,SRS99AM),"Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,SRS99AM),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
+	backpack = "TCP_B_Sniper_2_Green";
 };

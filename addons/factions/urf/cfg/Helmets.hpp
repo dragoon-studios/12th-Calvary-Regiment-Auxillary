@@ -14,7 +14,7 @@ class GHELMET(lightv2): GHELMET(light) {
 
 class GHELMET(medium): WOLFoT_TcP_Ins_Rebel_DCH_OD {
     scope = 2;
-    scopeArsenal = 2;
+    scopeArsenal = 1;
     author = AUTHOR;
     displayName = "[12th] URF Medium Helmet";
     hiddenSelectionsTextures[] = {"wolfot_tcp\ins\rebels\h\straps_co.paa",QPATHTOF(data\helmetv1_co.paa)};

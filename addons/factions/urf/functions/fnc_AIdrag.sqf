@@ -72,10 +72,6 @@ _medic setDir 180;
 _target attachTo [_dummy, [0, -1.1, 0.092]];
 _target setDir 0;
 
-// Store attachments for monitoring
-private _medicAttached = true;
-private _targetAttached = true;
-
 _dummy doMove _dragPos;
 
 // Use CBA for delayed animation (more efficient than spawn)

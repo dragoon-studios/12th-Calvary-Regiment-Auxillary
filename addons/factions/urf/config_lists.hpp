@@ -25,11 +25,32 @@
 "cra_factions_urf_helmet_mediumv18", \
 "cra_factions_urf_helmet_mediumv19", \
 "cra_factions_urf_helmet_mediumv20", \
+"cra_factions_urf_helmet_mediumv21", \
+"cra_factions_urf_helmet_mediumv22", \
+"cra_factions_urf_helmet_mediumv23", \
+"cra_factions_urf_helmet_mediumv24", \
+"cra_factions_urf_helmet_mediumv25", \
+"cra_factions_urf_helmet_mediumv26", \
+"cra_factions_urf_helmet_mediumv27", \
+"cra_factions_urf_helmet_mediumv28", \
+"cra_factions_urf_helmet_mediumv29", \
+"cra_factions_urf_helmet_mediumv30", \
+"cra_factions_urf_helmet_mediumv31", \
+"cra_factions_urf_helmet_mediumv32", \
 "cra_factions_urf_helmet_heavy", \
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
-"cra_factions_urf_vest_heavy"
+"cra_factions_urf_vest_heavy", \
+"cra_weapon_MA5A", \
+"cra_weapon_M392", \
+"cra_Memento_Base", \
+"cra_Memento_Photo_dog", \
+"cra_Memento_Photo_cat", \
+"cra_Memento_Photo_woman", \
+"cra_Memento_Photo_man"
 
 #define UNIT_LIST \
 "cra_factions_urf_unit_Base", \
-"cra_factions_urf_unit_rifleman"
+"cra_factions_urf_unit_rifleman", \
+"cra_factions_urf_unit_breacher", \
+"cra_factions_urf_unit_marksman"

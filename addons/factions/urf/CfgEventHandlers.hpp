@@ -16,3 +16,11 @@ class Extended_PostInit_EventHandlers {
         init = QUOTE(call COMPILE_SCRIPT(XEH_postInit));
     };
 };
+
+class Extended_Init_EventHandlers {
+    class GUNIT(Base) {
+        class ADDON {
+            init = QUOTE(_this call FUNC(addPersonalItems));
+        };
+    };
+};

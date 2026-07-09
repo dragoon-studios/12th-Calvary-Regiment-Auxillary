@@ -148,8 +148,8 @@ class GVAR(face19): GVAR(face1)
 
     texture = QPATHTOF(data\Faces\Chechen7_Burn_co.paa);
     displayname = "Timur (Militia)";
-    textureHL = QPATHTOF(urf\data\Faces\Russian_arm_Burn_co.paa);
-    textureHL2 = QPATHTOF(urf\data\Faces\Russian_arm_Burn_co.paa);
+    textureHL = QPATHTOF(data\Faces\Russian_arm_Burn_co.paa);
+    textureHL2 = QPATHTOF(data\Faces\Russian_arm_Burn_co.paa);
 };
 class GVAR(face20): GVAR(face19)
 {
@@ -283,23 +283,6 @@ class GVAR(face34): GVAR(face19)
 class GVAR(face35): GVAR(face1)
 {
     head = "NATOHead_A3";
-
-    texture = QPATHTOF(data\Faces\Yevgeny_Zhevnek_co.paa);
-    displayname = "Yevgeny Zhevnek";
-};
-class GVAR(face36): GVAR(face1)
-{
-    head = "NATOHead_A3";
-
-    texture = QPATHTOF(data\Faces\Valentin_Zhevnek_co.paa);
-    displayname = "Valentin Zhevnek";
-};
-class GVAR(face37): GVAR(face1)
-{
-    head = "NATOHead_A3";
-    material = "\a3\characters_f_epa\Heads\Data\m_kerry_c.rvmat";
-    materialWounded1 = "a3\Characters_F\Heads\Data\m_miller_injury.rvmat";
-    materialWounded2 = "a3\Characters_F\Heads\Data\m_miller_injury.rvmat";
-    texture = QPATHTOF(data\Faces\Ivan_Zhevnek_co.paa);
-    displayname = "Ivan Zhevnek";
+    texture = QPATHTOF(data\Faces\Russian_general2_co.paa);
+    displayname = "Yevgeny (UFR)";
 };

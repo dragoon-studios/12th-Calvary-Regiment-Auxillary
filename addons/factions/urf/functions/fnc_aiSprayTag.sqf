@@ -47,7 +47,7 @@ private _availableTags = [];
     
     if (_requiredItem == _sprayCan) then {
         private _textures = getArray (_x >> "textures");
-        if (count _textures > 0) then {
+        if (_textures isNotEqualTo []) then {
             _availableTags pushBack [_tagClass, selectRandom _textures];
         };
     };

@@ -1,0 +1,66 @@
+class OPTRE_MA5A;
+class EGVAR(weapon,MA5A): OPTRE_MA5A
+{
+    author=AUTHOR;
+    scope=2;
+    scopeArsenal=1;
+    displayName="MA3A ICWS 7.62mm";
+    baseWeapon=QEGVAR(weapon,MA5A);
+    magazines[] = {"TCP_32Rnd_762x51_Mag"};
+    magazineWell[] = {"TCP_762x51_32","TCP_762x51_30","TCP_762x51_15"};
+    class LinkedItems {
+		class LinkedItemsOptic {
+			slot = "CowsSlot";
+			item = "TCP_optic_M11VERO";
+		};
+		class LinkedItemsPointer {
+			slot = "PointerSlot";
+			item = "OPTRE_M45_Flashlight";
+		};
+    };
+};
+class TCP_srifle_M392;
+class EGVAR(weapon,M392): TCP_srifle_M392
+{
+    author=AUTHOR;
+    scope=1;
+    scopeArsenal=1;
+    displayName="M392 DMR 7.62mm";
+    baseWeapon=QEGVAR(weapon,M392);
+	class LinkedItems {
+		class LinkedItemsOptic {
+			slot = "CowsSlot";
+			item = "TCP_optic_M43RCO";
+		};
+		class LinkedItemsPointer {
+			slot = "PointerSlot";
+			item = "TCP_acc_flashlight_M6G";
+		};
+        class LinkedItemsMuzzle {
+            slot = "MuzzleSlot";
+            item = "TCP_muzzle_snds_523_02";
+        };
+        class LinkedItemsUnder {
+            slot = "UnderBarrelSlot";
+            item = "TCP_bipod_01";
+        };
+	};
+};
+class TCP_srifle_SRS99;
+class EGVAR(weapon,SRS99AM): TCP_srifle_SRS99
+{
+    author=AUTHOR;
+    scope=2;
+    scopeArsenal=1;
+    baseWeapon=QEGVAR(weapon,SRS99AM);
+	class LinkedItems {
+		class LinkedItemsOptic {
+			slot = "CowsSlot";
+			item = "TCP_optic_Oracle_N";
+		};
+        class LinkedItemsMuzzle {
+            slot = "MuzzleSlot";
+            item = "TCP_muzzle_brake_127_01";
+        };
+    };
+};
