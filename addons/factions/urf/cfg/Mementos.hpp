@@ -42,7 +42,7 @@ class EGVAR(Memento,Photo_man): EGVAR(Memento,Base) {
 };
 class EGVAR(Memento,childdrawing): EGVAR(Memento,Base) {
     displayName = "Child's Drawing";
-    picture = QPATHTOEF(factions,data\mementos\drawing.paa);
+    picture = QPATHTOEF(factions,data\mementos\draw.paa);
     descriptionShort = "A child's drawing. It appears to be an image of a father and child holding hands. The drawing is slightly crumpled and faded";
 };
 class EGVAR(Memento,syringe): EGVAR(Memento,Base) {

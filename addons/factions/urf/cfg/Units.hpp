@@ -21,7 +21,7 @@ class GUNIT(Base): O_Soldier_base_F
 	hiddenSelectionsMaterials[] = {"\TKE_Kuiper_Engagements\TKE_Uniforms\data\TKE_uniform.rvmat"};
 	faction = QEGVAR(faction,urf);
 	editorCategory = QEGVAR(edcat,urf);
-	editorSubcategory = QGVAR(edsubcat_infantry);
+	editorSubcategory = QEGVAR(edsubcat,infantry);
 	side = 0;
 	identityTypes[] = {QGVAR(Insurrectionist),QGVAR(Insurrectionist_Gear),"LanguageENG_F"};
 	class EventHandlers: DefaultEventHandlers {
@@ -246,8 +246,8 @@ class GUNIT(rifleman): GUNIT(Base)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman";
-	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
 class GUNIT(breacher): GUNIT(rifleman)
 {
@@ -369,4 +369,34 @@ class GUNIT(sniper): GUNIT(rifleman)
 	magazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
 	backpack = "TCP_B_Sniper_2_Green";
+};
+class GUNIT(medic): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Combat Lifesaver";
+	backpack = "TCP_B_Medic_1_M43_Medium_Rucksack_Medical_Black";
+};
+class GUNIT(grenadier): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Grenadier";
+	weapons[] = {"TCP_launch_M319","Throw","Put"};
+	respawnWeapons[] = {"TCP_launch_M319","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE"),MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE")};
+	respawnMagazines[] = {MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE"),MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE")};
+	backpack = "TCP_B_Grenadier_2_Olive";
+};
+class GUNIT(squadleader): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Squad Leader";
+	weapons[] = {QEGVAR(weapon,MA32GL),"Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,MA32GL),"Throw","Put"};
+	backpack = QGBACKPACK(sql_predef);
 };

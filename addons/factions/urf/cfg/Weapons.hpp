@@ -19,6 +19,27 @@ class EGVAR(weapon,MA5A): OPTRE_MA5A
 		};
     };
 };
+class OPTRE_MA32GL;
+class EGVAR(weapon,MA32GL): OPTRE_MA32GL
+{
+    author=AUTHOR;
+    scope=2;
+    scopeArsenal=1;
+    displayName="MA3A ICWS 7.62mm w/ M320";
+    baseWeapon=QEGVAR(weapon,MA32GL);
+    magazines[] = {"TCP_32Rnd_762x51_Mag"};
+    magazineWell[] = {"TCP_762x51_32","TCP_762x51_30","TCP_762x51_15"};
+    class LinkedItems {
+        class LinkedItemsOptic {
+            slot = "CowsSlot";
+            item = "OPTRE_M393_Scope";
+        };
+        class LinkedItemsPointer {
+            slot = "PointerSlot";
+            item = "OPTRE_BMR_Laser";
+        };
+    };
+};
 class TCP_srifle_M392;
 class EGVAR(weapon,M392): TCP_srifle_M392
 {

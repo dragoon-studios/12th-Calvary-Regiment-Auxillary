@@ -38,19 +38,44 @@
 "cra_factions_urf_helmet_mediumv31", \
 "cra_factions_urf_helmet_mediumv32", \
 "cra_factions_urf_helmet_heavy", \
+"cra_factions_urf_uniform_Base", \
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
 "cra_factions_urf_vest_heavy", \
 "cra_weapon_MA5A", \
+"cra_weapon_MA32GL", \
 "cra_weapon_M392", \
+"cra_weapon_SRS99AM", \
 "cra_Memento_Base", \
 "cra_Memento_Photo_dog", \
+"cra_Memento_Photo_dog2", \
+"cra_Memento_Photo_dog3", \
 "cra_Memento_Photo_cat", \
+"cra_Memento_Photo_cat2", \
+"cra_Memento_Photo_cat3", \
 "cra_Memento_Photo_woman", \
-"cra_Memento_Photo_man"
+"cra_Memento_Photo_man", \
+"cra_Memento_childdrawing", \
+"cra_Memento_syringe", \
+"cra_Memento_woodensculpture", \
+"cra_Memento_tooth", \
+"cra_Memento_letter"
 
 #define UNIT_LIST \
+"cra_factions_urf_backpack_at_predef", \
+"cra_factions_urf_backpack_aa_predef", \
+"cra_factions_urf_backpack_sql_predef", \
 "cra_factions_urf_unit_Base", \
 "cra_factions_urf_unit_rifleman", \
 "cra_factions_urf_unit_breacher", \
-"cra_factions_urf_unit_marksman"
+"cra_factions_urf_unit_marksman", \
+"cra_factions_urf_unit_radio", \
+"cra_factions_urf_unit_autorifleman", \
+"cra_factions_urf_unit_lightat", \
+"cra_factions_urf_unit_lightaa", \
+"cra_factions_urf_unit_at", \
+"cra_factions_urf_unit_aa", \
+"cra_factions_urf_unit_sniper", \
+"cra_factions_urf_unit_medic", \
+"cra_factions_urf_unit_grenadier", \
+"cra_factions_urf_unit_squadleader"

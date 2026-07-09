@@ -39,6 +39,10 @@ private _personalItems = [
 	QEGVAR(Memento,Photo_woman),
 	QEGVAR(Memento,Photo_man),
 	QEGVAR(Memento,childdrawing),
+	QEGVAR(Memento,letter),
+	QEGVAR(Memento,tooth),
+	QEGVAR(Memento,woodensculpture),
+	QEGVAR(Memento,syringe),
 	"ACE_WaterBottle"
 ];
 
