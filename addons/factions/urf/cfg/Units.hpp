@@ -400,3 +400,10 @@ class GUNIT(squadleader): GUNIT(rifleman)
 	respawnWeapons[] = {QEGVAR(weapon,MA32GL),"Throw","Put"};
 	backpack = QGBACKPACK(sql_predef);
 };
+class GUNIT(engineer): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Engineer";
+};

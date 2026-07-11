@@ -27,6 +27,7 @@ class CfgPatches {
 #include "CfgFaces.hpp"
 #include "CfgEventHandlers.hpp"
 #include "ACE_Tags.hpp"
+#include "CfgGroups.hpp"
 
 class CfgFactionClasses {
 	class EGVAR(faction,urf) {

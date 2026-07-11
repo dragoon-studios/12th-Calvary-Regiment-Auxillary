@@ -251,3 +251,345 @@ class Weapon_Base_F
 
 // AFM macros
 #define IS_MOD_LOADED(modclass)     (isClass (configFile >> "CfgPatches" >> #modclass))
+
+	#define MACRO_OPFOR_SQUAD(a, b, c, d, e, f, g, h, i)\
+	class Unit0\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##a##));\
+		rank = "SERGEANT";\
+		position[] = { 0, 5, 0 };\
+	};\
+	class Unit1\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##b##));\
+		rank = "CORPORAL";\
+		position[] = { -1, 4, 0 };\
+	};\
+	class Unit2\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##c##));\
+		rank = "CORPORAL";\
+		position[] = { 1, 4, 0 };\
+	};\
+	class Unit3\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##d##));\
+		rank = "PRIVATE";\
+		position[] = { -2, 3, 0 };\
+	};\
+	class Unit4\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##e##));\
+		rank = "PRIVATE";\
+		position[] = { 2, 3, 0 };\
+	};\
+	class Unit5\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##f##));\
+		rank = "PRIVATE";\
+		position[] = { -3, 2, 0 };\
+	};\
+	class Unit6\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##g##));\
+		rank = "PRIVATE";\
+		position[] = { 3, 2, 0 };\
+	};\
+	class Unit7\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##h##));\
+		rank = "PRIVATE";\
+		position[] = { -4, 1, 0 };\
+	};\
+	class Unit8\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##i##));\
+		rank = "PRIVATE";\
+		position[] = { 4, 1, 0 };\
+	};\
+
+	#define MACRO_OPFOR_FIRETEAM(a, b, c, d, e)\
+	class Unit0\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##a##));\
+		rank = "CORPORAL";\
+		position[] = { 0, 5, 0 };\
+	};\
+	class Unit1\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##b##));\
+		rank = "PRIVATE";\
+		position[] = { -1, 4, 0 };\
+	};\
+	class Unit2\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##c##));\
+		rank = "PRIVATE";\
+		position[] = { 1, 4, 0 };\
+	};\
+	class Unit3\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##d##));\
+		rank = "PRIVATE";\
+		position[] = { -2, 3, 0 };\
+	};\
+	class Unit4\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##e##));\
+		rank = "PRIVATE";\
+		position[] = { 2, 3, 0 };\
+	};\
+
+	#define MACRO_OPFOR_4TEAM(a, b, c, d)\
+	class Unit0\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##a##));\
+		rank = "CORPORAL";\
+		position[] = { 0, 5, 0 };\
+	};\
+	class Unit1\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##b##));\
+		rank = "PRIVATE";\
+		position[] = { -1, 4, 0 };\
+	};\
+	class Unit2\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##c##));\
+		rank = "PRIVATE";\
+		position[] = { 1, 4, 0 };\
+	};\
+	class Unit3\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##d##));\
+		rank = "PRIVATE";\
+		position[] = { -2, 3, 0 };\
+	};\
+
+	#define MACRO_OPFOR_3TEAM(a, b, c)\
+	class Unit0\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##a##));\
+		rank = "CORPORAL";\
+		position[] = { 0, 5, 0 };\
+	};\
+	class Unit1\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##b##));\
+		rank = "PRIVATE";\
+		position[] = { -1, 4, 0 };\
+	};\
+	class Unit2\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##c##));\
+		rank = "PRIVATE";\
+		position[] = { 1, 4, 0 };\
+	};\
+
+	#define MACRO_OPFOR_2TEAM(a, b)\
+	class Unit0\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##a##));\
+		rank = "CORPORAL";\
+		position[] = { 0, 5, 0 };\
+	};\
+	class Unit1\
+	{\
+		side = 0;\
+		vehicle = QUOTE(GUNIT(##b##));\
+		rank = "PRIVATE";\
+		position[] = { -1, 4, 0 };\
+	};\
+
+#define MACRO_INDEP_SQUAD(a, b, c, d, e, f, g, h, i)\
+class Unit0\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##a##));\
+    rank = "SERGEANT";\
+    position[] = { 0, 5, 0 };\
+};\
+class Unit1\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##b##));\
+    rank = "CORPORAL";\
+    position[] = { -1, 4, 0 };\
+};\
+class Unit2\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##c##));\
+    rank = "CORPORAL";\
+    position[] = { 1, 4, 0 };\
+};\
+class Unit3\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##d##));\
+    rank = "PRIVATE";\
+    position[] = { -2, 3, 0 };\
+};\
+class Unit4\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##e##));\
+    rank = "PRIVATE";\
+    position[] = { 2, 3, 0 };\
+};\
+class Unit5\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##f##));\
+    rank = "PRIVATE";\
+    position[] = { -3, 2, 0 };\
+};\
+class Unit6\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##g##));\
+    rank = "PRIVATE";\
+    position[] = { 3, 2, 0 };\
+};\
+class Unit7\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##h##));\
+    rank = "PRIVATE";\
+    position[] = { -4, 1, 0 };\
+};\
+class Unit8\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##i##));\
+    rank = "PRIVATE";\
+    position[] = { 4, 1, 0 };\
+};\
+
+#define MACRO_INDEP_FIRETEAM(a, b, c, d, e)\
+class Unit0\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##a##));\
+    rank = "CORPORAL";\
+    position[] = { 0, 5, 0 };\
+};\
+class Unit1\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##b##));\
+    rank = "PRIVATE";\
+    position[] = { -1, 4, 0 };\
+};\
+class Unit2\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##c##));\
+    rank = "PRIVATE";\
+    position[] = { 1, 4, 0 };\
+};\
+class Unit3\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##d##));\
+    rank = "PRIVATE";\
+    position[] = { -2, 3, 0 };\
+};\
+class Unit4\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##e##));\
+    rank = "PRIVATE";\
+    position[] = { 2, 3, 0 };\
+};\
+
+#define MACRO_INDEP_4TEAM(a, b, c, d)\
+class Unit0\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##a##));\
+    rank = "CORPORAL";\
+    position[] = { 0, 5, 0 };\
+};\
+class Unit1\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##b##));\
+    rank = "PRIVATE";\
+    position[] = { -1, 4, 0 };\
+};\
+class Unit2\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##c##));\
+    rank = "PRIVATE";\
+    position[] = { 1, 4, 0 };\
+};\
+class Unit3\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##d##));\
+    rank = "PRIVATE";\
+    position[] = { -2, 3, 0 };\
+};\
+
+#define MACRO_INDEP_3TEAM(a, b, c)\
+class Unit0\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##a##));\
+    rank = "CORPORAL";\
+    position[] = { 0, 5, 0 };\
+};\
+class Unit1\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##b##));\
+    rank = "PRIVATE";\
+    position[] = { -1, 4, 0 };\
+};\
+class Unit2\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##c##));\
+    rank = "PRIVATE";\
+    position[] = { 1, 4, 0 };\
+};\
+
+#define MACRO_INDEP_2TEAM(a, b)\
+class Unit0\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##a##));\
+    rank = "CORPORAL";\
+    position[] = { 0, 5, 0 };\
+};\
+class Unit1\
+{\
+    side = 2;\
+    vehicle = QUOTE(GUNIT(##b##));\
+    rank = "PRIVATE";\
+    position[] = { -1, 4, 0 };\
+};\

@@ -78,4 +78,5 @@
 "cra_factions_urf_unit_sniper", \
 "cra_factions_urf_unit_medic", \
 "cra_factions_urf_unit_grenadier", \
-"cra_factions_urf_unit_squadleader"
+"cra_factions_urf_unit_squadleader", \
+"cra_factions_urf_unit_engineer"
