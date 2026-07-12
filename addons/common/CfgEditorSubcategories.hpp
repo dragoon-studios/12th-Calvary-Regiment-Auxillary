@@ -70,4 +70,8 @@ class CfgEditorSubcategories {
 	class EGVAR(edsubcat,Statics) {
 		displayName = "Statics";
 	};
+
+	class EGVAR(edsubcat,turrets) {
+		displayName = "Turrets";
+	};
 };

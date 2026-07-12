@@ -2,6 +2,43 @@ class DefaultEventHandlers;
 class CfgVehicles {
     #include "cfg\Backpacks.hpp"
     #include "cfg\Units.hpp"
+    class OPTRE_M411_APC_UNSC;
+    class OPTRE_M412_IFV_INS;
+    class OPTRE_M413_MGS_INS;
+    class OPTRE_M494_INS;
+    class OPTRE_M493_M37_Ins;
+    #include "vehicles\APCs.hpp"
+    class FCF_Nomad;
+    class TCP_B_UNSC_A_M274R;
+    class TCP_B_UNSC_A_M12A;
+    class TCP_B_UNSC_MC_M12A_LAAG_M41;
+    class TCP_B_UNSC_MC_M12A_ALIM_M68B;
+    class TCP_B_UNSC_MC_M12A_ALIM_M68A;
+    class TCP_B_UNSC_MC_M831A;
+    class OPTRE_m1015_mule_ins;
+    class OPTRE_m1015_mule_ammo_ins;
+    class OPTRE_m1015_mule_cover_ins;
+    class OPTRE_m1015_mule_fuel_ins;
+    class OPTRE_m1015_mule_medical_ins;
+    class OPTRE_m1015_mule_repair_ins;
+    #include "vehicles\Cars.hpp"
+    class TCP_B_UNSC_A_LAAG_M41;
+    class TCP_B_UNSC_A_ALIM_M68A;
+    class TCP_B_UNSC_A_ALIM_M68B;
+    #include "vehicles\Statics.hpp"
 
+    class WSD_AlbatrossInnie;
+    class OPTRE_Pelican_unarmed_ins;
+    class OPTRE_Pelican_armed_ins;
+    class OPTRE_Pelican_armed_70mm_ins;
+    class O_Heli_Transport_04_F;
+    class O_Heli_Transport_04_ammo_F;
+    class O_Heli_Transport_04_bench_F;
+    class O_Heli_Transport_04_fuel_F;
+    class O_Heli_Transport_04_box_F;
+    class O_Heli_Transport_04_medevac_F;
+    class O_Heli_Transport_04_repair_F;
+    class O_Heli_Transport_04_covered_F;
+    #include "aircraft\Transports.hpp"
     #include "groundholders.hpp"
 };

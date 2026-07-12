@@ -33,7 +33,7 @@ class CfgMagazines{
         displayName = "Springbok Coaxial Magazine";
         displayNameShort = "Coaxial";
         ammo = QGVAR(coax);
-        count = 500;
+        count = 1500;
         tracersEvery = 1;
     };
 };

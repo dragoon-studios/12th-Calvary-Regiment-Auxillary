@@ -3,10 +3,12 @@ class CfgAmmo{
     class B_30mm_APFSDS;
     class GVAR(30mm_MP): B_30mm_MP{
         hit = 90;
+        caliber = 3;
     };
     class GVAR(30mm_AP): B_30mm_MP{
         hit = 120;
         explosive = 0;
+        caliber = 6;
     };
     class M_Titan_AT;
     class GVAR(ATGM): M_Titan_AT
@@ -14,7 +16,7 @@ class CfgAmmo{
         airLock = 1;
         allowAgainstInfantry = 1;
         explosive = 0.8;
-        hit = 125;
+        hit = 140;
         caliber = 3;
         indirectHit = 25;
         initTime = 0.1;

@@ -7,4 +7,8 @@
 "cra_vehicles_springbok_coax"
 
 #define UNIT_LIST \
-"cra_vehicles_springbok_ifv"
+"cra_vehicles_springbok_ifv", \
+"cra_vehicles_springbok_ifvb", \
+"cra_vehicles_springbok_apc", \
+"cra_vehicles_springbok_mgs", \
+"cra_vehicles_springbok_aa"
