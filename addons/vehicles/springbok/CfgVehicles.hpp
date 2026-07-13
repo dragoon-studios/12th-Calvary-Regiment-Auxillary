@@ -237,7 +237,7 @@ class CfgVehicles {
 			};
 		};
 
-			class TextureSources {
+		class TextureSources {
 				class Default {
 					displayName = "UNSC";
 					author = AUTHOR;
@@ -270,6 +270,30 @@ class CfgVehicles {
 		faction = QEGVAR(faction,cra);
 		editorsubcategory = QEGVAR(edsubcat,apc);
 		transportSoldier = 4;
+		class TextureSources {
+				class Default {
+					displayName = "UNSC";
+					author = AUTHOR;
+					textures[] = {"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Body_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
+					factions[] = {QEGVAR(faction,cra)};
+				};
+				class OneOne: Default {
+					displayName = "1-1";
+					textures[] = {QPATHTOF(data\M511_Body_OneOne_co.paa),"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
+				};
+				class OneTwo: Default {
+					displayName = "1-2";
+					textures[] = {QPATHTOF(data\M511_Body_OneTwo_co.paa),"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
+				};
+				class OneThree: Default {
+					displayName = "1-3";
+					textures[] = {QPATHTOF(data\M511_Body_OneThree_co.paa),"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
+				};
+				class OneZero: Default {
+					displayName = "1-0";
+					textures[] = {QPATHTOF(data\M511_Body_OneZero_co.paa),"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
+			};
+		};
 		class Turrets: Turrets {
 			class MainTurret: MainTurret {
 				class HitPoints {
@@ -289,6 +313,8 @@ class CfgVehicles {
 						visual = "vez";
 						passThrough = 0.5;
 					};
+					weapons[] = {QGVAR(mgs),"Laserdesignator_mounted"};
+					magazines[] = {QGVAR(MGS_HE),QGVAR(MGS_AP),"Laserbatteries"};
 				};
 			};
 			class CommandersTurret: CommandersTurret {

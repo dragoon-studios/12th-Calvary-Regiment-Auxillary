@@ -22,6 +22,9 @@ class CfgWeapons {
 	class TKE_FCFHelm_BASE: TKE_Helmet_Base {
 		class ItemInfo;
 	};
+	class OPTRE_Ins_BJ_Helmet: H_HelmetB {
+		class ItemInfo;
+	};
     class ACE_SpraypaintBlack;
     class GVAR(Spraycan): ACE_SpraypaintBlack {
         author = AUTHOR;
@@ -36,6 +39,10 @@ class CfgWeapons {
 		class ItemInfo;
 	};
     #include "cfg\Uniforms.hpp"
+	class OPTRE_Ins_BJ_Armor: V_PlateCarrier1_rgr {
+		class ItemInfo;
+	};
+
     #include "cfg\Vests.hpp"
 	#include "cfg\Weapons.hpp"
 	#include "cfg\Mementos.hpp"

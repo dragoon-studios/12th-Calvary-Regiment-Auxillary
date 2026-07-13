@@ -36,4 +36,12 @@ class CfgMagazines{
         count = 1500;
         tracersEvery = 1;
     };
+    class DMNS_24ARnd_105mm_SAPHE;
+    class DMNS_24Rnd_105mm_HEAT;
+    class GVAR(MGS_HE): DMNS_24ARnd_105mm_SAPHE {
+        count = 12;
+    };
+    class GVAR(MGS_AP): DMNS_24Rnd_105mm_HEAT {
+        count = 12;
+    };
 };

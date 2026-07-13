@@ -71,6 +71,10 @@ class CfgEditorSubcategories {
 		displayName = "Statics";
 	};
 
+	class EGVAR(edsubcat,aa) {
+		displayName = "Anti-Air";
+	};
+
 	class EGVAR(edsubcat,turrets) {
 		displayName = "Turrets";
 	};

@@ -155,3 +155,14 @@ class GHELMET(heavy): TKE_FCFHelm_BASE{
         HEAVY_HELMET_PROTECTION;
     };
 };
+class GHELMET(bj): OPTRE_Ins_BJ_Helmet {
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] Battlejumper Helmet";
+    hiddenSelectionsTextures[] = {QPATHTOF(data\bj\helmet_co.paa)};
+    subItems[] = {"Integrated_NVG_TI_1_F"};
+    class ItemInfo: ItemInfo{
+        HEAVY_HELMET_PROTECTION;
+    };
+};

@@ -121,4 +121,9 @@ class CfgWeapons {
             };
         };
     };
+    class DMNS_105mm_M511;
+    class GVAR(mgs): DMNS_105mm_M511
+    {
+        magazines[] = {QGVAR(MGS_HE),QGVAR(MGS_AP)};
+    };
 };

@@ -21,7 +21,7 @@ class GUNIT(Base): O_Soldier_base_F
 	hiddenSelectionsMaterials[] = {"\TKE_Kuiper_Engagements\TKE_Uniforms\data\TKE_uniform.rvmat"};
 	faction = QEGVAR(faction,urf);
 	editorCategory = QEGVAR(edcat,urf);
-	editorSubcategory = QEGVAR(edsubcat,infantry);
+	editorSubcategory = "EdSubcat_Personnel";
 	side = 0;
 	identityTypes[] = {QGVAR(Insurrectionist),QGVAR(Insurrectionist_Gear),"LanguageENG_F"};
 	class EventHandlers: DefaultEventHandlers {
@@ -248,53 +248,6 @@ class GUNIT(rifleman): GUNIT(Base)
 	displayName = "Rifleman";
 	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-};
-class GUNIT(breacher): GUNIT(rifleman)
-{
-	scope = 2;
-	scopeCurator = 2;
-	author = AUTHOR;
-	displayName = "Breacher";
-	weapons[] = {"TCP_sgun_M45","Throw","Put"};
-	respawnWeapons[] = {"TCP_sgun_M45","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),"HandGrenade","HandGrenade"};
-	backpack = "TCP_B_Rifleman_5_M2_Buttpack_Green";
-};
-class GUNIT(marksman): GUNIT(rifleman)
-{
-	scope = 2;
-	scopeCurator = 2;
-	author = AUTHOR;
-	displayName = "Marksman";
-	weapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag_Dual"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag_Dual"),"HandGrenade","HandGrenade"};
-	headgearList[] = {
-		QGHELMET(medium), 0.3,
-		QGHELMET(mediumv2), 0.3,
-		QGHELMET(mediumv3), 0.3,
-		QGHELMET(mediumv4), 0.3,
-		QGHELMET(mediumv5), 0.3,
-		QGHELMET(mediumv6), 0.3,
-		QGHELMET(mediumv7), 0.3,
-		QGHELMET(mediumv8), 0.3,
-		QGHELMET(mediumv9), 0.3,
-		QGHELMET(mediumv10), 0.3,
-		QGHELMET(mediumv11), 0.3,
-		QGHELMET(mediumv12), 0.3,
-		QGHELMET(mediumv13), 0.3,
-		"TCP_H_boonieHat_Folded_Left_Woodland", 0.6,
-		"TCP_H_boonieHat_Folded_Right_Woodland", 0.6,
-		"TCP_H_boonieHat_Folded_Woodland", 0.6,
-		"TCP_H_boonieHat_Black", 0.6,
-		"TCP_H_boonieHat_Folded_Left_Black", 0.6,
-		"TCP_H_boonieHat_Folded_Right_Black", 0.6,
-		"TCP_H_boonieHat_Folded_Black", 0.6,
-		"H_Watchcap_khk", 0.6,
-	};
-	backpack = "TCP_B_Marksman_3_M43_Medium_Rucksack_Field_M35_Buttpack_Green";
 };
 class GUNIT(radio): GUNIT(rifleman)
 {

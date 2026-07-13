@@ -11,9 +11,9 @@ class CfgMods {
 		description = "12th Calvary - Auxillery ";
 		overview = "12th Calvary - Auxillery ";
 
-		picture = QPATHTOF(data\moktech_industries_logo.paa);
-		logo = QPATHTOF(data\moktech_industries_logo.paa);
-		logoOver = QPATHTOF(data\moktech_industries_logo.paa);
-		logoSmall = QPATHTOF(data\moktech_industries_logo.paa);
+		picture = QPATHTOF(data\logo.paa);
+		logo = QPATHTOF(data\logo.paa);
+		logoOver = QPATHTOF(data\logo.paa);
+		logoSmall = QPATHTOF(data\logo.paa);
 	};
 };

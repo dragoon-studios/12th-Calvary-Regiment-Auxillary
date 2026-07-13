@@ -2,11 +2,16 @@ class DefaultEventHandlers;
 class CfgVehicles {
     #include "cfg\Backpacks.hpp"
     #include "cfg\Units.hpp"
+    #include "cfg\BJ_Units.hpp"
     class OPTRE_M411_APC_UNSC;
     class OPTRE_M412_IFV_INS;
     class OPTRE_M413_MGS_INS;
     class OPTRE_M494_INS;
     class OPTRE_M493_M37_Ins;
+    class FCF_APC_U;
+    class FCF_APC_IFV;
+    class FCF_APC_MGS;
+    class FCF_APC_AA;
     #include "vehicles\APCs.hpp"
     class FCF_Nomad;
     class TCP_B_UNSC_A_M274R;
@@ -25,6 +30,14 @@ class CfgVehicles {
     class TCP_B_UNSC_A_LAAG_M41;
     class TCP_B_UNSC_A_ALIM_M68A;
     class TCP_B_UNSC_A_ALIM_M68B;
+    class OPTRE_AIE_486H_Static_HMG_Innie;
+    class OPTRE_AIE_486H_Low_Static_HMG_Innie;
+    class OPTRE_M460AGL_Static_GMG_innie;
+    class OPTRE_M460AGL_Low_Static_GMG_innie;
+    class OPTRE_Static_FG75;
+    class OPTRE_AU_44_INS_Mortar;
+    class B_T_Static_AT_F;
+    class B_T_Static_AA_F;
     #include "vehicles\Statics.hpp"
 
     class WSD_AlbatrossInnie;

@@ -4,7 +4,8 @@
 #define ITEM_LIST \
 "cra_vehicles_springbok_30mm", \
 "cra_vehicles_springbok_ATGM", \
-"cra_vehicles_springbok_coax"
+"cra_vehicles_springbok_coax", \
+"cra_vehicles_springbok_mgs"
 
 #define UNIT_LIST \
 "cra_vehicles_springbok_ifv", \

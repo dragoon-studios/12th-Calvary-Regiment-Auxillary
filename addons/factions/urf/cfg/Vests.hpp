@@ -26,3 +26,13 @@ class GVEST(heavy): TCP_V_M43A_GungnirL_1_Base{
         HEAVY_VEST_PROTECTION;
     };
 };
+class GVEST(bj): OPTRE_Ins_BJ_Armor{
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] Battlejumper Vest";
+    hiddenSelectionsTextures[] = {QPATHTOF(data\bj\arms_co.paa),QPATHTOF(data\bj\chest_co.paa),QPATHTOF(data\bj\legs_co.paa)};
+    class ItemInfo: ItemInfo{
+        HEAVY_VEST_PROTECTION;
+    };
+};

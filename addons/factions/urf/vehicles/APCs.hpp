@@ -263,3 +263,83 @@ class GVAR(oryx_mgs): OPTRE_M493_M37_Ins{
         };
     };
 };
+class GVAR(bulldog): FCF_APC_U
+{
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "M90 Bulldog APC";
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,apc);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa)};
+    class PlateInfos
+    {
+        name = "spz";
+        color[] = {0,0,0,1};
+        plateFont = "Denmark";
+        plateFormat = "URF-###";
+        plateLetters = "0123456789";
+    };
+};
+class GVAR(bulldog_ifv): FCF_APC_IFV
+{
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "M90 Bulldog IFV";
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,apc);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCTurrets_FCF_CO.paa"};
+    class PlateInfos
+    {
+        name = "spz";
+        color[] = {0,0,0,1};
+        plateFont = "Denmark";
+        plateFormat = "URF-###";
+        plateLetters = "0123456789";
+    };
+};
+class GVAR(bulldog_mgs): FCF_APC_MGS
+{
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "M90 Bulldog MGS";
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,apc);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCATTurret_FCF_CO.paa"};
+    class PlateInfos
+    {
+        name = "spz";
+        color[] = {0,0,0,1};
+        plateFont = "Denmark";
+        plateFormat = "URF-###";
+        plateLetters = "0123456789";
+    };
+};
+class GVAR(bulldog_aa): FCF_APC_AA
+{
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "M90 Bulldog SPAAG";
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,apc);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCTurrets_FCF_CO.paa"};
+    class PlateInfos
+    {
+        name = "spz";
+        color[] = {0,0,0,1};
+        plateFont = "Denmark";
+        plateFormat = "URF-##";
+        plateLetters = "0123456789";
+    };
+};

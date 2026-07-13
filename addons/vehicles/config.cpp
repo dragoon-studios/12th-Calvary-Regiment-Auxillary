@@ -19,6 +19,42 @@ class CfgPatches {
     };
 };
 
+class SensorTemplateMan;
+class DefaultVehicleSystemsDisplayManagerLeft
+{
+	class Components;
+};
+class DefaultVehicleSystemsDisplayManagerRight
+{
+	class Components;
+};
+class VehicleSystemsTemplateLeftDriver: DefaultVehicleSystemsDisplayManagerLeft
+{
+	class Components: Components
+	{
+		class SensorsDisplay
+		{
+			componentType = "SensorsDisplayComponent";
+			range[] = {15};
+			showTargetTypes = "2047";
+			resource = "RscCustomInfoSensors";
+		};
+	};
+};
+class VehicleSystemsTemplateRightDriver: DefaultVehicleSystemsDisplayManagerRight
+{
+	class Components: Components
+	{
+		class SensorsDisplay
+		{
+			componentType = "SensorsDisplayComponent";
+			range[] = {15};
+			showTargetTypes = "2047";
+			resource = "RscCustomInfoSensors";
+		};
+	};
+};
+
 #include "CfgEditorCategories.hpp"
 #include "CfgEditorSubcategories.hpp"
 #include "CfgVehicles.hpp"
