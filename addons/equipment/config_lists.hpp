@@ -97,6 +97,22 @@
 "cra_equipment_helmet_CH43A_Roscoe_gry", \
 "cra_equipment_helmet_CH43A_Roscoe_gry_ChinstrapOffset", \
 "cra_equipment_helmet_ECH43A_Roscoe_gry", \
-"cra_equipment_helmet_ECH43A_Roscoe_DP_gry"
+"cra_equipment_helmet_ECH43A_Roscoe_DP_gry", \
+"cra_equipment_helmet_CH43A_Carmine", \
+"cra_equipment_helmet_CH43A_Carmine_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Carmine", \
+"cra_equipment_helmet_ECH43A_Carmine_DP", \
+"cra_equipment_helmet_CH43A_Carmine_olv", \
+"cra_equipment_helmet_CH43A_Carmine_olv_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Carmine_olv", \
+"cra_equipment_helmet_ECH43A_Carmine_DP_olv", \
+"cra_equipment_helmet_CH43A_Carmine_wht", \
+"cra_equipment_helmet_CH43A_Carmine_wht_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Carmine_wht", \
+"cra_equipment_helmet_ECH43A_Carmine_DP_wht", \
+"cra_equipment_helmet_CH43A_Carmine_gry", \
+"cra_equipment_helmet_CH43A_Carmine_gry_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Carmine_gry", \
+"cra_equipment_helmet_ECH43A_Carmine_DP_gry"
 
 #define UNIT_LIST \
