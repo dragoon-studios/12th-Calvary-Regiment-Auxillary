@@ -11,11 +11,7 @@
         MACRO_ADDITEM(kat_bloodIV_AB_N_500,5);\
         MACRO_ADDITEM(kat_bloodIV_B_500,5);\
         MACRO_ADDITEM(kat_bloodIV_B_N_500,5);\
-        MACRO_ADDITEM(EGVAR(props_medical,Bacta_spray_Item_Base),10);\
-        MACRO_ADDITEM(EGVAR(props_medical,Injector_item_Symoxin),20);\
-        MACRO_ADDITEM(EGVAR(props_medical,Injector_item_Batrox),20);\
-        MACRO_ADDITEM(EGVAR(props_medical,Bacta_Item_500),20);\
-        MACRO_ADDITEM(EGVAR(props_medical,Bacta_Item_1000),20);\
+        MACRO_ADDITEM(kat_Painkiller,10);\
     };\
     class TransportMagazines\
     {\
@@ -32,18 +28,15 @@
         MACRO_ADDITEM(ACE_packingBandage,100);\
         MACRO_ADDITEM(ACE_elasticBandage,100);\
         MACRO_ADDITEM(ACE_quikclot,50);\
-        MACRO_ADDITEM(EGVAR(props_medical,bacta_patch_item_Base),10);\
-        MACRO_ADDITEM(EGVAR(props_medical,Bacta_spray_Item_Base),10);\
-        MACRO_ADDITEM(EGVAR(props_medical,Injector_item_Symoxin),20);\
-        MACRO_ADDITEM(EGVAR(props_medical,Injector_item_Batrox),20);\
-        MACRO_ADDITEM(kat_bloodIV_O_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_O_N_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_A_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_A_N_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_AB_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_AB_N_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_B_500,15);\
-        MACRO_ADDITEM(kat_bloodIV_B_N_500,15);\
+        MACRO_ADDITEM(kat_Painkiller,10);\
+        MACRO_ADDITEM(kat_bloodIV_O,15);\
+        MACRO_ADDITEM(kat_bloodIV_O_N,15);\
+        MACRO_ADDITEM(kat_bloodIV_A,15);\
+        MACRO_ADDITEM(kat_bloodIV_A_N,15);\
+        MACRO_ADDITEM(kat_bloodIV_AB,15);\
+        MACRO_ADDITEM(kat_bloodIV_AB_N,15);\
+        MACRO_ADDITEM(kat_bloodIV_B,15);\
+        MACRO_ADDITEM(kat_bloodIV_B_N,15);\
     };\
     class TransportMagazines\
     {\
@@ -61,13 +54,12 @@
 
 #define VEHICLE_CARGO_BASE class ACE_Cargo {\
         class Cargo {\
-            CARGO_XX(EGVAR(props_crates,resupply_open),1);\
+            CARGO_XX(cra_logistics_resupply_closed,1);\
         };\
     }
 
 #define VEHICLE_CARGO_HELI class ACE_Cargo {\
     class Cargo {\
-        CARGO_XX(EGVAR(props_crates,resupply_open),1);\
-        CARGO_XX(EGVAR(props_crates,single_closed),1);\
+        CARGO_XX(cra_logistics_resupply_closed,1);\
     };\
 }

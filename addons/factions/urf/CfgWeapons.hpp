@@ -46,4 +46,6 @@ class CfgWeapons {
     #include "cfg\Vests.hpp"
 	#include "cfg\Weapons.hpp"
 	#include "cfg\Mementos.hpp"
+
+	#include "vehicles\weapons\VLS.hpp"
 };

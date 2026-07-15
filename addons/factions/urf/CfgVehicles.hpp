@@ -26,6 +26,9 @@ class CfgVehicles {
     class OPTRE_m1015_mule_fuel_ins;
     class OPTRE_m1015_mule_medical_ins;
     class OPTRE_m1015_mule_repair_ins;
+    class DMNS_RVGR14_FAV;
+    class DMNS_RVGR14_LRV_Armed;
+    class OPTRE_m1015_mule_mlr_ins;
     #include "vehicles\Cars.hpp"
     class TCP_B_UNSC_A_LAAG_M41;
     class TCP_B_UNSC_A_ALIM_M68A;
@@ -38,7 +41,26 @@ class CfgVehicles {
     class OPTRE_AU_44_INS_Mortar;
     class B_T_Static_AT_F;
     class B_T_Static_AA_F;
+    class OPTRE_X_ELF_L_236_Radar_Bunker_System;
     #include "vehicles\Statics.hpp"
+	class OPTRE_M808B_INS;
+    class OPTRE_M808BM_UNSC;
+    class OPTRE_M808R_Engineer_INS;
+    class OPTRE_M808B2;
+    class OPTRE_M808S;
+	class Car;
+	class Car_F: Car {
+		class AnimationSources;
+	};
+	class Wheeled_APC_F: Car_F {
+		class Turrets;
+	};
+	class AFV_Wheeled_01_base_F: Wheeled_APC_F {
+		class Turrets: Turrets {
+			class MainTurret;
+		};
+	};
+    #include "vehicles\Tanks.hpp"
 
     class WSD_AlbatrossInnie;
     class OPTRE_Pelican_unarmed_ins;
@@ -53,5 +75,27 @@ class CfgVehicles {
     class O_Heli_Transport_04_repair_F;
     class O_Heli_Transport_04_covered_F;
     #include "aircraft\Transports.hpp"
+	class UGV_01_base_F: Car_F {
+		class AnimationSources: AnimationSources {
+            class muzzle_hide_GMG;
+            class muzzle_hide_MG;
+            class muzzle_rot_GMG;
+            class muzzle_rot_MG;
+        };
+	};
+	class UGV_01_rcws_base_F: UGV_01_base_F
+	{
+        class AnimationSources: AnimationSources{};
+		class Turrets
+		{
+			class CargoTurret_01;
+            class MainTurret;
+		};
+	};
+
+    #include "vehicles\Drones.hpp"
+
+    #include "vehicles\MissileSystem.hpp"
+
     #include "groundholders.hpp"
 };

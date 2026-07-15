@@ -10,20 +10,23 @@ class XtdGearModels {
 
 			class camo {
 				changeingame = 0;
-				values[] = {"Brown", "Gray", "Olive", "White"};
+				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
-				class Gray { label = "Gray"; };
+				class Grey { label = "Grey"; };
 				class Olive { label = "Olive"; };
 				class White { label = "White"; };
 			};
 
 			class name {
 				changeingame = 0;
-				values[] = {"Bruska", "Marlowe", "Roscoe"};
+				values[] = {"Bruska", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };
+				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
+				class Moca { label = "Moca"; };
+				class Robertsor { label = "Robertsor"; };
 				class Roscoe { label = "Roscoe"; };
 			};
 		};
@@ -34,20 +37,23 @@ class XtdGearModels {
 
 			class camo {
 				changeingame = 0;
-				values[] = {"Brown", "Gray", "Olive", "White"};
+				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
-				class Gray { label = "Gray"; };
+				class Grey { label = "Grey"; };
 				class Olive { label = "Olive"; };
 				class White { label = "White"; };
 			};
 
 			class name {
 				changeingame = 0;
-				values[] = {"Bruska", "Marlowe", "Roscoe"};
+				values[] = {"Bruska", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };
+				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
+				class Moca { label = "Moca"; };
+				class Robertsor { label = "Robertsor"; };
 				class Roscoe { label = "Roscoe"; };
 			};
 		};

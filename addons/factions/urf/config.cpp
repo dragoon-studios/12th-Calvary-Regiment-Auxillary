@@ -20,7 +20,13 @@ class CfgPatches {
         VERSION_CONFIG;
     };
 };
+class SensorTemplateDataLink;
+class DefaultVehicleSystemsDisplayManagerLeft;
+class DefaultVehicleSystemsDisplayManagerRight;
 
+#include "CfgAmmo.hpp"
+#include "CfgMagazines.hpp"
+#include "CfgSoundSets.hpp"
 #include "CfgWeapons.hpp"
 #include "CfgVehicles.hpp"
 #include "CfgGlasses.hpp"

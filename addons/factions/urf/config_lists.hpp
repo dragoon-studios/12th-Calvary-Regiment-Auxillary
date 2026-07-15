@@ -63,7 +63,8 @@
 "cra_Memento_syringe", \
 "cra_Memento_woodensculpture", \
 "cra_Memento_tooth", \
-"cra_Memento_letter"
+"cra_Memento_letter", \
+"cra_factions_urf_VLS"
 
 #define UNIT_LIST \
 "cra_factions_urf_backpack_at_predef", \
@@ -74,6 +75,7 @@
 "cra_factions_urf_unit_rifleman", \
 "cra_factions_urf_unit_radio", \
 "cra_factions_urf_unit_autorifleman", \
+"cra_factions_urf_unit_marksman", \
 "cra_factions_urf_unit_lightat", \
 "cra_factions_urf_unit_lightaa", \
 "cra_factions_urf_unit_at", \
@@ -100,10 +102,11 @@
 "cra_factions_urf_bison_mgs", \
 "cra_factions_urf_oryx", \
 "cra_factions_urf_oryx_mgs", \
-"cra_factions_urf_bulldog", \
-"cra_factions_urf_bulldog_ifv", \
-"cra_factions_urf_bulldog_mgs", \
-"cra_factions_urf_bulldog_aa", \
+"cra_factions_urf_Bullfrog", \
+"cra_factions_urf_Bullfrog_ifv", \
+"cra_factions_urf_Bullfrog_mgs", \
+"cra_factions_urf_Bullfrog_aa", \
+"cra_factions_urf_Anvil", \
 "cra_factions_urf_Nomad", \
 "cra_factions_urf_mongoose", \
 "cra_factions_urf_warthog", \
@@ -117,6 +120,9 @@
 "cra_factions_urf_mule_fuel", \
 "cra_factions_urf_mule_medical", \
 "cra_factions_urf_mule_repair", \
+"cra_factions_urf_ravager", \
+"cra_factions_urf_ravager_armed", \
+"cra_factions_urf_mule_mlr", \
 "cra_factions_urf_LAAG", \
 "cra_factions_urf_M68A", \
 "cra_factions_urf_M68B", \
@@ -128,6 +134,14 @@
 "cra_factions_urf_Mortar", \
 "cra_factions_urf_spike_AT", \
 "cra_factions_urf_stinger_AA", \
+"cra_factions_urf_radar", \
+"cra_factions_urf_scorpion", \
+"cra_factions_urf_scorpion_mg", \
+"cra_factions_urf_scorpion_eng", \
+"cra_factions_urf_sundevil", \
+"cra_factions_urf_sundevil_a1", \
+"cra_factions_urf_bastion", \
+"cra_factions_urf_scorpion_s", \
 "cra_factions_urf_albatross", \
 "cra_factions_urf_pelican_unarmed", \
 "cra_factions_urf_pelican_armed", \
@@ -139,4 +153,8 @@
 "cra_factions_urf_taru_box", \
 "cra_factions_urf_taru_medevac", \
 "cra_factions_urf_taru_repair", \
-"cra_factions_urf_taru_covered"
+"cra_factions_urf_taru_covered", \
+"cra_factions_urf_stomper", \
+"cra_factions_urf_VLS_Base", \
+"cra_factions_urf_VLS", \
+"cra_factions_urf_VLS_AA"

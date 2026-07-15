@@ -15,4 +15,8 @@ class CfgEditorCategories
 	class EGVAR(edcat,Statics) {
 		displayName = "[12th] Statics";
 	};
+
+	class EGVAR(edcat,cra) {
+		displayName = "[12th] UNSCDF";
+	};
 };

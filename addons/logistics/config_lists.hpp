@@ -3,5 +3,5 @@
 
 #define ITEM_LIST \
 
-
 #define UNIT_LIST \
+"cra_logistics_resupply_closed"

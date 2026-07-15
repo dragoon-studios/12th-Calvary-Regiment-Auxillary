@@ -273,6 +273,17 @@ class GUNIT(autorifleman): GUNIT(rifleman)
 	respawnMagazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"HandGrenade","HandGrenade"};
 	backpack = "TCP_B_Autorifleman_1_M43_Medium_Rucksack_Assault_M2_Buttpack_Olive";
 };
+class GUNIT(marksman): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Marksman";
+	weapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
+	respawnWeapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+};
 class GUNIT(lightat): GUNIT(rifleman)
 {
 	scope = 2;

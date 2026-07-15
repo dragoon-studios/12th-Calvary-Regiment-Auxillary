@@ -200,3 +200,41 @@ class GVAR(mule_repair): OPTRE_m1015_mule_repair_ins
     editorSubcategory = QEGVAR(edsubcat,Transports);
     crew = QGUNIT(rifleman);
 };
+class GVAR(ravager): DMNS_RVGR14_FAV
+{
+    displayName = "Ravager";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,Transports);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {"Foundries\DMNS_Soft\Ravager_Hog\Data\Body_Insurgent_co.paa"};
+};
+class GVAR(ravager_armed): DMNS_RVGR14_LRV_Armed
+{
+    displayName = "Ravager (Armed)";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,Transports);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {"Foundries\DMNS_Soft\Ravager_Hog\Data\Body_Insurgent_co.paa","Foundries\DMNS_Soft\Ravager_Hog\Data\Gunner_Seat_Insurgent_co.paa"};
+};
+class GVAR(mule_mlr): OPTRE_m1015_mule_mlr_ins
+{
+    displayName = "M1015 Mule (MLR)";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,arty);
+    crew = QGUNIT(rifleman);
+};

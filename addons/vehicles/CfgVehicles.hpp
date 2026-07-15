@@ -9,6 +9,7 @@ class CfgVehicles {
 		{
 			class SensorsManagerComponent;
 		};
+		class ACE_SelfActions;
         class ACE_Actions {
             class ACE_MainActions {
                 class GVAR(selectCamo) {
@@ -100,6 +101,53 @@ class CfgVehicles {
 	};
 	class Car_F: Car
 	{
+		TFAR_hasIntercom = 1;
+		class ACE_SelfActions: ACE_SelfActions
+		{
+			class TFAR_IntercomChannel
+			{
+				displayName = "$STR_tfar_core_Intercom_ACESelfAction_Name";
+				condition = "true";
+				statement = "";
+				icon = "";
+				class TFAR_IntercomChannel_disabled
+				{
+					displayName = "Disabled";
+					condition = "[_target,_player,-1] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,-1] call TFAR_fnc_setIntercomChannel";
+				};
+				class TFAR_IntercomChannel_1
+				{
+					displayName = "$STR_tfar_core_Intercom_ACESelfAction_Channel1";
+					condition = "[_target,_player,0] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,0] call TFAR_fnc_setIntercomChannel";
+				};
+				class TFAR_IntercomChannel_2
+				{
+					displayName = "$STR_tfar_core_Intercom_ACESelfAction_Channel2";
+					condition = "[_target,_player,1] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,1] call TFAR_fnc_setIntercomChannel";
+				};
+				class TFAR_IntercomChannel_Misc_1
+				{
+					displayName = "Misc channel 1";
+					condition = "[_target,_player,2] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,2] call TFAR_fnc_setIntercomChannel";
+				};
+				class TFAR_IntercomChannel_Misc_2
+				{
+					displayName = "Misc channel 2";
+					condition = "[_target,_player,3] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,3] call TFAR_fnc_setIntercomChannel";
+				};
+				class TFAR_IntercomChannel_Misc_3
+				{
+					displayName = "Misc channel 3";
+					condition = "[_target,_player,4] call TFAR_fnc_canSetIntercomChannel";
+					statement = "[_target,_player,4] call TFAR_fnc_setIntercomChannel";
+				};
+			};
+		};
 		class Components: Components
 		{
 			class SensorsManagerComponent: SensorsManagerComponent

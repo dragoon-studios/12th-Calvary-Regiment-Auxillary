@@ -263,11 +263,11 @@ class GVAR(oryx_mgs): OPTRE_M493_M37_Ins{
         };
     };
 };
-class GVAR(bulldog): FCF_APC_U
+class GVAR(Bullfrog): FCF_APC_U
 {
     scope = 2;
     scopeCurator = 2;
-    displayName = "M90 Bulldog APC";
+    displayName = "M90 Bullfrog APC";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
     editorCategory = QEGVAR(edcat,urf);
@@ -283,11 +283,11 @@ class GVAR(bulldog): FCF_APC_U
         plateLetters = "0123456789";
     };
 };
-class GVAR(bulldog_ifv): FCF_APC_IFV
+class GVAR(Bullfrog_ifv): FCF_APC_IFV
 {
     scope = 2;
     scopeCurator = 2;
-    displayName = "M90 Bulldog IFV";
+    displayName = "M90 Bullfrog IFV";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
     editorCategory = QEGVAR(edcat,urf);
@@ -303,11 +303,11 @@ class GVAR(bulldog_ifv): FCF_APC_IFV
         plateLetters = "0123456789";
     };
 };
-class GVAR(bulldog_mgs): FCF_APC_MGS
+class GVAR(Bullfrog_mgs): FCF_APC_MGS
 {
     scope = 2;
     scopeCurator = 2;
-    displayName = "M90 Bulldog MGS";
+    displayName = "M90 Bullfrog MGS";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
     editorCategory = QEGVAR(edcat,urf);
@@ -323,15 +323,15 @@ class GVAR(bulldog_mgs): FCF_APC_MGS
         plateLetters = "0123456789";
     };
 };
-class GVAR(bulldog_aa): FCF_APC_AA
+class GVAR(Bullfrog_aa): FCF_APC_AA
 {
     scope = 2;
     scopeCurator = 2;
-    displayName = "M90 Bulldog SPAAG";
+    displayName = "M90 Bullfrog SPAAG";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
     editorCategory = QEGVAR(edcat,urf);
-    editorSubcategory = QEGVAR(edsubcat,apc);
+    editorSubcategory = QEGVAR(edsubcat,aa);
     crew = QGUNIT(rifleman);
     hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCTurrets_FCF_CO.paa"};
     class PlateInfos
@@ -341,5 +341,29 @@ class GVAR(bulldog_aa): FCF_APC_AA
         plateFont = "Denmark";
         plateFormat = "URF-##";
         plateLetters = "0123456789";
+    };
+};
+class O_MBT_02_arty_F;
+class GVAR(Anvil): O_MBT_02_arty_F
+{
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "M76 Anvil SPG";
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,arty);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {QPATHTOF(data\tank\Varsuk2.paa),QPATHTOF(data\tank\Scorcher.paa),QPATHTOF(data\tank\Varsuk1.paa),QPATHTOF(data\drones\Turret.paa),QPATHTOF(data\tank\CamoNet.paa)};
+    class TextureSources
+    {
+        class URF
+        {
+            displayName = "URF";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\tank\Varsuk2.paa),QPATHTOF(data\tank\Scorcher.paa),QPATHTOF(data\tank\Varsuk1.paa),QPATHTOF(data\drones\Turret.paa),QPATHTOF(data\tank\CamoNet.paa)};
+            factions[] = {QEGVAR(faction,urf)};
+        };
     };
 };

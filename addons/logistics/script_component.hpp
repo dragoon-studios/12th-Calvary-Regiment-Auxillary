@@ -14,5 +14,7 @@
     #define DEBUG_SETTINGS DEBUG_SETTINGS_LOGISTICS
 #endif
 
+#define SEARCH_RADIUS 10
+
 #include "\z\cra\addons\main\script_macros.hpp"
 #include "script_macros.hpp"

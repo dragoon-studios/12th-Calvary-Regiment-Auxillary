@@ -56,10 +56,10 @@ class CfgVehicles {
 	class GVAR(base): OPTRE_M494 {
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M494 Oryx IFV";
+		displayName = "[12th] M494 Oryx IFV";
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
 		maxSpeed = 125;
 		armor = 800;
 		enginePower = "600";

@@ -133,3 +133,26 @@ class GVAR(stinger_AA): B_T_Static_AA_F
     editorSubcategory = QEGVAR(edsubcat,aa);
     crew = QGUNIT(rifleman);
 };
+class GVAR(radar): OPTRE_X_ELF_L_236_Radar_Bunker_System
+{
+    displayName = "X-ELF-L 236 Radar Bunker System";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,urf);
+    editorCategory = QEGVAR(edcat,urf);
+    editorSubcategory = QEGVAR(edsubcat,aa);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {
+        QPATHTOF(data\decal_ca.paa),
+        "\OPTRE_Buildings2\Radar_Bunker\data\Radar\Radar_co.paa",
+        QPATHTOF(data\Bunker_co.paa),
+        "\OPTRE_Buildings2\Radar_Bunker\data\Computer_co.paa",
+        "\OPTRE_Buildings2\Radar_Bunker\data\Glass_ca.paa",
+        "\OPTRE_Buildings2\Radar_Bunker\data\Metal_co.paa",
+        "\OPTRE_Buildings2\Radar_Bunker\data\SmartBoard_co.paa",
+        QPATHTOF(data\SmartBoard Screen_ca.paa)
+    };
+    class TextureSources{};
+};

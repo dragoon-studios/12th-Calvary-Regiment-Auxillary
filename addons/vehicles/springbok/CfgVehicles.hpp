@@ -31,16 +31,30 @@ class CfgVehicles {
 	class GVAR(ifv): DMNS_M511_Springbok_IFV {
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M511 Springbok IFV-A";
+		cra_vehicles_hasCamos = 1;
+		TFAR_hasIntercom = 1;
+		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
+		tf_hasLRradio = 1;
+		tf_isolatedAmount = 0.4;
+		displayName = "[12th] M511 Springbok IFV-A";
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
+		ace_cargo_space = 5;
+		fuelCapacity = 150;
+		tf_range = 120000;
+		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};
+		class Sounds{
+			soundSetsExt[] = {"Afv_Wheeled_01_Engine_RPM0_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM1_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM2_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM3_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM4_EXT_SoundSet","Afv_Wheeled_01_Stress_EXT_SoundSet","Afv_Wheeled_01_Rain_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_EXT_SoundSet","","Afv_Wheeled_01_Movement_Dirt_Ext_01_SoundSet"};
+			soundSetsInt[] = {"Afv_Wheeled_01_Engine_RPM0_INT_SoundSet","Afv_Wheeled_01_Engine_RPM1_INT_SoundSet","Afv_Wheeled_01_Engine_RPM2_INT_SoundSet","Afv_Wheeled_01_Engine_RPM3_INT_SoundSet","Afv_Wheeled_01_Engine_RPM4_INT_SoundSet","Afv_Wheeled_01_Rattling_INT_SoundSet","Afv_Wheeled_01_Stress_INT_SoundSet","Afv_Wheeled_01_Rain_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_INT_SoundSet","","Tanks_Material_Strain_Int_SoundSet"};
+		};
 		class TextureSources {
 			class Default {
 				displayName = "UNSC";
 				author = AUTHOR;
 				textures[] = {"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Body_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_ifv_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_aa_co.paa"};
 				factions[] = {QEGVAR(faction,cra)};
+				cra_vehicles_scope = 1;
 			};
 			class OneOne: Default {
 				displayName = "1-1";
@@ -167,13 +181,18 @@ class CfgVehicles {
 	class GVAR(ifvb): GVAR(ifv) {
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M511 Springbok IFV-B";
+		displayName = "[12th] M511 Springbok IFV-B";
+		cra_vehicles_hasCamos = 1;
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
 		maxSpeed = 150;
 		maximumLoad = 4000;
 		enginePower = 425.5;
+		class Sounds{
+			soundSetsExt[] = {"Afv_Wheeled_01_Engine_RPM0_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM1_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM2_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM3_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM4_EXT_SoundSet","Afv_Wheeled_01_Stress_EXT_SoundSet","Afv_Wheeled_01_Rain_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_EXT_SoundSet","","Afv_Wheeled_01_Movement_Dirt_Ext_01_SoundSet"};
+			soundSetsInt[] = {"Afv_Wheeled_01_Engine_RPM0_INT_SoundSet","Afv_Wheeled_01_Engine_RPM1_INT_SoundSet","Afv_Wheeled_01_Engine_RPM2_INT_SoundSet","Afv_Wheeled_01_Engine_RPM3_INT_SoundSet","Afv_Wheeled_01_Engine_RPM4_INT_SoundSet","Afv_Wheeled_01_Rattling_INT_SoundSet","Afv_Wheeled_01_Stress_INT_SoundSet","Afv_Wheeled_01_Rain_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_INT_SoundSet","","Tanks_Material_Strain_Int_SoundSet"};
+		};
 		class Turrets: Turrets {
 			class MainTurret: MainTurret {
 				weapons[] = {QGVAR(coax),QGVAR(ATGM)};
@@ -190,10 +209,23 @@ class CfgVehicles {
 	class GVAR(apc): DMNS_M511_Springbok_APC {
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M511 Springbok APC";
+		displayName = "[12th] M511 Springbok APC";
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
+		cra_vehicles_hasCamos = 1;
+		TFAR_hasIntercom = 1;
+		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
+		tf_hasLRradio = 1;
+		tf_isolatedAmount = 0.4;
+		ace_cargo_space = 9;
+		fuelCapacity = 150;
+		tf_range = 120000;
+		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};
+		class Sounds{
+			soundSetsExt[] = {"Afv_Wheeled_01_Engine_RPM0_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM1_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM2_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM3_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM4_EXT_SoundSet","Afv_Wheeled_01_Stress_EXT_SoundSet","Afv_Wheeled_01_Rain_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_EXT_SoundSet","","Afv_Wheeled_01_Movement_Dirt_Ext_01_SoundSet"};
+			soundSetsInt[] = {"Afv_Wheeled_01_Engine_RPM0_INT_SoundSet","Afv_Wheeled_01_Engine_RPM1_INT_SoundSet","Afv_Wheeled_01_Engine_RPM2_INT_SoundSet","Afv_Wheeled_01_Engine_RPM3_INT_SoundSet","Afv_Wheeled_01_Engine_RPM4_INT_SoundSet","Afv_Wheeled_01_Rattling_INT_SoundSet","Afv_Wheeled_01_Stress_INT_SoundSet","Afv_Wheeled_01_Rain_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_INT_SoundSet","","Tanks_Material_Strain_Int_SoundSet"};
+		};
 		class Turrets: Turrets {
 			class MainTurret: MainTurret {
 				class HitPoints {
@@ -243,6 +275,7 @@ class CfgVehicles {
 					author = AUTHOR;
 					textures[] = {"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Body_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\m511_m247h_co.paa"};
 					factions[] = {QEGVAR(faction,cra)};
+					cra_vehicles_scope = 1;
 				};
 				class OneOne: Default {
 					displayName = "1-1";
@@ -265,17 +298,29 @@ class CfgVehicles {
 	class GVAR(mgs): DMNS_M511_Springbok_MGS{
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M511 Springbok MGS";
+		displayName = "[12th] M511 Springbok MGS";
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
 		transportSoldier = 4;
+		cra_vehicles_hasCamos = 1;
+		TFAR_hasIntercom = 1;
+		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
+		tf_hasLRradio = 1;
+		tf_isolatedAmount = 0.4;
+		tf_range = 25000;
+		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};
+		class Sounds{
+			soundSetsExt[] = {"Afv_Wheeled_01_Engine_RPM0_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM1_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM2_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM3_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM4_EXT_SoundSet","Afv_Wheeled_01_Stress_EXT_SoundSet","Afv_Wheeled_01_Rain_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_EXT_SoundSet","","Afv_Wheeled_01_Movement_Dirt_Ext_01_SoundSet"};
+			soundSetsInt[] = {"Afv_Wheeled_01_Engine_RPM0_INT_SoundSet","Afv_Wheeled_01_Engine_RPM1_INT_SoundSet","Afv_Wheeled_01_Engine_RPM2_INT_SoundSet","Afv_Wheeled_01_Engine_RPM3_INT_SoundSet","Afv_Wheeled_01_Engine_RPM4_INT_SoundSet","Afv_Wheeled_01_Rattling_INT_SoundSet","Afv_Wheeled_01_Stress_INT_SoundSet","Afv_Wheeled_01_Rain_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_INT_SoundSet","","Tanks_Material_Strain_Int_SoundSet"};
+		};
 		class TextureSources {
 				class Default {
 					displayName = "UNSC";
 					author = AUTHOR;
 					textures[] = {"Foundries\DMNS_Armour\M511_Springbok\Data\M511_Body_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Interior_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_Details_co.paa","Foundries\DMNS_Armour\M511_Springbok\Data\M511_mgs_co.paa"};
 					factions[] = {QEGVAR(faction,cra)};
+					cra_vehicles_scope = 1;
 				};
 				class OneOne: Default {
 					displayName = "1-1";
@@ -342,10 +387,23 @@ class CfgVehicles {
 	class GVAR(aa): DMNS_M511_Springbok_AA{
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "M511 Springbok AA";
+		displayName = "[12th] M511 Springbok AA";
 		author = AUTHOR;
+		cra_vehicles_hasCamos = 1;
 		faction = QEGVAR(faction,cra);
-		editorsubcategory = QEGVAR(edsubcat,apc);
+		editorSubcategory = "EdSubcat_APCs";
+		TFAR_hasIntercom = 1;
+		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
+		tf_hasLRradio = 1;
+		tf_isolatedAmount = 0.4;
+		ace_cargo_space = 5;
+		fuelCapacity = 150;
+		tf_range = 120000;
+		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};
+		class Sounds{
+			soundSetsExt[] = {"Afv_Wheeled_01_Engine_RPM0_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM1_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM2_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM3_EXT_SoundSet","Afv_Wheeled_01_Engine_RPM4_EXT_SoundSet","Afv_Wheeled_01_Stress_EXT_SoundSet","Afv_Wheeled_01_Rain_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_EXT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_EXT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_EXT_SoundSet","","Afv_Wheeled_01_Movement_Dirt_Ext_01_SoundSet"};
+			soundSetsInt[] = {"Afv_Wheeled_01_Engine_RPM0_INT_SoundSet","Afv_Wheeled_01_Engine_RPM1_INT_SoundSet","Afv_Wheeled_01_Engine_RPM2_INT_SoundSet","Afv_Wheeled_01_Engine_RPM3_INT_SoundSet","Afv_Wheeled_01_Engine_RPM4_INT_SoundSet","Afv_Wheeled_01_Rattling_INT_SoundSet","Afv_Wheeled_01_Stress_INT_SoundSet","Afv_Wheeled_01_Rain_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Fast_INT_SoundSet","Afv_Wheeled_01_Tires_Rock_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Grass_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Sand_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Gravel_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Mud_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Asphalt_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Water_Slow_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Turn_Soft_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Hard_INT_SoundSet","Afv_Wheeled_01_Tires_Brake_Soft_INT_SoundSet","","Tanks_Material_Strain_Int_SoundSet"};
+		};
 		class Turrets: Turrets {
 			class MainTurret: MainTurret {
 				class HitPoints {
