@@ -11,7 +11,7 @@ class CfgWeapons {
 	class TCP_srifle_VK78;
 	class GWEAPON(vk78): TCP_srifle_VK78 {
 		scope = 2;
-		scopeCurator = 2;
+		scopeArsenal = 2;
 		author = AUTHOR;
 		displayName = "[12th] VK78 Commando 6.5mm";
 		baseWeapon = QGWEAPON(vk78);

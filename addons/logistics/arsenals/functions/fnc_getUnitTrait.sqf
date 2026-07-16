@@ -34,15 +34,11 @@ switch (_trait) do {
 	};
 
 	case "demo": {
-		_hasTrait = [_unit] call mti_common_fnc_isDemo;
+		_hasTrait = [_unit] call ACE_common_fnc_isEOD;
 	};
 
-	case "pilot": {
-		_hasTrait = _unit getUnitTrait "Pilot";
-	};
-
-	case "cqc": {
-		_hasTrait = [_unit] call mti_common_fnc_isCQC;
+	case "engineer": {
+		_hasTrait = [_unit] call ACE_common_fnc_isEngineer;
 	};
 
 	default {

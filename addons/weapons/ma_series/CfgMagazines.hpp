@@ -10,6 +10,7 @@ class CfgMagazines {
         displayname = "[12th] 7.62x51mm 15Rnd Tracer Dual-Purpose Mag";
         ammo = "TCP_B_762x51_Dual";
         displayNameShort = "Dual Purpose";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(15rd_762x51_Red): GMAG(15rd_762x51)
     {
@@ -18,6 +19,7 @@ class CfgMagazines {
         ammo = "TCP_B_762x51_Ball_Tracer_Red";
         tracersEvery = 1;
         displayNameShort = "Tracer (Red)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(15rd_762x51_Yellow): GMAG(15rd_762x51_Red)
     {
@@ -196,6 +198,7 @@ class CfgMagazines {
         displayname = "[12th] 7.62x51mm 30Rnd Mag (Mixed, Red Tracer)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(30rd_762x51_MixedYellow): GMAG(30rd_762x51_MixedRed)
     {
@@ -217,6 +220,7 @@ class CfgMagazines {
         displayname = "[12th] 7.62x51mm 32Rnd Mag (Mixed, Red Tracer)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(32rd_762x51_MixedYellow): GMAG(32rd_762x51_MixedRed)
     {
@@ -288,6 +292,7 @@ class CfgMagazines {
         displayname = "[12th] 7.62x51mm 36Rnd Mag (Mixed, Red Tracer)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(36rd_762x51_MixedYellow): GMAG(36rd_762x51_MixedRed)
     {

@@ -1,11 +1,11 @@
 class CfgMagazines{
     class 500Rnd_Cannon_30mm_Plane_CAS_02_F;
     class GVAR(MP): 500Rnd_Cannon_30mm_Plane_CAS_02_F{
-        displayName = "1200Rnd Springbok Autocannon Belt (MP)";
+        displayName = "200Rnd Springbok Autocannon Belt (MP)";
         displayNameShort = "MP";
         descriptionShort = "Multi-Purpose";
         ammo = QGVAR(30mm_MP);
-        count = 1200;
+        count = 200;
         initSpeed = 900;
         lastRoundsTracer = 1000;
     };

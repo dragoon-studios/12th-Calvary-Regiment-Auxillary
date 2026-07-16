@@ -31,7 +31,7 @@ _object setVariable [QGVAR(isArmoury), true, true];
 
 private _parentAction = [
 	QGVAR(armouryParent),
-	"Baktoid Cognitive Modules",
+	"Permission",
 	"", // icontodo
 	{},
 	{ _target getVariable [QGVAR(isArmoury),false] },

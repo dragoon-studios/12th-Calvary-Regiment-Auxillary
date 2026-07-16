@@ -28,6 +28,14 @@ class CfgWeapons {
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
+		class LinkedItems
+		{
+			class LinkedItemsAcc
+			{
+				item = "";
+				slot = "PointerSlot";
+			};
+		};
 	};
 	class GWEAPON(MA37_GL): TCP_arifle_MA37_GL
 	{
@@ -81,7 +89,6 @@ class CfgWeapons {
 		baseWeapon = QGWEAPON(MA5K);
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51),QGMAGWELL(60rd_762x51)};
-		cra_logistics_arsenals_whitelists[] = {"UNSC"};
 	};
 	class GWEAPON(MA5B): TCP_arifle_MA5B
 	{
@@ -92,6 +99,5 @@ class CfgWeapons {
 		baseWeapon = QGWEAPON(MA5B);
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51),QGMAGWELL(60rd_762x51)};
-		cra_logistics_arsenals_whitelists[] = {"UNSC"};
 	};
 };

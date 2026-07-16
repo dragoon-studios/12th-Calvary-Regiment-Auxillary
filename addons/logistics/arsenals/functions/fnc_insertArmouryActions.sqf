@@ -31,7 +31,7 @@ private _actions = [];
 if (_type in [ARMOURY_TYPE_UNSC, ARMOURY_TYPE_COMMAND]) then {
 	private _medicAction = [
 		QGVAR(armouryMedic),
-		"Install Medic Module",
+		"Take Medical Permissions",
 		"", // icontodo
 		{ [_player, "medic", true, true, true, true] call FUNC(setUnitTrait) },
 		{ !([_player, "medic"] call FUNC(getUnitTrait)) }
@@ -40,35 +40,23 @@ if (_type in [ARMOURY_TYPE_UNSC, ARMOURY_TYPE_COMMAND]) then {
 
 	private _demoAction = [
 		QGVAR(armouryDemo),
-		"Install Demo Module",
+		"Take Demo Permissions",
 		"", // icontodo
 		{ [_player, "demo", true, true, true, true] call FUNC(setUnitTrait) },
 		{ !([_player, "demo"] call FUNC(getUnitTrait)) }
 	] call ACE_interact_menu_fnc_createAction;
 	_actions pushBack [_demoAction,[],_object];
-};
 
-if (_type in [ARMOURY_TYPE_UNSC, ARMOURY_TYPE_COMMAND]) then {
-	private _cqcAction = [
-		QGVAR(armouryCQC),
-		"Install CQC Module",
+	private _engineerAction = [
+		QGVAR(armouryEngineer),
+		"Take Engineer Permissions",
 		"", // icontodo
-		{ [_player, "cqc", true, true, true, true] call FUNC(setUnitTrait) },
-		{ !([_player, "cqc"] call FUNC(getUnitTrait)) }
+		{ [_player, "engineer", true, true, true, true] call FUNC(setUnitTrait) },
+		{ !([_player, "engineer"] call FUNC(getUnitTrait)) }
 	] call ACE_interact_menu_fnc_createAction;
-	_actions pushBack [_cqcAction,[],_object];
+	_actions pushBack [_engineerAction,[],_object];
 };
 
-if (_type in [ARMOURY_TYPE_COMMAND]) then {
-	private _pilotAction = [
-		QGVAR(Pilot),
-		"Install Pilot Module",
-		"", // icontodo
-		{ [_player, "pilot", true, true, true, true] call FUNC(setUnitTrait) },
-		{ !([_player, "pilot"] call FUNC(getUnitTrait)) }
-	]call ACE_interact_menu_fnc_createAction;
-	_actions pushBack [_pilotAction,[],_object];
-};
 
 private _nopermAction = [
 	QGVAR(armouryNoPerm),

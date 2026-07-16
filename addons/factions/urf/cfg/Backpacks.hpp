@@ -25,5 +25,6 @@ class TCP_B_EM39_MLBE_Hardcase_Patrol_Black;
 class GBACKPACK(bj): TCP_B_EM39_MLBE_Hardcase_Patrol_Black {
     displayName = "[12th] Battlejumper Hardcase";
     scope = 2;
+    cra_logistics_arsenals_whitelists[] = {};
     hiddenSelectionsTextures[] = {QPATHTOF(data\bj\hardcase_co.paa),"\TCP\characters\BLUFOR\UNSC\Army\Backpacks\Pouches\data\camo\Black\Pouches_CO.paa"};
 };

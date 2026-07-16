@@ -36,7 +36,7 @@ class CfgVehicles {
 		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
 		tf_hasLRradio = 1;
 		tf_isolatedAmount = 0.4;
-		displayName = "[12th] M511 Springbok IFV-A";
+		displayName = "[12th] M511 Springbok IFV-B";
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
 		editorSubcategory = "EdSubcat_APCs";
@@ -94,12 +94,8 @@ class CfgVehicles {
 					QGVAR(MP),
 					QGVAR(AP),
 					QGVAR(MP),
-					QGVAR(AP),
-					QGVAR(ATGM),
-					QGVAR(ATGM),
 					QGVAR(ATGM),
 					QGVAR(coax),
-					QGVAR(coax)
 				};
 				class HitPoints {
 					class HitGun {
@@ -178,10 +174,10 @@ class CfgVehicles {
 			};
 		};
 	};
-	class GVAR(ifvb): GVAR(ifv) {
+	class GVAR(ifva): GVAR(ifv) {
 		scope = 2;
 		scopeCurator = 2;
-		displayName = "[12th] M511 Springbok IFV-B";
+		displayName = "[12th] M511 Springbok IFV-A";
 		cra_vehicles_hasCamos = 1;
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
@@ -198,8 +194,6 @@ class CfgVehicles {
 				weapons[] = {QGVAR(coax),QGVAR(ATGM)};
 				magazines[] = {
 					QGVAR(coax),
-					QGVAR(coax),
-					QGVAR(ATGM),
 					QGVAR(ATGM)
 				};
 			};

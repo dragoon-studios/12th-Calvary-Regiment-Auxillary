@@ -56,23 +56,14 @@ switch (_trait) do {
 
 	case "demo": {
 		MACRO_NUM_TO_BOOL;
-
-		_unit setVariable ["ACE_isEngineer", _value, true];
 		_unit setVariable ["ACE_isEOD", _value, true];
-
 		_unit setUnitTrait ["Demo", _value, true];
 	};
 
-	case "pilot": {
+	case "engineer": {
 		MACRO_NUM_TO_BOOL;
-
-		_unit setUnitTrait ["Pilot", _value, true];
-	};
-
-	case "cqc": {
-		MACRO_NUM_TO_BOOL;
-
-		_unit setUnitTrait ["CQC", _value, true];
+		_unit setVariable ["ACE_isEngineer", _value, true];
+		_unit setUnitTrait ["Engineer", _value, true];
 	};
 
 	case "none": {

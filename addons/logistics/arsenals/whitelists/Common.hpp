@@ -161,6 +161,18 @@ class Goggles {
     MACRO_WHITELIST(cigs_lucky_strike_cig0_nv);
     MACRO_WHITELIST(cigs_morley_cig0_nv);
     MACRO_WHITELIST(cigs_nil_cig0_nv);
+    MACRO_WHITELIST(TCP_G_Balaclava_Black);
+    MACRO_WHITELIST(TCP_G_Balaclava_Gray);
+    MACRO_WHITELIST(TCP_G_Balaclava_Green);
+    MACRO_WHITELIST(TCP_G_Balaclava_Olive);
+    MACRO_WHITELIST(TCP_G_Balaclava_Tan);
+    MACRO_WHITELIST(TCP_G_Balaclava_White);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Black_Blue);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Gray_Blue);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Green_Blue);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Olive_Blue);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Tan_Blue);
+    MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_White_Blue);
 };
 
 class Headgear {

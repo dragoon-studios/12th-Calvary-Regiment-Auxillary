@@ -11,7 +11,7 @@ class CfgWeapons {
 	class TCP_srifle_M392;
 	class GWEAPON(m392): TCP_srifle_M392 {
 		scope = 2;
-		scopeCurator = 2;
+		scopeArsenal = 2;
 		author = AUTHOR;
 		baseWeapon = QGWEAPON(m392);
 		displayName = "[12th] M392 DMR 7.62mm";

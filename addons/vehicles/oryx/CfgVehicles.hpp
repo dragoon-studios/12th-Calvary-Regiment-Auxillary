@@ -63,6 +63,9 @@ class CfgVehicles {
 		maxSpeed = 125;
 		armor = 800;
 		enginePower = "600";
+		cra_vehicles_hasCamos = 1;
+		hiddenSelections[] = {"camo1","camo2","camo3","camo4","camo5","camo6","camo7","camo8"};
+		hiddenSelectionsTextures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
 		class Turrets: Turrets {
 			class MainTurret: MainTurret {
 				weapons[] = {"OPTRE_M503_30mm_Autocannon","OPTRE_M247T_Coax","OPTRE_M670_ATGM_Launcher","SmokeLauncher"};
@@ -77,6 +80,87 @@ class CfgVehicles {
 				armor = 4.5;
 				passThrough = 0.5;
 				explosionShielding = 0.6;
+			};
+		};
+		class TextureSources
+		{
+			class Olive {
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Olive";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_OD3_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Black {
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Black";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_BLK_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Green {
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Green";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_CLS_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Desert {
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Desert";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DES_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Dunes {
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Dunes";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_DUN_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Frost{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Frost";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_FRO_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Jungle{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Jungle";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_JUN_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Tundra{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Tundra";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_TUN_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Urban{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Urban";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_URB_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Woodland{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Woodland";
+				textures[] = {"\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_A_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_N_CA.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_T_CO.paa","\V_FZ_Ground_Vehicles\data\Oryx\V_M494_WDL_MG_CO.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Tan{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Tan";
+				textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_armor_desert_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_main_desert_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_desert_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_desert_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_desert_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_turret_desert_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\Scorp_mg_desert_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class Green_Digital{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "Green Digital";
+				textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_armor_jungle_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_main_jungle_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_jungle_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_jungle_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_jungle_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_turret_jungle_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\Scorp_mg_jungle_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
+			};
+			class White_Digital{
+				cra_vehicles_scope = 1;
+				author = AUTHOR;
+				displayName = "White Digital";
+				textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_armor_tundra_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_main_tundra_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_tundra_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_tundra_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_net_tundra_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\oryx_turret_tundra_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\camo\Scorp_mg_tundra_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\Texture\oryx_decal_ca.paa"};
 			};
 		};
 	};

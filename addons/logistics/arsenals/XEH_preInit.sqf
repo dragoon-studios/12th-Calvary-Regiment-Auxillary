@@ -6,7 +6,7 @@ PREP_RECOMPILE_START;
 #include "XEH_PREP.hpp"
 PREP_RECOMPILE_END;
 
-GVAR(allTraits) = ["medic","demo","pilot","cqc"];
+GVAR(allTraits) = ["medic","demo","engineer"];
 
 if (isServer) then {
 	call FUNC(parseLists);
