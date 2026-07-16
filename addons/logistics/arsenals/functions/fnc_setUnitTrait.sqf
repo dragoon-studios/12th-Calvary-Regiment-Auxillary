@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
-Function: cra_logistics_fnc_setUnitTrait
+Function: mti_common_fnc_setUnitTrait
 
 Description:
     Sets a unit's traits within the MokTech Industries Trait System.
@@ -17,12 +17,11 @@ Return Value:
 
 Example:
     (begin example)
-        [this, "pilot", true] call cra_logistics_fnc_setUnitTrait;
+        [this, "pilot", true] call mti_common_fnc_initPlayer;
     (end)
 
 Author:
 	Mokka
-	    Adapted from Moktech Industries Core by Ramsey
 */
 #define MACRO_NUM_TO_BOOL if (_value isEqualType 0) then {_value = _value > 0;}
 
@@ -70,6 +69,12 @@ switch (_trait) do {
 		_unit setUnitTrait ["Pilot", _value, true];
 	};
 
+	case "cqc": {
+		MACRO_NUM_TO_BOOL;
+
+		_unit setUnitTrait ["CQC", _value, true];
+	};
+
 	case "none": {
 		// nop
 	};
@@ -81,4 +86,9 @@ switch (_trait) do {
 
 		_unit setUnitTrait [_trait, _value, true];
 	};
+};
+
+if (_notify) then {
+	private _message = format ["Set Trait %1: %2",toUpper _trait,_value];
+	[QEGVAR(admin_messages,receiveMessage),[profileName,getPlayerUID player,_message,{[] call mti_admin_messages_fnc_isAdminOrZeus}]] call CBA_fnc_globalEvent;
 };

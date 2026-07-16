@@ -18,7 +18,6 @@ Example:
 
 Author:
 	Mokka
-	    Adapted from Moktech Industries Core by Ramsey
 */
 
 // todo: move these to config so SOB AUX can populate them? for now, exit silently
@@ -69,6 +68,7 @@ if (true) exitWith {};
 	["Technician", LOADOUT_RC_TECHNICIAN],
 	["Medic", LOADOUT_RC_MEDIC],
 	["Scout Sniper", LOADOUT_RC_SCOUTSNIPER],
+	["Squad Leader", LOADOUT_RC_SQUADLEADER],
 	["Base", LOADOUT_RC_RIFLEMAN]
 ];
 

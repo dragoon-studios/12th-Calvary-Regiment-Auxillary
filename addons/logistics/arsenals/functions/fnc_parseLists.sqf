@@ -19,7 +19,6 @@ Example:
 
 Author:
 	Mokka
-	    Adapted from Moktech Industries Core by Ramsey
 */
 
 if (isNil QGVAR(whitelists)) then {

@@ -11,13 +11,13 @@ class CfgPatches {
             ITEM_LIST
         };
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {};
+        requiredAddons[] = {"TCP_Characters"};
         author = AUTHOR;
         authors[] = {""};
         url = ECSTRING(main,URL);
         VERSION_CONFIG;
     };
 };
-
+#include "CfgVehicles.hpp"
 #include "CfgWeapons.hpp"
 #include "XtdGearModels.hpp"

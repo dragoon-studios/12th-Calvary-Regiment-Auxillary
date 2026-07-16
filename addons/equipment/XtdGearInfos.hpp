@@ -1,0 +1,6 @@
+class XtdGearInfos
+{
+	class CfgWeapons
+	{
+    };
+};

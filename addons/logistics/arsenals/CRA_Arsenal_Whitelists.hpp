@@ -1,24 +1,18 @@
-class GVAR(Whitelists) {
-    class Default {
-        scope = 0; // scope < 1 makes this type available
-        fullArsenal = 0; // setting this to 1 will make the arsenal a full ace arsenal, not just a whitelisted one
-        consumeAll = 0; // setting this to 1 will add all other whitelists to this one, so it will contain all whitelisted items, useful for testing or command arsenals
-    };
+class GVAR(whitelists) {
     class Common {
-        scope = 2;
+        scope = 1;
         fullArsenal = 0;
+        #include "whitelists\Common.hpp"
     };
-    
-    class Basic {
+
+    class UNSC: Common {
         scope = 2;
-        fullArsenal = 1;
-        #include "whitelists\Attachments.hpp"
-        #include "whitelists\Weapons.hpp"
-        #include "whitelists\Uniforms.hpp"
-        #include "whitelists\Vests.hpp"
-        #include "whitelists\Headgear.hpp"
-        #include "whitelists\Backpacks.hpp"
-        #include "whitelists\Goggles.hpp"
-        #include "whitelists\Items.hpp"
+        #include "whitelists\UNSC.hpp"
+    };
+
+    class Command: Common {
+        scope = 2;
+        consumeAll = 1; // ---- Command Arsenals contain everything from the other whitelists and then some
+        #include "whitelists\Command.hpp"
     };
 };

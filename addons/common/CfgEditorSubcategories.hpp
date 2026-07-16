@@ -38,6 +38,10 @@ class CfgEditorSubcategories {
 	class EGVAR(edsubcat,logistics) {
 		displayName = "Logistics";
 	};
+	
+	class EGVAR(edsubcat,arsenal) {
+		displayName = "Arsenals";
+	};
 
 	class EGVAR(edsubcat,misc) {
 		displayName = "Misc";

@@ -4,7 +4,7 @@ PREP(getUnitTrait);
 PREP(initArsenal);
 PREP(initDefaultLoadouts);
 PREP(insertArmouryActions);
-PREP(isDemo);
+PREP(objectInit);
 PREP(parseLists);
 PREP(postInit);
 PREP(setArmoury);

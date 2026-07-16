@@ -9,7 +9,7 @@ class XtdGearModels {
 			options[] = {"camo", "name"};
 
 			class camo {
-				changeingame = 0;
+				changeInGame = 0;
 				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
@@ -19,7 +19,7 @@ class XtdGearModels {
 			};
 
 			class name {
-				changeingame = 0;
+				changeInGame = 0;
 				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };
@@ -37,7 +37,7 @@ class XtdGearModels {
 			options[] = {"camo", "name"};
 
 			class camo {
-				changeingame = 0;
+				changeInGame = 0;
 				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
@@ -47,7 +47,7 @@ class XtdGearModels {
 			};
 
 			class name {
-				changeingame = 0;
+				changeInGame = 0;
 				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };

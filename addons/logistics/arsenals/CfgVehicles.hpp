@@ -13,7 +13,7 @@ class CfgVehicles {
                 distance = 15;
 
                 class GVAR(armoury) {
-                    displayName = "Roles";
+                    displayName = "Permissions";
                     condition = "true";
                     statement = "";
                     showDisabled = 1;
@@ -22,19 +22,34 @@ class CfgVehicles {
             };
         };
     };
-    class GVAR(locker_basic): GVAR(locker_base)
+    class GVAR(locker_unsc): GVAR(locker_base)
     {
         scope = 2;
         scopeCurator = 2;
         author = AUTHOR;
-        displayName = "[12th] Arsenal";
+        displayName = "[12th] UNSC Arsenal";
 
         editorSubcategory = QEGVAR(edsubcat,arsenal);
-        GVAR(preset) = "Basic";
-        GVAR(type) = ARMOURY_TYPE_BASIC;
+        GVAR(preset) = "UNSC";
+        GVAR(type) = ARMOURY_TYPE_UNSC;
 
         class EventHandlers: DefaultEventhandlers {
-            init = QUOTE([(_this select 0)] call FUNC(postInit); [(_this select 0)] call FUNC(setArmoury));
+            init = QUOTE(_this call FUNC(objectInit));
+        };
+    };
+    class GVAR(locker_command): GVAR(locker_base)
+    {
+        scope = 2;
+        scopeCurator = 2;
+        author = AUTHOR;
+        displayName = "[12th] Command Arsenal";
+
+        editorSubcategory = QEGVAR(edsubcat,arsenal);
+        GVAR(preset) = "Command";
+        GVAR(type) = ARMOURY_TYPE_COMMAND;
+
+        class EventHandlers: DefaultEventhandlers {
+            init = QUOTE(_this call FUNC(objectInit));
         };
     };
 };

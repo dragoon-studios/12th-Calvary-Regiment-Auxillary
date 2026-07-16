@@ -18,7 +18,6 @@ Example:
 
 Author:
 	Mokka
-	    Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_object"];
@@ -32,7 +31,7 @@ _object setVariable [QGVAR(isArmoury), true, true];
 
 private _parentAction = [
 	QGVAR(armouryParent),
-	"Permissions",
+	"Baktoid Cognitive Modules",
 	"", // icontodo
 	{},
 	{ _target getVariable [QGVAR(isArmoury),false] },

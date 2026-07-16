@@ -32,45 +32,6 @@ class CfgWeapons
 			"40xtra_6Rnd_12g_buckshotslug"
 		};
 	};
-	class GVAR(M319): TCP_launch_M319
-	{
-		author="S-4 Team";
-		scope=2;
-		scopeArsenal=2;
-		displayName="[12th] M319 IGL";
-		baseWeapon=QGVAR(M319);
-		magazines[]=
-		{
-			"3Rnd_HE_Grenade_shell",
-			"3Rnd_Smoke_Grenade_shell",
-			"40xtra_1Rnd_40mm_cluster",
-			"40xtra_1Rnd_40mm_hedp",
-			"40xtra_1Rnd_40mm_wp",
-			"40xtra_3Rnd_40mm_buckshotmg"
-		};
-	};
-	class GVAR(M295): TCP_arifle_BR55
-	{
-		author="S-4 Team";
-		scope=2;
-		scopeArsenal=2;
-		displayName="[12th] M295 SPR 9.5mm";
-		baseWeapon=QGVAR(M295);
-		handAnim[] = {"OFP2_ManSkeleton","\OPTRE_Weapons\BR\data\anim\bmr_handanim.rtm","Spartan_ManSkeleton","\OPTRE_MJOLNIR\data\anims\OPTRE_anims\Weapons\bmr_handanim_Spartan.rtm"};
-		model = "\OPTRE_Weapons\BR\BMR.p3d";
-		reloadAction = "GestureReloadBR55";
-		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"OPTRE_Weapons\br\data\BMR_co.paa"};
-	};
-	class GVAR(SRS99AM): TCP_srifle_SRS99
-	{
-		author="S-4 Team";
-		scope=2;
-		scopeArsenal=2;
-		displayName="[12th] SRS99-AM 12.7mm";
-		baseWeapon=QGVAR(SRS99AM)   ;
-		magazines[]= {"4Rnd_145x114_srs99_apfsds_tracer", "4Rnd_145x114_srs99_hvap_tracer"};
-	};
 	class GVAR(MA37): TCP_arifle_MA37
 	{
 		author="S-4 Team";

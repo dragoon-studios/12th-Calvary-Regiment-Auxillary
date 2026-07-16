@@ -5,4 +5,5 @@
 
 #define UNIT_LIST \
 "cra_logistics_arsenals_locker_base", \
-"cra_logistics_arsenals_locker_basic"
+"cra_logistics_arsenals_locker_unsc", \
+"cra_logistics_arsenals_locker_command"

@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 
 /*
-Function: cra_logistics_arsenals_fnc_postInit
+Function: baw_logistics_arsenals_fnc_postInit
 
 Description:
     Post-init stuff to make preset arsenals.
@@ -14,21 +14,24 @@ Return Value:
 
 Example:
     (begin example)
-        [cursorObject] call cra_logistics_arsenals_fnc_postInit;
+        [cursorObject] call baw_logistics_arsenals_fnc_postInit;
     (end)
 
 Author:
 	Mokka
-        Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_object"];
 
 // do not run in 3den since cleanup doesn't work there
 if (is3DEN) exitWith {};
+if !(local _object) exitWith {};
 
-TRACE_1("postInit arsenal",_object);
+private _config = configOf _object;
+private _preset = GET_TEXT(_config >> QGVAR(preset),"");
 
-private _ehID = [QGVAR(initArsenal),[_object]] call CBA_fnc_globalEventJIP;
+TRACE_2("postInit arsenal",_object,_preset);
+
+private _ehID = [QGVAR(initArsenal),[_object,_preset]] call CBA_fnc_globalEventJIP;
 
 [_ehID,_object] call CBA_fnc_removeGlobalEventJIP;

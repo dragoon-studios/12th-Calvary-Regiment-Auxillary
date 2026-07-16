@@ -20,18 +20,18 @@ Example:
 
 Author:
 	Mokka
-	    Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_object","_player"];
 
 private _type = GET_NUMBER((configOf _object) >> QGVAR(type),-1);
+
 private _actions = [];
 
-if (_type in [ARMOURY_TYPE_BASIC]) then {
+if (_type in [ARMOURY_TYPE_UNSC, ARMOURY_TYPE_COMMAND]) then {
 	private _medicAction = [
 		QGVAR(armouryMedic),
-		"Take Medic Perms",
+		"Install Medic Module",
 		"", // icontodo
 		{ [_player, "medic", true, true, true, true] call FUNC(setUnitTrait) },
 		{ !([_player, "medic"] call FUNC(getUnitTrait)) }
@@ -40,7 +40,7 @@ if (_type in [ARMOURY_TYPE_BASIC]) then {
 
 	private _demoAction = [
 		QGVAR(armouryDemo),
-		"Take Demo Perms",
+		"Install Demo Module",
 		"", // icontodo
 		{ [_player, "demo", true, true, true, true] call FUNC(setUnitTrait) },
 		{ !([_player, "demo"] call FUNC(getUnitTrait)) }
@@ -48,20 +48,31 @@ if (_type in [ARMOURY_TYPE_BASIC]) then {
 	_actions pushBack [_demoAction,[],_object];
 };
 
-if (_type in [ARMOURY_TYPE_BASIC]) then {
+if (_type in [ARMOURY_TYPE_UNSC, ARMOURY_TYPE_COMMAND]) then {
+	private _cqcAction = [
+		QGVAR(armouryCQC),
+		"Install CQC Module",
+		"", // icontodo
+		{ [_player, "cqc", true, true, true, true] call FUNC(setUnitTrait) },
+		{ !([_player, "cqc"] call FUNC(getUnitTrait)) }
+	] call ACE_interact_menu_fnc_createAction;
+	_actions pushBack [_cqcAction,[],_object];
+};
+
+if (_type in [ARMOURY_TYPE_COMMAND]) then {
 	private _pilotAction = [
 		QGVAR(Pilot),
-		"Take Pilot Perms",
+		"Install Pilot Module",
 		"", // icontodo
-		{ [_player, "medic", true, true, true, true] call FUNC(setUnitTrait) },
-		{ !([_player, "medic"] call FUNC(getUnitTrait)) }
+		{ [_player, "pilot", true, true, true, true] call FUNC(setUnitTrait) },
+		{ !([_player, "pilot"] call FUNC(getUnitTrait)) }
 	]call ACE_interact_menu_fnc_createAction;
 	_actions pushBack [_pilotAction,[],_object];
 };
 
 private _nopermAction = [
 	QGVAR(armouryNoPerm),
-	"Reset Perms",
+	"Reset Module",
 	"", // icontodo
 	{ [_player, "none", true, true, true] call FUNC(setUnitTrait) },
 	{ true }

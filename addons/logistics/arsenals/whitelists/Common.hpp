@@ -1,0 +1,173 @@
+class Attachments {
+    MACRO_WHITELIST(TKE_MRCOSight);
+    MACRO_WHITELIST(TKE_4xSight);
+    MACRO_WHITELIST(TKE_RedDotSight);
+    MACRO_WHITELIST(TKE_ReflexSight);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_Raised);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_Tan_Raised);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_UNSC_Raised);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_Tan);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_UNSC);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS_Tan);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS_UNSC);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS_Raised);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS_Tan_Raised);
+    MACRO_WHITELIST(OPTRE_BR_Classic_Scope_SLS_UNSC_Raised);
+    MACRO_WHITELIST(OPTRE_BR55HB_Scope);
+    MACRO_WHITELIST(OPTRE_BR55HB_Scope_Grey);
+    MACRO_WHITELIST(optic_ACO_grn);
+    MACRO_WHITELIST(optic_Aco);
+    MACRO_WHITELIST(optic_ACO_grn_smg);
+    MACRO_WHITELIST(optic_Aco_smg);
+    MACRO_WHITELIST(Optre_Evo_Sight_Riser);
+    MACRO_WHITELIST(Optre_Evo_Sight_Riser_Spartan);
+    MACRO_WHITELIST(Optre_Evo_Sight_Riser_Yellow);
+    MACRO_WHITELIST(Optre_Evo_Sight);
+    MACRO_WHITELIST(Optre_Evo_Sight_Yellow);
+    MACRO_WHITELIST(Optre_Evo_Sight_Spartan);
+    MACRO_WHITELIST(OPTRE_M392_Scope);
+    MACRO_WHITELIST(OPTRE_M393_Scope);
+    MACRO_WHITELIST(optic_MRCO);
+    MACRO_WHITELIST(ACE_optic_MRCO_2D);
+    MACRO_WHITELIST(TCP_optic_M11VERO_Blue);
+    MACRO_WHITELIST(TCP_optic_M11VERO);
+    MACRO_WHITELIST(OPTRE_M12_Optic);
+    MACRO_WHITELIST(OPTRE_M12_Optic_Green);
+    MACRO_WHITELIST(OPTRE_M12_Optic_Red);
+    MACRO_WHITELIST(TCP_optic_Oracle_N);
+    MACRO_WHITELIST(OPTRE_M393_ACOG);
+    MACRO_WHITELIST(TCP_optic_M27RCO);
+    MACRO_WHITELIST(OPTRE_BMR_Scope);
+    MACRO_WHITELIST(TCP_optic_M43RCO);
+    MACRO_WHITELIST(TCP_optic_M43RCO_CRS);
+    MACRO_WHITELIST(TCP_optic_M43RCO_CRS_CUP);
+    MACRO_WHITELIST(TCP_optic_M43RCO_CUP);
+    MACRO_WHITELIST(TCP_optic_EVOSD);
+    MACRO_WHITELIST(OPTRE_M6C_Scope);
+    MACRO_WHITELIST(OPTRE_M6D_Scope);
+    MACRO_WHITELIST(OPTRE_M6D_Scope_Black);
+    MACRO_WHITELIST(OPTRE_M6D_Scope_Desert);
+    MACRO_WHITELIST(OPTRE_M6D_Scope_Jungle);
+    MACRO_WHITELIST(OPTRE_M6G_Scope);
+    MACRO_WHITELIST(OPTRE_M7_Sight);
+    MACRO_WHITELIST(OPTRE_M73_SmartLink);
+    MACRO_WHITELIST(OPTRE_M739_SAW_Smartlink);
+    MACRO_WHITELIST(TCP_optic_M81ERO_Blue);
+    MACRO_WHITELIST(TCP_optic_M81ERO);
+    MACRO_WHITELIST(TCP_optic_EVOSJ);
+    MACRO_WHITELIST(TCP_optic_EVOSJ1);
+    MACRO_WHITELIST(OPTRE_SRS99C_Scope);
+    MACRO_WHITELIST(OPTRE_SRS99_Scope);
+    MACRO_WHITELIST(Optre_Recon_Sight);
+    MACRO_WHITELIST(Optre_Recon_Sight_Desert);
+    MACRO_WHITELIST(Optre_Recon_Sight_Green);
+    MACRO_WHITELIST(Optre_Recon_Sight_Red);
+    MACRO_WHITELIST(Optre_Recon_Sight_Snow);
+    MACRO_WHITELIST(Optre_Recon_Sight_UNSC);
+    MACRO_WHITELIST(OPTRE_SLS_M_3B);
+    MACRO_WHITELIST(OPTRE_SLS_M_3B_Tan);
+    MACRO_WHITELIST(OPTRE_SLS_M_3B_UNSC);
+    MACRO_WHITELIST(OPTRE_M393_EOTECH);
+    MACRO_WHITELIST(OPTRE_SRM_Sight);
+
+    MACRO_WHITELIST(TCP_acc_pointer_lam_M6C2);
+    MACRO_WHITELIST(TCP_acc_flashlight_M6G);
+    MACRO_WHITELIST(TCP_acc_pointer_lam_M6G);
+    MACRO_WHITELIST(ACE_DBAL_A3_Green);
+    MACRO_WHITELIST(ACE_DBAL_A3_Red);
+    MACRO_WHITELIST(ACE_acc_pointer_green);
+    MACRO_WHITELIST(acc_pointer_IR);
+    MACRO_WHITELIST(OPTRE_M12_Laser);
+    MACRO_WHITELIST(OPTRE_M45_Flashlight);
+    MACRO_WHITELIST(OPTRE_M6C_Flashlight);
+    MACRO_WHITELIST(OPTRE_M6C_Vis_Red_Laser);
+    MACRO_WHITELIST(OPTRE_M6C_Laser);
+    MACRO_WHITELIST(OPTRE_M6G_Flashlight);
+    MACRO_WHITELIST(OPTRE_M6G_Laser);
+    MACRO_WHITELIST(OPTRE_M6G_Vis_Red_Laser);
+    MACRO_WHITELIST(OPTRE_M7_Flashlight);
+    MACRO_WHITELIST(OPTRE_M7_Laser);
+    MACRO_WHITELIST(ace_milr_base);
+    MACRO_WHITELIST(ACE_SPIR);
+    MACRO_WHITELIST(OPTRE_BMR_Laser);
+    MACRO_WHITELIST(acc_flashlight);
+    MACRO_WHITELIST(TCP_muzzle_flash_762_01);
+    MACRO_WHITELIST(ACE_muzzle_mzls_B);
+    MACRO_WHITELIST(OPTRE_M12_Suppressor);
+    MACRO_WHITELIST(TCP_acc_flashlight_M392);
+    MACRO_WHITELIST(TCP_muzzle_snds_523_02);
+    MACRO_WHITELIST(TCP_muzzle_snds_523_01);
+    MACRO_WHITELIST(TCP_muzzle_brake_762_01);
+    MACRO_WHITELIST(TCP_muzzle_brake_762_03);
+    MACRO_WHITELIST(TCP_muzzle_brake_762_02);
+    MACRO_WHITELIST(TCP_bipod_01);
+    MACRO_WHITELIST(TCP_muzzle_snds_95_01);
+    MACRO_WHITELIST(OPTRE_M26_LMG_Suppressor);
+    MACRO_WHITELIST(OPTRE_M6_silencer);
+    MACRO_WHITELIST(OPTRE_M6C_compensator);
+    MACRO_WHITELIST(OPTRE_M7_silencer);
+};
+class Backpacks {
+
+};
+
+class Goggles {
+    MACRO_WHITELIST(TCP_G_TacticalGlasses_Blue);
+    MACRO_WHITELIST(G_Bandanna_beast);
+    MACRO_WHITELIST(G_Bandanna_blk);
+    MACRO_WHITELIST(G_Bandanna_BlueFlame1);
+    MACRO_WHITELIST(G_Bandanna_BlueFlame2);
+    MACRO_WHITELIST(G_Bandanna_CandySkull);
+    MACRO_WHITELIST(G_Bandanna_khk);
+    MACRO_WHITELIST(G_Bandanna_oli);
+    MACRO_WHITELIST(G_Bandanna_OrangeFlame1);
+    MACRO_WHITELIST(G_Bandanna_RedFlame1);
+    MACRO_WHITELIST(G_Bandanna_Skull1);
+    MACRO_WHITELIST(G_Bandanna_Syndikat1);
+    MACRO_WHITELIST(G_Bandanna_Skull2);
+    MACRO_WHITELIST(G_Bandanna_tan);
+    MACRO_WHITELIST(G_Bandanna_Vampire_01);
+    MACRO_WHITELIST(TCP_G_Neck_Vacseal_Black);
+    MACRO_WHITELIST(JCA_G_shemagh_01_black_F);
+    MACRO_WHITELIST(JCA_G_shemagh_01_olive_F);
+    MACRO_WHITELIST(JCA_G_shemagh_01_sand_F);
+};
+
+class Headgear {};
+
+class Items {
+    MACRO_WHITELIST(ItemWatch);
+    MACRO_WHITELIST(ItemCompass);
+    MACRO_WHITELIST(ItemGPS);
+    MACRO_WHITELIST(ItemMap);
+    MACRO_WHITELIST(ToolKit);
+    MACRO_WHITELIST(WBK_HandFlashlight);
+    MACRO_WHITELIST(WBK_HeadLampItem_Narrow);
+    MACRO_WHITELIST(WBK_ShoulderLampItem_Regular);
+    MACRO_WHITELIST(TFAR_anprc152);
+    MACRO_WHITELIST(TCP_ANPRC55);
+    MACRO_WHITELIST(KAT_Katmin);
+    MACRO_WHITELIST(KAT_Ranger);
+    MACRO_WHITELIST(KAT_STS);
+    MACRO_WHITELIST(KAT_Cavmin);
+    MACRO_WHITELIST(TCP_Watch);
+    MACRO_WHITELIST(ACE_Altimeter);
+    MACRO_WHITELIST(B_UavTerminal);
+    MACRO_WHITELIST(TCP_UGPS);
+    MACRO_WHITELIST(TCP_TACPAD);
+};
+
+class Magazines {
+    MACRO_WHITELIST(CBA_FakeLauncherMagazine);
+
+};
+
+class Uniforms {};
+
+class Vests {};
+
+class Weapons {
+    MACRO_WHITELIST(JLTS_DroidBinocular);
+};

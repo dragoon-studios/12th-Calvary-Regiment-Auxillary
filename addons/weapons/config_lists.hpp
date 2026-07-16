@@ -3,9 +3,6 @@
 
 #define ITEM_LIST \
 "cra_weapons_M45", \
-"cra_weapons_M319", \
-"cra_weapons_M295", \
-"cra_weapons_SRS99AM", \
 "cra_weapons_MA37", \
 "cra_weapons_Flare_Gun", \
 "cra_weapons_Flare_Gun_Black", \

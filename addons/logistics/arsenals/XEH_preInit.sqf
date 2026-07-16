@@ -6,15 +6,15 @@ PREP_RECOMPILE_START;
 #include "XEH_PREP.hpp"
 PREP_RECOMPILE_END;
 
-GVAR(allTraits) = ["medic","demo","pilot"];
+GVAR(allTraits) = ["medic","demo","pilot","cqc"];
 
 if (isServer) then {
 	call FUNC(parseLists);
 
 	[QGVAR(initArsenal), {
-		params ["_object"];
+		params ["_object","_preset"];
 
-		[_object] call FUNC(initArsenal);
+		[_object,_preset] call FUNC(initArsenal);
 	}] call CBA_fnc_addEventHandler;
 };
 

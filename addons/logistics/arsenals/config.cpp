@@ -13,6 +13,7 @@ class CfgPatches {
         };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
+            
         };
         skipWhenMissingDependencies = 1;
         VERSION_CONFIG;
@@ -26,4 +27,3 @@ class DefaultEventhandlers;
 #include "Cfg3den.hpp"
 #include "CfgVehicles.hpp"
 #include "zen_context_menu_actions.hpp"
-#include "CfgMagzines.hpp"

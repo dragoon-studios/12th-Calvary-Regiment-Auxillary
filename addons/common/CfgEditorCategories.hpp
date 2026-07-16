@@ -19,4 +19,8 @@ class CfgEditorCategories
 	class EGVAR(edcat,cra) {
 		displayName = "[12th] UNSCDF";
 	};
+
+	class EGVAR(edcat,Modules) {
+		displayName = "[12th] Modules";
+	};
 };

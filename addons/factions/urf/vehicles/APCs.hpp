@@ -355,6 +355,7 @@ class GVAR(Anvil): O_MBT_02_arty_F
     editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,arty);
     crew = QGUNIT(rifleman);
+    animationList[] = {"showCamonetHull",0.5,"showCamonetCannon",0.5,"showCamonetTurret",0.5,"showLog",0.5};
     hiddenSelectionsTextures[] = {QPATHTOF(data\tank\Varsuk2.paa),QPATHTOF(data\tank\Scorcher.paa),QPATHTOF(data\tank\Varsuk1.paa),QPATHTOF(data\drones\Turret.paa),QPATHTOF(data\tank\CamoNet.paa)};
     class TextureSources
     {

@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
-Function: cra_logistics_fnc_getAllUnitTraits
+Function: mti_common_fnc_getAllUnitTraits
 
 Description:
     Gets all relevant traits of the unit.
@@ -13,12 +13,11 @@ Return Value:
 
 Example:
     (begin example)
-        [player] call cra_logistics_fnc_getAllUnitTraits;
+        [player] call mti_common_fnc_getAllUnitTraits;
     (end)
 
 Author:
 	Mokka
-        Adapted from Moktech Industries Core by Ramsey
 */
 
 params ["_unit"];
