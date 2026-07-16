@@ -2,6 +2,7 @@ class CfgMagazines {
     class TCP_48Rnd_5x23_Mag;
     class GMAG(48Rnd_5x23_Mag): TCP_48Rnd_5x23_Mag
     {
+        MAG_48rd_5x23_MASS;
         displayname = "[12th] 5x23mm 48Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
@@ -34,6 +35,7 @@ class CfgMagazines {
     class TCP_60Rnd_5x23_Mag;
     class GMAG(60Rnd_5x23_Mag): TCP_60Rnd_5x23_Mag
     {
+        MAG_60rd_5x23_MASS;
         displayname = "[12th] 5x23mm 60Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };

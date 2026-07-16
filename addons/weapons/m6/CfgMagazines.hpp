@@ -4,6 +4,7 @@ class CfgMagazines {
     {
         displayname = "[12th] 12.7x30mm 8Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        MAG_8rd_127x30_MASS;
     };
     class GMAG(8Rnd_127x30_52): GMAG(8Rnd_127x30_46)
     {
@@ -57,6 +58,7 @@ class CfgMagazines {
     {
         displayname = "[12th] 12.7x30mm 12Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        MAG_12rd_127x30_MASS;
     };
     class GMAG(12Rnd_127x30_46_Green): GMAG(12Rnd_127x30_46)
     {
@@ -108,6 +110,7 @@ class CfgMagazines {
     class TCP_24Rnd_127x30_Mag;
     class GMAG(24Rnd_127x30): TCP_24Rnd_127x30_Mag
     {
+        MAG_24rd_127x30_MASS;
         displayname = "[12th] 12.7x30mm 24Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
@@ -134,6 +137,7 @@ class CfgMagazines {
     class TCP_36Rnd_127x30_Mag;
     class GMAG(36Rnd_127x30): TCP_36Rnd_127x30_Mag
     {
+        MAG_36rd_127x30_MASS;
         displayname = "[12th] 12.7x30mm 36Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
