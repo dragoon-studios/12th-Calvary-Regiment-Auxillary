@@ -1,6 +1,6 @@
 class zen_context_menu_actions {
     class ADDON {
-        displayName = "[BAW] Zeus Helpers";
+        displayName = "[12th] Zeus Helpers";
         icon = ""; // icontodo
         statement = "";
         condition = "true";

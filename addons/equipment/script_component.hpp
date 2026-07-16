@@ -8,6 +8,7 @@
 
 #define ACEAX_LABEL_HELMET_CH43A "12th Custom CH43A Helmet"
 #define ACEAX_LABEL_HELMET_ECH43A "12th Custom ECH43A Helmet"
+#define ACEAX_LABEL_NVG_NVG "12th NVG"
 
 #ifdef DEBUG_ENABLED_EQUIPMENT
     #define DEBUG_MODE_FULL

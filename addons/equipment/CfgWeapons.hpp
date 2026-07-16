@@ -9,6 +9,7 @@ class CfgWeapons{
 	class TCP_H_Helmet_ECH43A_Base;
     class TCP_H_Helmet_ECH43A_Base_DP;
     #include "custom\helmet.hpp"
+	#include "standard\nvgs.hpp"
 	class Uniform_Base;
 	class TCP_U_B_CBUU_TShirt_Tucked_Base: Uniform_Base
 	{

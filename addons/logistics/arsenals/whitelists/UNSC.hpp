@@ -36,7 +36,26 @@ class Items: Items {
 };
 
 class Magazines: Magazines {
-
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Slug);
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Pellets);
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Signal_Yellow);
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Signal_White);
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Signal_Red);
+    MACRO_WHITELIST(TCP_1Rnd_12Gauge_Shell_Signal_Green);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HE);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAP);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAT_G_AA);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAT_G);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAT_SACLOS);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAT_SALH);
+    MACRO_WHITELIST(OPTRE_M41_Twin_HEAT);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_B);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_G);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_O);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_P);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_R);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_W);
+    MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_Y);
 };
 
 class Uniforms: Uniforms {};

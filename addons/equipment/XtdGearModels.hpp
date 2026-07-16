@@ -9,7 +9,7 @@ class XtdGearModels {
 			options[] = {"camo", "name"};
 
 			class camo {
-				changeInGame = 0;
+				changeingame = 0;
 				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
@@ -19,14 +19,15 @@ class XtdGearModels {
 			};
 
 			class name {
-				changeInGame = 0;
-				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
+				changeingame = 0;
+				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };
 				class Carmine { label = "Carmine"; };
 				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
 				class Moca { label = "Moca"; };
+				class Ripley { label = "Ripley"; };
 				class Robertsor { label = "Robertsor"; };
 				class Roscoe { label = "Roscoe"; };
 			};
@@ -37,7 +38,7 @@ class XtdGearModels {
 			options[] = {"camo", "name"};
 
 			class camo {
-				changeInGame = 0;
+				changeingame = 0;
 				values[] = {"Brown", "Grey", "Olive", "White"};
 
 				class Brown { label = "Brown"; };
@@ -47,16 +48,48 @@ class XtdGearModels {
 			};
 
 			class name {
-				changeInGame = 0;
-				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Robertsor", "Roscoe"};
+				changeingame = 0;
+				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
 
 				class Bruska { label = "Bruska"; };
 				class Carmine { label = "Carmine"; };
 				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
 				class Moca { label = "Moca"; };
+				class Ripley { label = "Ripley"; };
 				class Robertsor { label = "Robertsor"; };
 				class Roscoe { label = "Roscoe"; };
+			};
+		};
+		class cra_equipment_nvg_nvg {
+			label = ACEAX_LABEL_NVG_NVG;
+			author = "S-4";
+			options[] = {"left", "right", "front"};
+
+			class left {
+				changeingame = 0;
+				values[] = {"CNM", "HUL", "None"};
+
+				class CNM { label = "CNM"; };
+				class HUL { label = "HUL"; };
+				class None { label = "None"; };
+			};
+
+			class right {
+				changeingame = 0;
+				values[] = {"HURS", "None", "UL"};
+
+				class HURS { label = "HURS"; };
+				class None { label = "None"; };
+				class UL { label = "UL"; };
+			};
+
+			class front {
+				changeingame = 0;
+				values[] = {"MVI", "None"};
+
+				class MVI { label = "MVI"; };
+				class None { label = "None"; };
 			};
 		};
 	};

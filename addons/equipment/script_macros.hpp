@@ -3,6 +3,7 @@ class GHELMET(CH43A_##var1##): TCP_H_Helmet_CH43A_Base { \
     author = "S-4 Team"; \
     scope = 2; \
     scopeCurator = 2; \
+    cra_logistics_arsenals_whitelists[] = {"UNSC"};\
     displayName = QUOTE([12th] CH43A (var1)); \
     picture = "\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_CH43A\data\ui\Brown\icon_headgear_CH43A_CA.paa"; \
     hiddenSelectionsTextures[] = {QPATHTOF(data\##var1##\helmet_CH43A_##var1##_brown_CO.paa),"\TCP\characters\BLUFOR\UNSC\ARMY\Vests\M43A\data\camo\black\vest_M43_DecalSheet_CA.paa"}; \
@@ -15,6 +16,7 @@ class GHELMET(CH43A_##var1##): TCP_H_Helmet_CH43A_Base { \
 class GHELMET(CH43A_##var1##_ChinstrapOffset): TCP_H_Helmet_CH43A_Base_ChinstrapOffset { \
     author = "S-4 Team"; \
     displayName = QUOTE([12th] CH43A (var1)); \
+    cra_logistics_arsenals_whitelists[] = {"UNSC"}; \
     picture = "\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_CH43A\data\ui\Brown\icon_headgear_CH43A_CA.paa"; \
     hiddenSelectionsTextures[] = {QPATHTOF(data\##var1##\helmet_CH43A_##var1##_brown_CO.paa),"\TCP\characters\BLUFOR\UNSC\ARMY\Vests\M43A\data\camo\black\vest_M43_DecalSheet_CA.paa"}; \
     class TCP_equipmentTypes: TCP_equipmentTypes { \
@@ -26,6 +28,7 @@ class GHELMET(ECH43A_##var1##): TCP_H_Helmet_ECH43A_Base{ \
     scope = 2; \
     scopeCurator = 2; \
     displayName = QUOTE([12th] ECH43A (var1)); \
+    cra_logistics_arsenals_whitelists[] = {"UNSC"};\
     picture = "\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_ECH43A\data\ui\Brown\icon_headgear_ECH43A_Blue_CA.paa"; \
     hiddenSelectionsTextures[] = {QPATHTOF(data\##var1##\helmet_CH43A_##var1##_brown_CO.paa),QUOTE(\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_ECH35J\data\camo\##var2##\helmet_ECH35J_Visor_CA.paa),"\TCP\characters\BLUFOR\UNSC\Army\Vests\M43A\data\camo\white\vest_M43_DecalSheet_CA.paa"}; \
     class XtdGearInfo { \
@@ -37,6 +40,7 @@ class GHELMET(ECH43A_##var1##): TCP_H_Helmet_ECH43A_Base{ \
 class GHELMET(ECH43A_##var1##_DP): TCP_H_Helmet_ECH43A_Base_DP{ \
     author = "S-4 Team"; \
     displayName = QUOTE([12th] ECH43A (var1)); \
+    cra_logistics_arsenals_whitelists[] = {"UNSC"}; \
     picture = "\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_ECH43A\data\ui\Brown\icon_headgear_ECH43A_Blue_CA.paa"; \
     hiddenSelectionsTextures[] = {QPATHTOF(data\##var1##\helmet_CH43A_##var1##_brown_CO.paa),QUOTE(\TCP\Characters\BLUFOR\UNSC\Army\Headgear\helmet_ECH35J\data\camo\##var2##\helmet_ECH35J_Visor_CA.paa),"\TCP\characters\BLUFOR\UNSC\Army\Vests\M43A\data\camo\white\vest_M43_DecalSheet_CA.paa"}; \
     TCP_visrClasses[] = {QGHELMET(ECH43A_##var1),QGHELMET(ECH43A_##var1##_DP)}; \

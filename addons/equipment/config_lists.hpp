@@ -113,6 +113,38 @@
 "cra_equipment_helmet_CH43A_Carmine_gry", \
 "cra_equipment_helmet_CH43A_Carmine_gry_ChinstrapOffset", \
 "cra_equipment_helmet_ECH43A_Carmine_gry", \
-"cra_equipment_helmet_ECH43A_Carmine_DP_gry"
+"cra_equipment_helmet_ECH43A_Carmine_DP_gry", \
+"cra_equipment_helmet_CH43A_Ripley", \
+"cra_equipment_helmet_CH43A_Ripley_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Ripley", \
+"cra_equipment_helmet_ECH43A_Ripley_DP", \
+"cra_equipment_helmet_CH43A_Ripley_olv", \
+"cra_equipment_helmet_CH43A_Ripley_olv_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Ripley_olv", \
+"cra_equipment_helmet_ECH43A_Ripley_DP_olv", \
+"cra_equipment_helmet_CH43A_Ripley_wht", \
+"cra_equipment_helmet_CH43A_Ripley_wht_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Ripley_wht", \
+"cra_equipment_helmet_ECH43A_Ripley_DP_wht", \
+"cra_equipment_helmet_CH43A_Ripley_gry", \
+"cra_equipment_helmet_CH43A_Ripley_gry_ChinstrapOffset", \
+"cra_equipment_helmet_ECH43A_Ripley_gry", \
+"cra_equipment_helmet_ECH43A_Ripley_DP_gry", \
+"cra_equipment_nvg_HUL", \
+"cra_equipment_nvg_UL", \
+"cra_equipment_nvg_CNM", \
+"cra_equipment_nvg_HURS", \
+"cra_equipment_nvg_HUL_MVI_HURS", \
+"cra_equipment_nvg_HURS_CNM", \
+"cra_equipment_nvg_HURS_HUL", \
+"cra_equipment_nvg_MVI", \
+"cra_equipment_nvg_MVI_CNM", \
+"cra_equipment_nvg_MVI_HUL", \
+"cra_equipment_nvg_MVI_HURS", \
+"cra_equipment_nvg_MVI_UL", \
+"cra_equipment_nvg_MVI_UL_CNM", \
+"cra_equipment_nvg_MVI_UL_HUL", \
+"cra_equipment_nvg_UL_CNM", \
+"cra_equipment_nvg_UL_HUL"
 
 #define UNIT_LIST \

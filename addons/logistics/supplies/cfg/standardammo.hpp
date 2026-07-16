@@ -10,13 +10,13 @@ class GVAR(standardammo): Land_TCP_Crate_Small_01_Olive
     class TransportMagazines
     {
         MACRO_ADDMAGAZINE(GMAG(15rd_762x51_Red),50);
-        MACRO_ADDMAGAZINE(TCP_36Rnd_95x40_Mag_Red,25);
+        MACRO_ADDMAGAZINE(GMAG(36rd_95x40_Red),25);
         MACRO_ADDMAGAZINE(TCP_15Rnd_762x51_Mag_Red,25);
         MACRO_ADDMAGAZINE(TCP_60Rnd_5x23_Mag_Red,25);
         MACRO_ADDMAGAZINE(TCP_24Rnd_127x30_Mag_Tracer_Red,25);
         MACRO_ADDMAGAZINE(TCP_12Rnd_127x30_46_Mag,30);
-        MACRO_ADDMAGAZINE(TCP_200Rnd_762x51_Mag_Tracer_Red,15);
-        MACRO_ADDMAGAZINE(OPTRE_50Rnd_127x99_M250_Box,10);
+        MACRO_ADDMAGAZINE(GMAG(200rd_762x51_Red),15);
+        MACRO_ADDMAGAZINE(GMAG(50Rnd_127x99_Box),10);
         MACRO_ADDMAGAZINE(40xtra_6Rnd_12g_buckshotbb,8);
         MACRO_ADDMAGAZINE(40xtra_6Rnd_12g_buckshotflec,8);
         MACRO_ADDMAGAZINE(40xtra_6Rnd_12g_buckshotlg,8);    

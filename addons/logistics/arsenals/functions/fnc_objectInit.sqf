@@ -5,7 +5,7 @@ params ["_object"];
 if (is3DEN) exitWith {};
 if !(local _object) exitWith {};
 
-private _preset = GET_TEXT(configOf _object >> QGVAR(preset), "");
+private _preset = GET_TEXT(configOf _object >> QGVAR(preset),"");
 
 if (isServer) then {
 	[_object, _preset] call FUNC(initArsenal);

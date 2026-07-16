@@ -43,7 +43,6 @@
 "cra_factions_urf_uniform_bj", \
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
-"cra_factions_urf_vest_heavy", \
 "cra_factions_urf_vest_bj", \
 "cra_weapon_MA5A", \
 "cra_weapon_MA32GL", \
