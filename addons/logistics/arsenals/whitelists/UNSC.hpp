@@ -8,7 +8,7 @@ class Backpacks: Backpacks {
 
 };
 class Goggles: Goggles {
-
+    
 };
 
 class Headgear: Headgear {

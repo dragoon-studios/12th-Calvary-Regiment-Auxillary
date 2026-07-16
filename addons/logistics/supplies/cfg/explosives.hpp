@@ -11,13 +11,13 @@ class GVAR(explosives): Land_TCP_Crate_Small_01_Olive
         MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SALH,3);
         MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SACLOS,3);
         MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_G,3);
-        MACRO_ADDMAGAZINE(OPTRE_M44_Lykoi_AA_mag,2);
-        MACRO_ADDMAGAZINE(OPTRE_M44_Lykoi_HEAT_mag,4);
-        MACRO_ADDMAGAZINE(OPTRE_M44_Lykoi_HE_mag,2);
+        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_AA),2);
+        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_HE),4);
+        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_HEAT),2);
     };
     class TransportWeapons
     {
-        MACRO_ADDWEAPON(OPTRE_M44_Lykoi_Semi_Disposable_AT,6);
+        MACRO_ADDWEAPON(GWEAPON(m44),6);
     };
     class TransportItems
     {

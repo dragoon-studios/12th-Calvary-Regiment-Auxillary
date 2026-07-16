@@ -8,28 +8,23 @@ class GVAR(grenades): Land_TCP_Crate_Small_01_Olive
     displayName = "(12th) Resupply Crate (Grenades)";
     class TransportMagazines
     {
-        MACRO_ADDMAGAZINE(DAA_signalSmokeB,10);
-        MACRO_ADDMAGAZINE(DAA_signalSmokeG,10);
-        MACRO_ADDMAGAZINE(DAA_signalSmokeY,10);
-        MACRO_ADDMAGAZINE(DAA_signalSmokeR,10);
-        MACRO_ADDMAGAZINE(DAA_signalSmokeO,10);
-        MACRO_ADDMAGAZINE(DAA_signalSmokeP,10);
-        MACRO_ADDMAGAZINE(TCP_1Rnd_40_Shell_HE,30);
-        MACRO_ADDMAGAZINE(ACE_HuntIR_M203,10);
-        MACRO_ADDMAGAZINE(UGL_FlareCIR_F,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokeBlue_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokeGreen_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokeOrange_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokePurple_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokeRed_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_SmokeYellow_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(OPTRE_1Rnd_Smoke_Grenade_shell,15);
-        MACRO_ADDMAGAZINE(40xtra_3Rnd_40mm_buckshotmg,12);
-        MACRO_ADDMAGAZINE(40xtra_1Rnd_40mm_cluster,5);
-        MACRO_ADDMAGAZINE(40xtra_1Rnd_40mm_hedp,5);
-        MACRO_ADDMAGAZINE(40xtra_1Rnd_40mm_wp,5);
-        MACRO_ADDMAGAZINE(3Rnd_HE_Grenade_shell,5);
-        MACRO_ADDMAGAZINE(3Rnd_Smoke_Grenade_shell,5);
+        MACRO_ADDMAGAZINE(GMAG(1rnd_shell_HE),10);
+        MACRO_ADDMAGAZINE(GMAG(3rnd_shell_HE),10);
+        MACRO_ADDMAGAZINE(GMAG(red_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(blue_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(green_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(yellow_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(orange_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(purple_signalsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokeblue),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokegreen),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokeorange),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokered),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokepurple),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmokeyellow),10);
+        MACRO_ADDMAGAZINE(GMAG(shellsmoke),10);
+        MACRO_ADDMAGAZINE(GMAG(40mm_Mine),10);
+        MACRO_ADDMAGAZINE(GMAG(40mm_Cluster),10);
     };
     class TransportItems
     {

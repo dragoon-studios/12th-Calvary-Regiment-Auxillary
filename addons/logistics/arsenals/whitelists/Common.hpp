@@ -120,6 +120,14 @@ class Attachments {
     MACRO_WHITELIST(TCP_bipod_triggerGuard_M6G2);
     MACRO_WHITELIST(TCP_muzzle_snds_127_01);
     MACRO_WHITELIST(TCP_muzzle_snds_127_02);
+    MACRO_WHITELIST(TCP_bipod_Grip_VK78);
+    MACRO_WHITELIST(TCP_bipod_Grip_VK78_Gray);
+    MACRO_WHITELIST(TCP_bipod_sideSaddle_M45_Mixed);
+    MACRO_WHITELIST(TCP_bipod_sideSaddle_M45_Pellets);
+    MACRO_WHITELIST(TCP_bipod_sideSaddle_M45_Slugs);
+    MACRO_WHITELIST(muzzle_antenna_02_f);
+    MACRO_WHITELIST(muzzle_antenna_03_f);
+    MACRO_WHITELIST(muzzle_antenna_01_f);
 };
 class Backpacks {
 
@@ -145,9 +153,101 @@ class Goggles {
     MACRO_WHITELIST(JCA_G_shemagh_01_black_F);
     MACRO_WHITELIST(JCA_G_shemagh_01_olive_F);
     MACRO_WHITELIST(JCA_G_shemagh_01_sand_F);
+    MACRO_WHITELIST(cigs_apollo_cig0_nv);
+    MACRO_WHITELIST(cigs_craven_cig0_nv);
+    MACRO_WHITELIST(cigs_eckstein_cig0_nv);
+    MACRO_WHITELIST(cigs_kosmos_cig0_nv);
+    MACRO_WHITELIST(cigs_pops_pop0_nv);
+    MACRO_WHITELIST(cigs_lucky_strike_cig0_nv);
+    MACRO_WHITELIST(cigs_morley_cig0_nv);
+    MACRO_WHITELIST(cigs_nil_cig0_nv);
 };
 
-class Headgear {};
+class Headgear {
+    MACRO_WHITELIST(TCP_H_boonieHat_Gray);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Gray);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Gray);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Gray);
+    MACRO_WHITELIST(TCP_H_boonieHat_Green);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Green);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Green);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Green);
+    MACRO_WHITELIST(TCP_H_boonieHat_Olive);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Olive);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Olive);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Olive);
+    MACRO_WHITELIST(TCP_H_boonieHat_Tan);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Tan);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Tan);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Tan);
+    MACRO_WHITELIST(TCP_H_boonieHat_Tropic);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Tropic);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Tropic);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Tropic);
+    MACRO_WHITELIST(TCP_H_boonieHat_Tundra);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Tundra);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Tundra);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Tundra);
+    MACRO_WHITELIST(TCP_H_boonieHat_White);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_White);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_White);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_White);
+    MACRO_WHITELIST(TCP_H_boonieHat_Woodland);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Left_Woodland);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Right_Woodland);
+    MACRO_WHITELIST(TCP_H_boonieHat_Folded_Woodland);
+    MACRO_WHITELIST(TCP_H_Cap_Black);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Black);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_Black);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_Black);
+    MACRO_WHITELIST(TCP_H_Cap_Gray);
+    MACRO_WHITELIST(TCP_H_Cap_Green);
+    MACRO_WHITELIST(TCP_H_Cap_Olive);
+    MACRO_WHITELIST(TCP_H_Cap_Tan);
+    MACRO_WHITELIST(TCP_H_Cap_White);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Gray);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Green);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Olive);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Tan);
+    MACRO_WHITELIST(TCP_H_TacticalCap_White);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_Gray);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_Green);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_Olive);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_Tan);
+    MACRO_WHITELIST(TCP_H_Cap_Reversed_White);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_Gray);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_Green);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_Olive);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_Tan);
+    MACRO_WHITELIST(TCP_H_TacticalCap_Reversed_White);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Arctic);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Arid);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Green);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Olive);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Tan);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Tropic);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Tundra);
+    MACRO_WHITELIST(TCP_H_PatrolCap_White);
+    MACRO_WHITELIST(TCP_H_PatrolCap_Woodland);
+    MACRO_WHITELIST(TCP_H_UtilityCap_Green);
+    MACRO_WHITELIST(TCP_H_UtilityCap_Olive);
+    MACRO_WHITELIST(TCP_H_UtilityCap_Tan);
+    MACRO_WHITELIST(TCP_H_UtilityCap_White);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Arctic);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Arid);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Green);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Olive);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Tan);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Tropic);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Tundra);
+    MACRO_WHITELIST(TCP_H_UtilityCover_White);
+    MACRO_WHITELIST(TCP_H_UtilityCover_Woodland);
+    MACRO_WHITELIST(TCP_H_WatchCap_Green);
+    MACRO_WHITELIST(TCP_H_WatchCap_Olive);
+    MACRO_WHITELIST(TCP_H_WatchCap_Tan);
+    MACRO_WHITELIST(TCP_H_WatchCap_White);
+
+};
 
 class Items {
     MACRO_WHITELIST(ItemWatch);
@@ -293,6 +393,27 @@ class Items {
     MACRO_WHITELIST(ACE_SpraypaintWhite);
     MACRO_WHITELIST(ACE_SpraypaintYellow);
     MACRO_WHITELIST(ACE_UAVBattery);
+    MACRO_WHITELIST(ItemAndroid);
+    MACRO_WHITELIST(ItemcTabHCam);
+    MACRO_WHITELIST(tsp_lockpick);
+    MACRO_WHITELIST(ItemMicroDAGR);
+    MACRO_WHITELIST(tsp_paperclip);
+    MACRO_WHITELIST(ItemcTab);
+    MACRO_WHITELIST(cigs_apollo_cigpack);
+    MACRO_WHITELIST(cigs_black_devil_cigpack);
+    MACRO_WHITELIST(cigs_cigars_cigarbox_5);
+    MACRO_WHITELIST(cigs_craven_cigpack);
+    MACRO_WHITELIST(cigs_eckstein_cigpack);
+    MACRO_WHITELIST(cigs_kosmos_cigpack);
+    MACRO_WHITELIST(cigs_lighter);
+    MACRO_WHITELIST(cigs_pops_poppack);
+    MACRO_WHITELIST(cigs_lucky_strike_cigpack);
+    MACRO_WHITELIST(cigs_matches);
+    MACRO_WHITELIST(cigs_morley_cigpack);
+    MACRO_WHITELIST(cigs_nil_cigpack);
+    MACRO_WHITELIST(cigs_voron_cigpack);
+    MACRO_WHITELIST(tsp_breach_package_mag);
+    MACRO_WHITELIST(tsp_breach_linear_mag);
 };
 
 
@@ -320,6 +441,19 @@ class Magazines {
     MACRO_WHITELIST(TCP_M250_Remote_Mag);
     MACRO_WHITELIST(TCP_M725_Remote_Mag);
     MACRO_WHITELIST(TCP_T14_Remote_Mag);
+    MACRO_WHITELIST(tsp_flashbang_cts);
+    MACRO_WHITELIST(SKY_JCA_HandFlare_Blue);
+    MACRO_WHITELIST(JCA_HandFlare_Green);
+    MACRO_WHITELIST(SKY_JCA_HandFlare_Purple);
+    MACRO_WHITELIST(JCA_HandFlare_Red);
+    MACRO_WHITELIST(SKY_JCA_HandFlare_White);
+    MACRO_WHITELIST(SKY_JCA_HandFlare_Yellow);
+    MACRO_WHITELIST(SKY_JCA_SignalFlare_Blue);
+    MACRO_WHITELIST(JCA_SignalFlare_Green);
+    MACRO_WHITELIST(SKY_JCA_SignalFlare_Purple);
+    MACRO_WHITELIST(JCA_SignalFlare_Red);
+    MACRO_WHITELIST(SKY_JCA_SignalFlare_White);
+    MACRO_WHITELIST(SKY_JCA_SignalFlare_Yellow);
 };
 
 
@@ -328,5 +462,8 @@ class Uniforms {};
 class Vests {};
 
 class Weapons {
-    MACRO_WHITELIST(JLTS_DroidBinocular);
+    MACRO_WHITELIST(OPTRE_Smartfinder);
+    MACRO_WHITELIST(TCP_binoculars_M98);
+    MACRO_WHITELIST(ACE_Vector);
+    MACRO_WHITELIST(hgun_esd_01_F);
 };

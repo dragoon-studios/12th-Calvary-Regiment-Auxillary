@@ -1,0 +1,22 @@
+class CowsSlot;
+class UnderBarrelSlot;
+class MuzzleSlot;
+class PointerSlot;
+class Mode_SemiAuto;
+class Mode_FullAuto;
+class Mode_Burst;
+class UGL_F;
+
+class CfgWeapons {
+	class TCP_srifle_VK78;
+	class GWEAPON(vk78): TCP_srifle_VK78 {
+		scope = 2;
+		scopeCurator = 2;
+		author = AUTHOR;
+		displayName = "[12th] VK78 Commando 6.5mm";
+		baseWeapon = QGWEAPON(vk78);
+		cra_logistics_arsenals_whitelists[] = {"UNSC"};
+		magazineWell[] = {QGMAGWELL(20Rnd_65x48)};
+		magazines[] = {QGMAG(20Rnd_65x48),QGMAG(20Rnd_65x48_Red)};
+	};
+};
