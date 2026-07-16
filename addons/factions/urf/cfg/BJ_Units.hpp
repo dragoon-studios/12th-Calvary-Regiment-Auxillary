@@ -6,10 +6,10 @@ class GUNIT(bj): GUNIT(Base)
 	displayName = "Battlejumper";
     backpack = QGBACKPACK(bj);
     editorSubcategory = "EdSubcat_Personnel_SpecialForces";
-	weapons[] = {QEGVAR(weapon,VK78),"TCP_hgun_Pistol_M6C2","Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,VK78),"TCP_hgun_Pistol_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_20Rnd_65x48_Mag_Tracer_Red"),MACRO_REPEAT_2("TCP_8Rnd_127x30_46_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_20Rnd_65x48_Mag_Tracer_Red"),MACRO_REPEAT_2("TCP_8Rnd_127x30_46_Mag"),"HandGrenade","HandGrenade"};
+	weapons[] = {QGVAR(VK78),"TCP_hgun_Pistol_M6C2","Throw","Put"};
+	respawnWeapons[] = {QGVAR(VK78),"TCP_hgun_Pistol_M6C2","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(20Rnd_65x48)),MACRO_REPEAT_2("TCP_8Rnd_127x30_46_Mag"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(20Rnd_65x48)),MACRO_REPEAT_2("TCP_8Rnd_127x30_46_Mag"),"HandGrenade","HandGrenade"};
 	linkedItems[] = {QGHELMET(bj),QGVEST(bj),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(bj),QGVEST(bj),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
     identityTypes[] = {QGVAR(Insurrectionist),"LanguageENG_F"};

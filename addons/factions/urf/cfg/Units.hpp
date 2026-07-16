@@ -27,10 +27,10 @@ class GUNIT(Base): O_Soldier_base_F
 	class EventHandlers: DefaultEventHandlers {
 		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;};";
 	};
-	weapons[] = {QEGVAR(weapon,MA5A),"Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,MA5A),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	weapons[] = {QGVAR(MA5A),"Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA5A),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"HandGrenade","HandGrenade"};
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace
@@ -279,10 +279,10 @@ class GUNIT(marksman): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Marksman";
-	weapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,M392),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_15Rnd_762x51_Mag"),"HandGrenade","HandGrenade"};
+	weapons[] = {QGVAR(M392),"Throw","Put"};
+	respawnWeapons[] = {QGVAR(M392),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
 };
 class GUNIT(lightat): GUNIT(rifleman)
 {
@@ -290,10 +290,10 @@ class GUNIT(lightat): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (Light AT)";
-	weapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_HEAT_mag"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_HEAT_mag"};
+	weapons[] = {QGVAR(MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_HEAT_mag"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_HEAT_mag"};
 };
 class GUNIT(lightaa): GUNIT(lightat)
 {
@@ -301,8 +301,8 @@ class GUNIT(lightaa): GUNIT(lightat)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (Light AA)";
-	magazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_AA_mag"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_32Rnd_762x51_Mag"),"OPTRE_M44_Lykoi_AA_mag"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_AA_mag"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_AA_mag"};
 };
 class GUNIT(at): GUNIT(rifleman)
 {
@@ -310,8 +310,8 @@ class GUNIT(at): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (AT)";
-	weapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M41_SSR","Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,MA5A),"OPTRE_M41_SSR","Throw","Put"};
+	weapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
 	backpack = QGBACKPACK(at_predef);
 };
 class GUNIT(aa): GUNIT(at)
@@ -328,10 +328,10 @@ class GUNIT(sniper): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Sniper";
-	weapons[] = {QEGVAR(weapon,SRS99AM),"Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,SRS99AM),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_4Rnd_127x99_Mag"),"HandGrenade","HandGrenade"};
+	weapons[] = {QGVAR(SRS99AM),"Throw","Put"};
+	respawnWeapons[] = {QGVAR(SRS99AM),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"HandGrenade","HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"HandGrenade","HandGrenade"};
 	backpack = "TCP_B_Sniper_2_Green";
 };
 class GUNIT(medic): GUNIT(rifleman)
@@ -360,8 +360,8 @@ class GUNIT(squadleader): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Squad Leader";
-	weapons[] = {QEGVAR(weapon,MA32GL),"Throw","Put"};
-	respawnWeapons[] = {QEGVAR(weapon,MA32GL),"Throw","Put"};
+	weapons[] = {QGVAR(MA32GL),"Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA32GL),"Throw","Put"};
 	backpack = QGBACKPACK(sql_predef);
 };
 class GUNIT(engineer): GUNIT(rifleman)

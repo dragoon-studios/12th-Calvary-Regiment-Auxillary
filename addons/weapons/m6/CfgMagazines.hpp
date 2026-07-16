@@ -161,4 +161,27 @@ class CfgMagazines {
         ammo = "TCP_B_127x30_Ball_Tracer_Yellow";
         displayNameShort = "Tracer (Yellow)";
     };
+    class GMAG(36Rnd_127x30_MixedGreen): GMAG(36Rnd_127x30_Green)
+    {
+        displayname = "[12th] 12.7x30mm 36Rnd Mag (Mixed, Green)";
+        lastRoundsTracer = 12;
+        tracersEvery = 3;
+        displayNameShort = "Tracer (Mixed, Green)";
+    };
+    class GMAG(36Rnd_127x30_MixedRed): GMAG(36Rnd_127x30_Green)
+    {
+        displayname = "[12th] 12.7x30mm 36Rnd Mag (Mixed, Red)";
+        ammo = "TCP_B_127x30_Ball_Tracer_Red";
+        lastRoundsTracer = 12;
+        tracersEvery = 3;
+        displayNameShort = "Tracer (Mixed, Red)";
+    };
+    class GMAG(36Rnd_127x30_MixedYellow): GMAG(36Rnd_127x30_Green)
+    {
+        displayname = "[12th] 12.7x30mm 36Rnd Mag (Mixed, Yellow)";
+        ammo = "TCP_B_127x30_Ball_Tracer_Yellow";
+        lastRoundsTracer = 12;
+        tracersEvery = 3;
+        displayNameShort = "Tracer (Mixed, Yellow)";
+    };
 };

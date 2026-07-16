@@ -32,6 +32,27 @@ class CfgMagazines {
         ammo = "TCP_B_5x23_Ball_Tracer_DIM";
         displayNameShort = "Tracer (IR)";
     };
+    class GMAG(48Rnd_5x23_MixedRed): GMAG(48Rnd_5x23_Mag_Red)
+    {
+        displayname = "[12th] 5x23mm 48Rnd Tracer Mag (Mixed, Red)";
+        lastRoundsTracer = 4;
+        tracersEvery = 4;
+    };
+    class GMAG(48Rnd_5x23_MixedYellow): GMAG(48Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 48Rnd Tracer Mag (Mixed, Yellow)";
+        ammo = "TCP_B_5x23_Ball_Tracer_Yellow";
+    };
+    class GMAG(48Rnd_5x23_MixedGreen): GMAG(48Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 48Rnd Tracer Mag (Mixed, Green)";
+        ammo = "TCP_B_5x23_Ball_Tracer_Green";
+    };
+    class GMAG(48Rnd_5x23_MixedDIM): GMAG(48Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 48Rnd Tracer Mag (Mixed, IR)";
+        ammo = "TCP_B_5x23_Ball_Tracer_DIM";
+    };
     class TCP_60Rnd_5x23_Mag;
     class GMAG(60Rnd_5x23_Mag): TCP_60Rnd_5x23_Mag
     {
@@ -64,5 +85,26 @@ class CfgMagazines {
         displayname = "[12th] 5x23mm 60Rnd Tracer Mag (IR)";
         ammo = "TCP_B_5x23_Ball_Tracer_DIM";
         displayNameShort = "Tracer (IR)";
+    };
+    class GMAG(60Rnd_5x23_MixedRed): GMAG(60Rnd_5x23_Mag_Red)
+    {
+        displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, Red)";
+        lastRoundsTracer = 4;
+        tracersEvery = 4;
+    };
+    class GMAG(60Rnd_5x23_MixedYellow): GMAG(60Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, Yellow)";
+        ammo = "TCP_B_5x23_Ball_Tracer_Yellow";
+    };
+    class GMAG(60Rnd_5x23_MixedGreen): GMAG(60Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, Green)";
+        ammo = "TCP_B_5x23_Ball_Tracer_Green";
+    };
+    class GMAG(60Rnd_5x23_MixedDIM): GMAG(60Rnd_5x23_MixedRed)
+    {
+        displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, IR)";
+        ammo = "TCP_B_5x23_Ball_Tracer_DIM";
     };
 };

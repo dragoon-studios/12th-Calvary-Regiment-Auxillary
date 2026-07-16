@@ -24,7 +24,10 @@ class CfgMagazineWells {
             QGMAG(36Rnd_127x30),
             QGMAG(36Rnd_127x30_Green),
             QGMAG(36Rnd_127x30_Red),
-            QGMAG(36Rnd_127x30_Yellow)
+            QGMAG(36Rnd_127x30_Yellow),
+            QGMAG(36Rnd_127x30_MixedRed),
+            QGMAG(36Rnd_127x30_MixedGreen),
+            QGMAG(36Rnd_127x30_MixedYellow)
         };
     };
 };

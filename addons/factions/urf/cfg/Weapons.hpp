@@ -1,13 +1,13 @@
 class OPTRE_MA5A;
-class EGVAR(weapon,MA5A): OPTRE_MA5A
+class GVAR(MA5A): OPTRE_MA5A
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
     displayName="MA3A ICWS 7.62mm";
-    baseWeapon=QEGVAR(weapon,MA5A);
-    magazines[] = {"TCP_32Rnd_762x51_Mag"};
-    magazineWell[] = {"TCP_762x51_32","TCP_762x51_30","TCP_762x51_15"};
+    baseWeapon=QGVAR(MA5A);
+    magazines[] = {QGMAG(15rd_762x51)};
+    magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
     class LinkedItems {
 		class LinkedItemsOptic {
 			slot = "CowsSlot";
@@ -20,15 +20,15 @@ class EGVAR(weapon,MA5A): OPTRE_MA5A
     };
 };
 class OPTRE_MA32GL;
-class EGVAR(weapon,MA32GL): OPTRE_MA32GL
+class GVAR(MA32GL): OPTRE_MA32GL
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
     displayName="MA3A ICWS 7.62mm w/ M320";
-    baseWeapon=QEGVAR(weapon,MA32GL);
-    magazines[] = {"TCP_32Rnd_762x51_Mag"};
-    magazineWell[] = {"TCP_762x51_32","TCP_762x51_30","TCP_762x51_15"};
+    baseWeapon=QGVAR(MA32GL);
+    magazines[] = {QGMAG(15rd_762x51)};
+    magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
     class LinkedItems {
         class LinkedItemsOptic {
             slot = "CowsSlot";
@@ -41,13 +41,14 @@ class EGVAR(weapon,MA32GL): OPTRE_MA32GL
     };
 };
 class TCP_srifle_M392;
-class EGVAR(weapon,M392): TCP_srifle_M392
+class GVAR(M392): TCP_srifle_M392
 {
     author=AUTHOR;
     scope=1;
     scopeArsenal=1;
     displayName="M392 DMR 7.62mm";
-    baseWeapon=QEGVAR(weapon,M392);
+    magazineWell[] = {QGMAGWELL(15rd_762x51)};
+    magazines[] = {QGMAG(15rd_762x51)};
 	class LinkedItems {
 		class LinkedItemsOptic {
 			slot = "CowsSlot";
@@ -68,12 +69,13 @@ class EGVAR(weapon,M392): TCP_srifle_M392
 	};
 };
 class TCP_srifle_SRS99;
-class EGVAR(weapon,SRS99AM): TCP_srifle_SRS99
+class GVAR(SRS99AM): TCP_srifle_SRS99
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
-    baseWeapon=QEGVAR(weapon,SRS99AM);
+    baseWeapon=QGVAR(SRS99AM);
+	magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
 	class LinkedItems {
 		class LinkedItemsOptic {
 			slot = "CowsSlot";
@@ -86,12 +88,14 @@ class EGVAR(weapon,SRS99AM): TCP_srifle_SRS99
     };
 };
 class TCP_srifle_VK78;
-class EGVAR(weapon,VK78): TCP_srifle_VK78
+class GVAR(VK78): TCP_srifle_VK78
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
-    baseWeapon=QEGVAR(weapon,VK78);
+    baseWeapon=QGVAR(VK78);
+    magazineWell[] = {QGMAGWELL(20Rnd_65x48)};
+    magazines[] = {QGMAG(20Rnd_65x48),QGMAG(20Rnd_65x48_Red)};
     class LinkedItems {
         class LinkedItemsOptic {
             slot = "CowsSlot";
