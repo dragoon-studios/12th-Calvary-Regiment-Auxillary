@@ -15,12 +15,6 @@
     };\
     class TransportMagazines\
     {\
-        MACRO_ADDMAGAZINE(TCP_32Rnd_762x51_Mag,15);\
-        MACRO_ADDMAGAZINE(TCP_60Rnd_5x23_Mag,15);\
-        MACRO_ADDMAGAZINE(TCP_15Rnd_762x51_Mag_BTHP,15);\
-        MACRO_ADDMAGAZINE(TCP_20Rnd_65x48_Mag,15);\
-        MACRO_ADDMAGAZINE(TCP_36Rnd_95x40_Mag_Tracer_Red,15);\
-        MACRO_ADDMAGAZINE(TCP_4Rnd_127x99_Mag,15);\
     }
 
 #define VEHICLE_INVENTORY_LARGE class TransportItems\
@@ -40,16 +34,9 @@
     };\
     class TransportMagazines\
     {\
-        MACRO_ADDMAGAZINE(TCP_32Rnd_762x51_Mag,30);\
-        MACRO_ADDMAGAZINE(TCP_60Rnd_5x23_Mag,30);\
-        MACRO_ADDMAGAZINE(TCP_15Rnd_762x51_Mag_BTHP,30);\
-        MACRO_ADDMAGAZINE(TCP_20Rnd_65x48_Mag,30);\
-        MACRO_ADDMAGAZINE(TCP_36Rnd_95x40_Mag_Tracer_Red,30);\
-        MACRO_ADDMAGAZINE(TCP_4Rnd_127x99_Mag,30);\
     };\
     class TransportWeapons\
     {\
-    MACRO_ADDWEAPON(OPTRE_M44_Lykoi_Semi_Disposable_AT,10);\
     }
 
 #define VEHICLE_CARGO_BASE class ACE_Cargo {\
