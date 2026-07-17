@@ -50,6 +50,30 @@ class GVAR(bison): OPTRE_M412_IFV_INS {
             textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_desert2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_desert2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};            
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body2_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc2_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter3{
+            displayName = "Winter 3";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter4{
+            displayName = "Winter 4";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(bison_unarmed): OPTRE_M411_APC_UNSC
@@ -106,6 +130,30 @@ class GVAR(bison_unarmed): OPTRE_M411_APC_UNSC
             textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_desert2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_desert2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};            
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body2_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc2_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter3{
+            displayName = "Winter 3";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter4{
+            displayName = "Winter 4";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(bison_mgs): OPTRE_M413_MGS_INS{
@@ -160,6 +208,30 @@ class GVAR(bison_mgs): OPTRE_M413_MGS_INS{
             textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_desert2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_desert2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};            
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\Bison_Body2_co.paa),QPATHTOF(data\camos\winter\vehicles\Bison_Misc2_co.paa),"OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter3{
+            displayName = "Winter 3";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter4{
+            displayName = "Winter 4";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Bison\data\innie\Bison_Body_snow2_CO.paa","OPTRE_Vehicles\Bison\data\innie\Bison_Misc_snow2_CO.paa","OPTRE_Vehicles\Bison\data\Bison_WheelsCannon_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Seats_CO.paa","OPTRE_Vehicles\Bison\data\Bison_Interior_CO.paa","OPTRE_Vehicles\Bison\data\Bison_MFCDScreens_CO.paa","OPTRE_Vehicles\Bison\data\Bison_90mm_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(oryx): OPTRE_M494_INS{
@@ -211,6 +283,18 @@ class GVAR(oryx): OPTRE_M494_INS{
             textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(oryx_mgs): OPTRE_M493_M37_Ins{
@@ -260,6 +344,18 @@ class GVAR(oryx_mgs): OPTRE_M493_M37_Ins{
             author = AUTHOR;
             textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_desert2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
             factions[] = {QEGVAR(faction,urf)};
+        };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_snow_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {"\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_armor_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_main_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_net_ins_ca.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\oryx_turret_snow2_co.paa","\OPTRE_Vehicles_Tracked\Oryx\data\texture\ins\Scorp_mg_ins_co.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };

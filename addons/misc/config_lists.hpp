@@ -4,4 +4,8 @@
 #define ITEM_LIST \
 
 #define UNIT_LIST \
-"cra_misc_craig"
+"cra_misc_craig", \
+"cra_misc_flag_trans", \
+"cra_misc_flag_lesbian", \
+"cra_misc_flag_pride", \
+"cra_misc_flag_bisexual"

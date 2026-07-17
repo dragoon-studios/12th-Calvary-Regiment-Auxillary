@@ -41,6 +41,11 @@ class CfgFactionClasses {
 		side = 0;
 		priority = 1;
 	};
+    class EGVAR(faction,urf_winter) {
+        displayName = "[12th] United Rebel Front (Winter)";
+        side = 0;
+        priority = 1;
+    };
 };
 
 class CfgEditorSubcategories {
@@ -52,5 +57,8 @@ class CfgEditorSubcategories {
 class CfgEditorCategories {
     class EGVAR(edcat,urf) {
         displayName = "[12th] United Rebel Front";
+    };
+    class EGVAR(edcat,urf_winter) {
+        displayName = "[12th] United Rebel Front (Winter)";
     };
 };

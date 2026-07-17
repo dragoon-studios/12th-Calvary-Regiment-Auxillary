@@ -42,4 +42,5 @@ class CfgVehicles{
 		class TransportWeapons{};
 		class TransportItems{};
     };
+    #include "flags\flags.hpp"
 };

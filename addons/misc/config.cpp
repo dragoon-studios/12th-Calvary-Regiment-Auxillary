@@ -18,6 +18,9 @@ class CfgPatches {
         VERSION_CONFIG;
     };
 };
+
+class DefaultEventhandlers;
+
 #include "CfgVehicles.hpp"
 #include "CfgWeapons.hpp"
 #include "XtdGearModels.hpp"

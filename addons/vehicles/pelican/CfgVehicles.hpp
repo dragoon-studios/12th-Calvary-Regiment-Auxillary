@@ -27,6 +27,65 @@ class CfgVehicles {
 		crewExplosionProtection = 0.0001;
 		ace_cargo_space = 12;
 		cra_vehicles_hasCamos = 1;
+        class pilotCamera
+        {
+            class OpticsIn
+            {
+                class Wide
+                {
+                    initAngleX = 0;
+                    minAngleX = 0;
+                    maxAngleX = 0;
+                    initAngleY = 0;
+                    minAngleY = 0;
+                    maxAngleY = 0;
+                    initFov = 0.25;
+                    minFov = 0.25;
+                    maxFov = 0.25;
+                    directionStabilized = 1;
+                    visionMode[] = {"Normal","Ti","NVG"};
+                    thermalMode[] = {0,1};
+                    gunnerOpticsModel = "\A3\Drones_F\Weapons_F_Gamma\Reticle\UAV_Optics_Gunner_wide_F.p3d";
+                    opticsPPEffects[] = {};
+                };
+                class Medium: Wide
+                {
+                    opticsDisplayName = "MFOV";
+                    initFov = 0.1;
+                    minFov = 0.1;
+                    maxFov = 0.1;
+                    gunnerOpticsModel = "\A3\Drones_F\Weapons_F_Gamma\Reticle\UAV_Optics_Gunner_medium_F.p3d";
+                };
+                class Narrow: Wide
+                {
+                    initFov = 0.02;
+                    minFov = 0.02;
+                    maxFov = 0.02;
+                    gunnerOpticsModel = "\A3\Drones_F\Weapons_F_Gamma\Reticle\UAV_Optics_Gunner_narrow_F.p3d";
+                };
+                class Close: Wide
+                {
+                    initFov = 0.005;
+                    minFov = 0.005;
+                    maxFov = 0.005;
+                };
+                showMiniMapInOptics = 1;
+                showUAVViewInOptics = 0;
+                showSlingLoadManagerInOptics = 0;
+            };
+            minTurn = -360;
+            maxTurn = 360;
+            initTurn = 0;
+            minElev = -10;
+            maxElev = 90;
+            initElev = 0;
+            maxXRotSpeed = 0.3;
+            maxYRotSpeed = 0.3;
+            maxMouseXRotSpeed = 0.5;
+            maxMouseYRotSpeed = 0.5;
+            pilotOpticsShowCursor = 1;
+            controllable = 1;
+        };
 		class TextureSources
 		{
 			class Grey {

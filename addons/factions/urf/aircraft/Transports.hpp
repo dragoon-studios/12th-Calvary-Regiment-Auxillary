@@ -17,6 +17,12 @@ class GVAR(albatross): WSD_AlbatrossInnie
             textures[] = {"WSD_Assets\data\Albatross\textures\Interior_Cockpit_co.paa",QPATHTOF(data\aircraft\albatros_CO.paa),"WSD_Assets\data\Albatross\textures\Cargo_Inside_CO.paa","WSD_Assets\data\Albatross\textures\Glowing_Panels_CO.paa"};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {"WSD_Assets\data\Albatross\textures\Interior_Cockpit_co.paa",QPATHTOF(data\camos\winter\vehicles\albatros_CO.paa),"WSD_Assets\data\Albatross\textures\Cargo_Inside_CO.paa","WSD_Assets\data\Albatross\textures\Glowing_Panels_CO.paa"};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(pelican_unarmed): OPTRE_Pelican_unarmed_ins
@@ -68,6 +74,18 @@ class GVAR(pelican_unarmed): OPTRE_Pelican_unarmed_ins
             author = AUTHOR;
             textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_desert2_co.paa"};          
             factions[] = {QEGVAR(faction,urf)};
+        };
+        class Winter1{
+            displayName = "Winter 1";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow2_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };
@@ -121,6 +139,18 @@ class GVAR(pelican_armed): OPTRE_Pelican_armed_ins
             textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_desert2_co.paa"};          
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter1{
+            displayName = "Winter 1";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow2_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(pelican_armed_70mm): OPTRE_Pelican_armed_70mm_ins
@@ -173,6 +203,18 @@ class GVAR(pelican_armed_70mm): OPTRE_Pelican_armed_70mm_ins
             textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_desert2_co.paa"};          
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter1{
+            displayName = "Winter 1";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
+        class Winter2{
+            displayName = "Winter 2";
+            author = AUTHOR;
+            textures[] = {"OPTRE_Vehicles\Pelican\data\innie\pelicanexterior_snow2_co.paa"};     
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(taru): O_Heli_Transport_04_F
@@ -192,7 +234,13 @@ class GVAR(taru): O_Heli_Transport_04_F
             displayName = "Default";
             author = AUTHOR;
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa)};
-            factions[] = {QEGVAR(faction,urf)};
+            factions[] = {QEGVAR(faction,urf),};
+        };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };
@@ -215,6 +263,12 @@ class GVAR(taru_bench): O_Heli_Transport_04_bench_F
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru_bench.paa)};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru_bench.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(taru_fuel): O_Heli_Transport_04_fuel_F
@@ -235,6 +289,12 @@ class GVAR(taru_fuel): O_Heli_Transport_04_fuel_F
             author = AUTHOR;
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru_fuel.paa)};
             factions[] = {QEGVAR(faction,urf)};
+        };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru_fuel.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };
@@ -257,6 +317,12 @@ class GVAR(taru_ammo): O_Heli_Transport_04_ammo_F
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru3.paa),QPATHTOF(data\aircraft\taru4.paa)};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru3.paa),QPATHTOF(data\camos\winter\vehicles\taru4.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(taru_box): O_Heli_Transport_04_box_F
@@ -277,6 +343,12 @@ class GVAR(taru_box): O_Heli_Transport_04_box_F
             author = AUTHOR;
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru3.paa),QPATHTOF(data\aircraft\taru4.paa)};
             factions[] = {QEGVAR(faction,urf)};
+        };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru3.paa),QPATHTOF(data\camos\winter\vehicles\taru4.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };
@@ -299,6 +371,12 @@ class GVAR(taru_medevac): O_Heli_Transport_04_medevac_F
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru3.paa),QPATHTOF(data\aircraft\taru4.paa)};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru3.paa),QPATHTOF(data\camos\winter\vehicles\taru4.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(taru_repair): O_Heli_Transport_04_repair_F
@@ -320,6 +398,12 @@ class GVAR(taru_repair): O_Heli_Transport_04_repair_F
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru3.paa),QPATHTOF(data\aircraft\taru4.paa)};
             factions[] = {QEGVAR(faction,urf)};
         };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru3.paa),QPATHTOF(data\camos\winter\vehicles\taru4.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
+        };
     };
 };
 class GVAR(taru_covered): O_Heli_Transport_04_covered_F
@@ -340,6 +424,12 @@ class GVAR(taru_covered): O_Heli_Transport_04_covered_F
             author = AUTHOR;
             textures[] = {QPATHTOF(data\aircraft\taru1.paa),QPATHTOF(data\aircraft\taru2.paa),QPATHTOF(data\aircraft\taru3.paa),QPATHTOF(data\aircraft\taru4.paa)};
             factions[] = {QEGVAR(faction,urf)};
+        };
+        class Winter{
+            displayName = "Winter";
+            author = AUTHOR;
+            textures[] = {QPATHTOF(data\camos\winter\vehicles\taru1.paa),QPATHTOF(data\camos\winter\vehicles\taru2.paa),QPATHTOF(data\camos\winter\vehicles\taru3.paa),QPATHTOF(data\camos\winter\vehicles\taru4.paa)};
+            factions[] = {QEGVAR(faction,urf),QEGVAR(faction,urf_winter)};
         };
     };
 };

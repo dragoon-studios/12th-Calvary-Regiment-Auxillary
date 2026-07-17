@@ -48,4 +48,8 @@ class CfgWeapons {
 	#include "cfg\Mementos.hpp"
 
 	#include "vehicles\weapons\VLS.hpp"
+
+	#include "camo\winter\Vests.hpp"
+	#include "camo\winter\Helmets.hpp"
+	#include "camo\winter\Uniforms.hpp"
 };

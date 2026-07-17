@@ -44,11 +44,11 @@
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
 "cra_factions_urf_vest_bj", \
-"cra_weapon_MA5A", \
-"cra_weapon_MA32GL", \
-"cra_weapon_M392", \
-"cra_weapon_SRS99AM", \
-"cra_weapon_VK78", \
+"cra_factions_urf_MA5A", \
+"cra_factions_urf_MA32GL", \
+"cra_factions_urf_M392", \
+"cra_factions_urf_SRS99AM", \
+"cra_factions_urf_VK78", \
 "cra_Memento_Base", \
 "cra_Memento_Photo_dog", \
 "cra_Memento_Photo_dog2", \
@@ -63,7 +63,10 @@
 "cra_Memento_woodensculpture", \
 "cra_Memento_tooth", \
 "cra_Memento_letter", \
-"cra_factions_urf_VLS"
+"cra_factions_urf_VLS", \
+"cra_factions_urf_vest_medium_w", \
+"cra_factions_urf_helmet_medium_w", \
+"cra_factions_urf_uniform_winter"
 
 #define UNIT_LIST \
 "cra_factions_urf_backpack_at_predef", \
@@ -156,4 +159,49 @@
 "cra_factions_urf_stomper", \
 "cra_factions_urf_VLS_Base", \
 "cra_factions_urf_VLS", \
-"cra_factions_urf_VLS_AA"
+"cra_factions_urf_VLS_AA", \
+"cra_factions_urf_unit_rifleman_w", \
+"cra_factions_urf_unit_radio_w", \
+"cra_factions_urf_unit_autorifleman_w", \
+"cra_factions_urf_unit_marksman_w", \
+"cra_factions_urf_unit_lightat_w", \
+"cra_factions_urf_unit_lightaa_w", \
+"cra_factions_urf_unit_at_w", \
+"cra_factions_urf_unit_aa_w", \
+"cra_factions_urf_unit_sniper_w", \
+"cra_factions_urf_unit_medic_w", \
+"cra_factions_urf_unit_grenadier_w", \
+"cra_factions_urf_unit_engineer_w", \
+"cra_factions_urf_unit_squadleader_w", \
+"cra_factions_urf_albatross_w", \
+"cra_factions_urf_taru_w", \
+"cra_factions_urf_taru_bench_w", \
+"cra_factions_urf_taru_fuel_w", \
+"cra_factions_urf_taru_ammo_w", \
+"cra_factions_urf_taru_box_w", \
+"cra_factions_urf_taru_medevac_w", \
+"cra_factions_urf_taru_repair_w", \
+"cra_factions_urf_taru_covered_w", \
+"cra_factions_urf_bison_w", \
+"cra_factions_urf_bison_unarmed_w", \
+"cra_factions_urf_bison_mgs_w", \
+"cra_factions_urf_oryx_w", \
+"cra_factions_urf_oryx_mgs_w", \
+"cra_factions_urf_Bullfrog_w", \
+"cra_factions_urf_Bullfrog_ifv_w", \
+"cra_factions_urf_Bullfrog_mgs_w", \
+"cra_factions_urf_Bullfrog_aa_w", \
+"cra_factions_urf_LAAG_W", \
+"cra_factions_urf_M68A_W", \
+"cra_factions_urf_M68B_W", \
+"cra_factions_urf_HMG_W", \
+"cra_factions_urf_LowHMG_W", \
+"cra_factions_urf_GMG_W", \
+"cra_factions_urf_LowGMG_W", \
+"cra_factions_urf_FG75_W", \
+"cra_factions_urf_Mortar_W", \
+"cra_factions_urf_spike_AT_w", \
+"cra_factions_urf_stinger_AA_w", \
+"cra_factions_urf_radar_w", \
+"cra_factions_urf_VLS_w", \
+"cra_factions_urf_VLS_AA_w"

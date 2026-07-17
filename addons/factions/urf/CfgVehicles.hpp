@@ -98,4 +98,9 @@ class CfgVehicles {
     #include "vehicles\MissileSystem.hpp"
 
     #include "groundholders.hpp"
+
+    #include "camo\winter\Units.hpp"
+    #include "camo\winter\Aircraft.hpp"
+    #include "camo\winter\Vehicles.hpp"
+    #include "camo\winter\Turrets.hpp"
 };
