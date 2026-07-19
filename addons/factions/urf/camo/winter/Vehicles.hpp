@@ -85,7 +85,7 @@ class GVAR(scorpion_mg_w): GVAR(scorpion_mg)
         QPATHTOF(data\camos\winter\vehicles\Scorp_base_ins_co.paa),
         QPATHTOF(data\camos\winter\vehicles\Scorp_tur_ins_co.paa),
         QPATHTOF(data\camos\winter\vehicles\det_3_ins_co.paa),
-        QPATHTOF(data\camos\winter\vehicles\Scorp_insdecals_ca.paa),
+        "OPTRE_Vehicles_Tracked\Scorpion\data\texture\ins\Scorp_insdecals_ca.paa",
         QPATHTOF(data\camos\winter\vehicles\Scorp_net_ins_ca.paa),
         QPATHTOF(data\camos\winter\vehicles\Scorp_net_ins_ca.paa),
         QPATHTOF(data\camos\winter\vehicles\mine_roller_ins_co.paa),

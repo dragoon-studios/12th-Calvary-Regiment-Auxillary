@@ -144,6 +144,7 @@
 "cra_factions_urf_sundevil_a1", \
 "cra_factions_urf_bastion", \
 "cra_factions_urf_scorpion_s", \
+"cra_factions_urf_scorpion_arty", \
 "cra_factions_urf_albatross", \
 "cra_factions_urf_pelican_unarmed", \
 "cra_factions_urf_pelican_armed", \
@@ -182,6 +183,9 @@
 "cra_factions_urf_taru_medevac_w", \
 "cra_factions_urf_taru_repair_w", \
 "cra_factions_urf_taru_covered_w", \
+"cra_factions_urf_pelican_unarmed_w", \
+"cra_factions_urf_pelican_armed_w", \
+"cra_factions_urf_pelican_armed_70mm_w", \
 "cra_factions_urf_bison_w", \
 "cra_factions_urf_bison_unarmed_w", \
 "cra_factions_urf_bison_mgs_w", \
@@ -191,6 +195,10 @@
 "cra_factions_urf_Bullfrog_ifv_w", \
 "cra_factions_urf_Bullfrog_mgs_w", \
 "cra_factions_urf_Bullfrog_aa_w", \
+"cra_factions_urf_scorpion_w", \
+"cra_factions_urf_scorpion_mg_w", \
+"cra_factions_urf_scorpion_eng_w", \
+"cra_factions_urf_scorpion_arty_w", \
 "cra_factions_urf_LAAG_W", \
 "cra_factions_urf_M68A_W", \
 "cra_factions_urf_M68B_W", \

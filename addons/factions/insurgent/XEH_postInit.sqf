@@ -29,7 +29,7 @@
     [{
         params ["_unit"];
         if (alive _unit) then {
-            [_unit, QEGVAR(factions,taggerMinInterval), QEGVAR(factions,taggerMaxInterval), QEGVAR(factions,taggerSearchDistance), QEGVAR(factions,taggerSprayChance)] call FUNC(initAITagger);
+            [_unit, EGVAR(factions,taggerMinInterval), EGVAR(factions,taggerMaxInterval), EGVAR(factions,taggerSearchDistance), EGVAR(factions,taggerSprayChance)] call FUNC(initAITagger);
         };
     }, [_unit], 5 + random 10] call CBA_fnc_waitAndExecute;
     
@@ -42,7 +42,7 @@
     [{
         params ["_unit"];
         if (alive _unit) then {
-            [_unit, QEGVAR(factions,medicMinInterval), QEGVAR(factions,medicMaxInterval), QEGVAR(factions,medicSearchDistance), QEGVAR(factions,medicDragChance)] call FUNC(initAIMedic);
+            [_unit, EGVAR(factions,medicMinInterval), EGVAR(factions,medicMaxInterval), EGVAR(factions,medicSearchDistance), EGVAR(factions,medicDragChance)] call FUNC(initAIMedic);
         };
     }, [_unit], 15 + random 15] call CBA_fnc_waitAndExecute;
     
