@@ -28,6 +28,7 @@ class CfgWeapons {
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
+		class TCP_weaponTypes{};
 		class LinkedItems
 		{
 			class LinkedItemsAcc

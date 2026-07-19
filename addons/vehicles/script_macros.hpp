@@ -17,6 +17,8 @@
     {\
     }
 
+    #define SEARCH_RADIUS 10
+
 #define VEHICLE_INVENTORY_LARGE class TransportItems\
     {\
         MACRO_ADDITEM(ACE_packingBandage,100);\

@@ -2,7 +2,7 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     scope = 2;
     scopeCurator = 2;
     author = AUTHOR;
-    displayName = "[12th] Vehicle Resupply Crate";
+    displayName = "[12th] Vehicle Service Crate";
     ace_repair_canRepair = 1;
     ace_rearm_defaultSupply = 12000;
     ace_rearm_supply = 12000;
@@ -15,3 +15,12 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     EGVAR(vehicles,service_repairOnly) = 1;
 };
 
+class GVAR(resupply_pod): GVAR(resupply) {
+    scope = 2;
+    scopeCurator = 2;
+    displayName = "(12th) Resupply Pod (Service)";
+    model = "\OPTRE_misc\crates\Supply_pod.p3d";
+    hiddenselections[] = {"camo"};
+    hiddenselectionstextures[] = {"optre_misc\crates\data\supplypod_co.paa"};
+    editorPreview = "\OPTRE_Misc\Image\OPTRE\Supply\OPTRE_Medical_SupplyPod_Empty.jpg";
+};
