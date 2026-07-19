@@ -41,22 +41,22 @@ class CfgWeapons{
 	};
 	// unfortunately the fuckass WOLFTot team decided to not make a base class for their own uniforms soooo I have to do this fuckery to not have them show up in our arsenal
 	// I eventually would like our own classes for the CBUU uniforms but I already have a headache and I don't want to deal with that right now
-	// class TCP_U_B_CBUU_FieldTop_Full_Black: TCP_U_B_CBUU_FieldTop_Full_Base
-	// {
-	// 	cra_logistics_arsenals_whitelists[] = {""};
-	// };
-	// class TCP_U_B_CBUU_FieldTop_QuarterRoll_Black: TCP_U_B_CBUU_FieldTop_QuarterRoll_Base
-	// {
-	// 	cra_logistics_arsenals_whitelists[] = {""};
-	// };
-	// class TCP_U_B_CBUU_FieldTop_HalfRoll_Black: TCP_U_B_CBUU_FieldTop_HalfRoll_Base
-	// {
-	// 	cra_logistics_arsenals_whitelists[] = {""};
-	// };
-	// class TCP_U_B_CBUU_TShirt_Untucked_Bloused_Black: TCP_U_B_CBUU_TShirt_Tucked_Base
-	// {
-	// 	cra_logistics_arsenals_whitelists[] = {""};
-	// };
+	class TCP_U_B_CBUU_FieldTop_Full_Black: TCP_U_B_CBUU_FieldTop_Full_Base
+	{
+		cra_logistics_arsenals_whitelists[] = {""};
+	};
+	class TCP_U_B_CBUU_FieldTop_QuarterRoll_Black: TCP_U_B_CBUU_FieldTop_QuarterRoll_Base
+	{
+		cra_logistics_arsenals_whitelists[] = {""};
+	};
+	class TCP_U_B_CBUU_FieldTop_HalfRoll_Black: TCP_U_B_CBUU_FieldTop_HalfRoll_Base
+	{
+		cra_logistics_arsenals_whitelists[] = {""};
+	};
+	class TCP_U_B_CBUU_TShirt_Untucked_Bloused_Black: TCP_U_B_CBUU_TShirt_Tucked_Base
+	{
+		cra_logistics_arsenals_whitelists[] = {""};
+	};
 
 	//vest config so i dont have to do all this again
 	// eventually we'll do a neat rewrite of this
