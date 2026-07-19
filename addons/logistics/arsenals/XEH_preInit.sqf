@@ -15,7 +15,9 @@ if (isServer) then {
 		params ["_object","_preset"];
 
 		[_object,_preset] call FUNC(initArsenal);
+		[_object] call FUNC(setArmoury);
 	}] call CBA_fnc_addEventHandler;
 };
+
 
 ADDON = true;

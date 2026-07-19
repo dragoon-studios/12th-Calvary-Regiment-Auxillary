@@ -128,6 +128,14 @@ class Attachments {
     MACRO_WHITELIST(muzzle_antenna_02_f);
     MACRO_WHITELIST(muzzle_antenna_03_f);
     MACRO_WHITELIST(muzzle_antenna_01_f);
+    MACRO_WHITELIST(TCP_optic_EVOSM);
+    MACRO_WHITELIST(TCP_optic_M5BSLSV_Blue);
+    MACRO_WHITELIST(TCP_optic_M5BSLSV);
+    MACRO_WHITELIST(TCP_muzzle_comp_95_01);
+    MACRO_WHITELIST(TCP_muzzle_flash_95_01);
+    MACRO_WHITELIST(TCP_muzzle_flash_95_03);
+    MACRO_WHITELIST(TCP_muzzle_flash_95_02);
+    MACRO_WHITELIST(TCP_muzzle_brake_95_01);
 };
 class Backpacks {
 

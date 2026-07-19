@@ -18,15 +18,78 @@ class CfgVehicles {
                     statement = QUOTE(_this call FUNC(SelectCamo));
                     icon = ""; // icontodo
                 };
+				class GVAR(service) {
+                    displayName = "Service Vehicle";
+                    condition = QUOTE(_this call FUNC(canService)); // _this: [_target, _player, _actionParams]
+                    statement = QUOTE(_this call FUNC(service));
+                    icon = ""; // icontodo
+                };
             };
         };
     };
+	class Air;
+	class Helicopter: Air
+	{
+		class ACE_SelfActions;
+		class ACE_Actions {
+			class ACE_MainActions {
+				class GVAR(selectCamo) {
+					displayName = "Select Vehicle Camo";
+					condition = QUOTE(_this call FUNC(canSelectCamo));
+					statement = QUOTE(_this call FUNC(SelectCamo));
+					icon = ""; // icontodo
+				};
+				class GVAR(service) {
+                    displayName = "Service Aircraft";
+                    condition = QUOTE(_this call FUNC(canService)); // _this: [_target, _player, _actionParams]
+                    statement = QUOTE(_this call FUNC(service));
+                    icon = ""; // icontodo
+                };
+			};
+		};
+	};
+    class Plane: Air {
+		class ACE_Actions {
+			class ACE_MainActions {
+				class GVAR(service) {
+                    displayName = "Service Aircraft";
+                    condition = QUOTE(_this call FUNC(canService)); // _this: [_target, _player, _actionParams]
+                    statement = QUOTE(_this call FUNC(service));
+                    icon = ""; // icontodo
+                };
+
+                class GVAR(selectSkin) {
+                    displayName = "Select Aircraft Skin";
+                    condition = QUOTE(_this call FUNC(canSelectSkin));
+                    statement = QUOTE(_this call FUNC(selectSkin));
+                    icon = ""; // icontodo
+                };
+			};
+		};
+	};
 	class Tank: LandVehicle
 	{
 		class Components: Components
 		{
 			class SensorsManagerComponent;
 		};
+		class ACE_SelfActions;
+        class ACE_Actions {
+            class ACE_MainActions {
+                class GVAR(selectCamo) {
+                    displayName = "Select Vehicle Camo";
+                    condition = QUOTE(_this call FUNC(canSelectCamo));
+                    statement = QUOTE(_this call FUNC(SelectCamo));
+                    icon = ""; // icontodo
+                };
+				class GVAR(service) {
+                    displayName = "Service Vehicle";
+                    condition = QUOTE(_this call FUNC(canService)); // _this: [_target, _player, _actionParams]
+                    statement = QUOTE(_this call FUNC(service));
+                    icon = ""; // icontodo
+                };
+            };
+        };
 	};
 	class Tank_F: Tank
 	{

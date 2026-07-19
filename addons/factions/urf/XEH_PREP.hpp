@@ -1,6 +1,4 @@
 PREP(AIdrag);
-PREP(canFight);
-PREP(AIdrag);
 PREP(addPersonalItems);
 PREP(aiSprayTag);
 PREP(calculateDragPosition);

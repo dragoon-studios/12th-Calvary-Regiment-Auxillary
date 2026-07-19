@@ -9,8 +9,10 @@ private _preset = GET_TEXT(configOf _object >> QGVAR(preset),"");
 
 if (isServer) then {
 	[_object, _preset] call FUNC(initArsenal);
+	[_object] call FUNC(setArmoury);
 } else {
-	[_object, _preset] remoteExecCall [QFUNC(initArsenal), 2, _object];
+	// CBA events handle a freshly-created object's netId sync properly;
+	// remoteExecCall does not, and calling setArmoury locally here would be a
+	// no-op since it exits immediately on any non-server machine.
+	[QGVAR(initArsenal), [_object, _preset]] call CBA_fnc_serverEvent;
 };
-
-[_object] call FUNC(setArmoury);

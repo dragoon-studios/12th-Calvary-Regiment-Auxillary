@@ -13,7 +13,7 @@ class CfgPatches {
         };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
-            QE_ADDON(vehicles),"vehicle_Dingo"
+            QE_ADDON(vehicles)
         };
         skipWhenMissingDependencies = 1;
         VERSION_CONFIG;
