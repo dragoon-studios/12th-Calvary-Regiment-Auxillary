@@ -1,7 +1,8 @@
 class CfgVehicles {
 	class Land_TCP_Crate_Small_01_Olive;
 	class Land_TCP_Crate_02_Olive;
-	#include "cfg\standardammo.hpp"
+	class Land_TCP_Crate_Long_01_Olive;
+	#include "cfg\ammo.hpp"
 	#include "cfg\explosives.hpp"
 	#include "cfg\grenades.hpp"
 	#include "cfg\medical.hpp"

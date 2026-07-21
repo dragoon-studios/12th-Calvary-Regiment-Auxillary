@@ -5,11 +5,16 @@
 
 #define UNIT_LIST \
 "cra_logistics_supplies_standardammo", \
+"cra_logistics_supplies_heavyammo", \
+"cra_logistics_supplies_specialammo", \
 "cra_logistics_supplies_standardammo_pod", \
+"cra_logistics_supplies_heavyammo_pod", \
+"cra_logistics_supplies_specialammo_pod", \
 "cra_logistics_supplies_explosives", \
 "cra_logistics_supplies_explosives_pod", \
 "cra_logistics_supplies_grenades", \
 "cra_logistics_supplies_grenades_pod", \
 "cra_logistics_supplies_medical", \
 "cra_logistics_supplies_medical_pod", \
-"cra_logistics_supplies_resupply"
+"cra_logistics_supplies_resupply", \
+"cra_logistics_supplies_resupply_pod"

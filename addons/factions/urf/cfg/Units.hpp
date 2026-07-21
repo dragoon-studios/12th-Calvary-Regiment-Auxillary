@@ -291,10 +291,10 @@ class GUNIT(lightat): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (Light AT)";
-	weapons[] = {QGVAR(MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
-	respawnWeapons[] = {QGVAR(MA5A),"OPTRE_M44_Lykoi_Semi_Disposable_AT","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_HEAT_mag"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_HEAT_mag"};
+	weapons[] = {QGVAR(MA5A),QGWEAPON(m44),"Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA5A),QGWEAPON(m44),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),QGMAG(M44_Lykoi_HEAT)};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),QGMAG(M44_Lykoi_HEAT)};
 };
 class GUNIT(lightaa): GUNIT(lightat)
 {
@@ -302,8 +302,8 @@ class GUNIT(lightaa): GUNIT(lightat)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (Light AA)";
-	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_AA_mag"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M44_Lykoi_AA_mag"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),QGMAG(M44_Lykoi_AA)};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),QGMAG(M44_Lykoi_AA)};
 };
 class GUNIT(at): GUNIT(rifleman)
 {
@@ -313,6 +313,8 @@ class GUNIT(at): GUNIT(rifleman)
 	displayName = "Rifleman (AT)";
 	weapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
 	respawnWeapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT"};
 	backpack = QGBACKPACK(at_predef);
 };
 class GUNIT(aa): GUNIT(at)
@@ -322,6 +324,8 @@ class GUNIT(aa): GUNIT(at)
 	author = AUTHOR;
 	displayName = "AA Specialist";
 	backpack = QGBACKPACK(aa_predef);
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT_G_AA"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT_G_AA"};
 };
 class GUNIT(sniper): GUNIT(rifleman)
 {

@@ -6,6 +6,7 @@ class CfgMagazines {
         count = 50;
         ammo = "TCP_B_127x99_Ball";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        mass = 67.67;
     };
     class GMAG(50Rnd_127x99_Box_Green): GMAG(50Rnd_127x99_Box)
     {

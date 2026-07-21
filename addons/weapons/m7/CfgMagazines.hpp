@@ -13,6 +13,7 @@ class CfgMagazines {
         ammo = "TCP_B_5x23_Ball_Tracer_Red";
         tracersEvery = 1;
         displayNameShort = "Tracer (Red)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(48Rnd_5x23_Mag_Yellow): GMAG(48Rnd_5x23_Mag_Red)
     {
@@ -37,6 +38,7 @@ class CfgMagazines {
         displayname = "[12th] 5x23mm 48Rnd Tracer Mag (Mixed, Red)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(48Rnd_5x23_MixedYellow): GMAG(48Rnd_5x23_MixedRed)
     {
@@ -67,6 +69,7 @@ class CfgMagazines {
         ammo = "TCP_B_5x23_Ball_Tracer_Red";
         tracersEvery = 1;
         displayNameShort = "Tracer (Red)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(60Rnd_5x23_Mag_Yellow): GMAG(60Rnd_5x23_Mag_Red)
     {
@@ -91,11 +94,13 @@ class CfgMagazines {
         displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, Red)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(60Rnd_5x23_MixedYellow): GMAG(60Rnd_5x23_MixedRed)
     {
         displayname = "[12th] 5x23mm 60Rnd Tracer Mag (Mixed, Yellow)";
         ammo = "TCP_B_5x23_Ball_Tracer_Yellow";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(60Rnd_5x23_MixedGreen): GMAG(60Rnd_5x23_MixedRed)
     {

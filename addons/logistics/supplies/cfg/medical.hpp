@@ -5,6 +5,7 @@ class GVAR(medical): Land_TCP_Crate_Small_01_Olive
     editorCategory = QEGVAR(edcat,Supplies);
     editorSubcategory = QEGVAR(edsubcat,Logistics);
     displayName = "(12th) Resupply Crate (Medical)";
+    hiddenSelectionsTextures[] = {"\TCP\Props\Military\Equipment\Crate_Small_01\data\camo\White\Crate_Small_01_CO.paa"};
     class TransportItems
     {
         MACRO_ADDITEM(ACE_ElasticBandage,100);

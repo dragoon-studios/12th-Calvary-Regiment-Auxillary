@@ -102,4 +102,31 @@ class CfgAmmo {
         allowAgainstInfantry = 1;
         triggerSpeedCoef[] = {0.99,1};
     };
+
+    class GAMMO(40mm_incind): G_40mm_HE {
+        timeToLive = 40;
+        SmokeShellSoundHit1[] = {"\z\ace\addons\grenades\sounds\incen_exp1.ogg",3.16228,1,500};
+        SmokeShellSoundHit2[] = {"\z\ace\addons\grenades\sounds\incen_exp2.ogg",3.16228,1,500};
+        indirectHit = 1;
+        indirectHitRange = 10;
+        hit = 10;
+        explosiontime = 3;
+        effectsSmoke = "ACE_Incendiary";
+        explosionEffects = "ACE_Incendiary";
+        fuseDistance = 0;
+        triggerOnImpact = 1;
+        EGVAR(weapons_core,ammoType) = AMMOTYPE_FIRE;
+    };
+
+    class GAMMO(40mm_incind_cluster): GAMMO(40mm_Submunition_Base) {
+        submunitionAmmo[] = {QGAMMO(40mm_incind),12};
+        submunitionConeAngle = 3;
+        submunitionConeType[] = {"poissondisccenter",12};
+        submunitionCount = 12;
+        submunitionInitSpeed = 77.5;
+        submunitionParentSpeedCoef = 0;
+        aiAmmoUsageFlags = 192;
+        allowAgainstInfantry = 1;
+        triggerSpeedCoef[] = {0.99,1};
+    };
 };

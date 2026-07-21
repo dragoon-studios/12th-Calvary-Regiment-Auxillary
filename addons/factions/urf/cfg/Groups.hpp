@@ -4,7 +4,7 @@ class Infantry {
     {
         name = "Rifle Squad";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_SQUAD(squadleader,rifleman,radio,grenadier,medic,autorifleman,lightat,marksman,sniper)
     };
@@ -12,7 +12,7 @@ class Infantry {
     {
         name = "Assault Squad";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_SQUAD(squadleader,rifleman,autorifleman,grenadier,medic,autorifleman,at,marksman,sniper)
     };
@@ -20,7 +20,7 @@ class Infantry {
     {
         name = "Assault Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,rifleman,autorifleman,grenadier)
     };
@@ -28,7 +28,7 @@ class Infantry {
     {
         name = "Anti-Air Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,rifleman,aa,marksman)
     };
@@ -36,7 +36,7 @@ class Infantry {
     {
         name = "Anti-Tank Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,rifleman,at,marksman)
     };
@@ -44,7 +44,7 @@ class Infantry {
     {
         name = "Scout Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,marksman,sniper,medic)
     };
@@ -52,7 +52,7 @@ class Infantry {
     {
         name = "Sniper Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_2TEAM(squadleader,sniper)
     };
@@ -60,7 +60,7 @@ class Infantry {
     {
         name = "Marksman Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_2TEAM(squadleader,marksman)
     };
@@ -68,7 +68,7 @@ class Infantry {
     {
         name = "Combat Lifesaver Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,medic,rifleman,autorifleman)
     };
@@ -76,7 +76,7 @@ class Infantry {
     {
         name = "Engineer Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_4TEAM(squadleader,engineer,rifleman,autorifleman)
     };
@@ -84,7 +84,7 @@ class Infantry {
     {
         name = "Weapons Team";
         side = 0;
-        faction = QUOTE(ADDON);
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
         MACRO_OPFOR_SQUAD(squadleader,autorifleman,lightat,marksman,at,aa,grenadier,rifleman,medic)
     };

@@ -10,7 +10,8 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     ace_dragging_canDrag = 1;
     ace_dragging_canCarry = 1;
     ace_dragging_ignoreWeight = 1;
-
+    editorCategory = QEGVAR(edcat,Supplies);
+    editorSubcategory = QEGVAR(edsubcat,Logistics);
     EGVAR(vehicles,canService) = 1;
     EGVAR(vehicles,service_repairOnly) = 1;
 };

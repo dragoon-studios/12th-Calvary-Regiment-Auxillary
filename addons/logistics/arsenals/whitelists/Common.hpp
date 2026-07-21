@@ -136,6 +136,9 @@ class Attachments {
     MACRO_WHITELIST(TCP_muzzle_flash_95_03);
     MACRO_WHITELIST(TCP_muzzle_flash_95_02);
     MACRO_WHITELIST(TCP_muzzle_brake_95_01);
+    MACRO_WHITELIST(TCP_acc_pointer_lam_MA37);
+    MACRO_WHITELIST(TCP_acc_pointer_lam_MA40);
+    MACRO_WHITELIST(OPTRE_M250_Bipod);
 };
 class Backpacks {
 

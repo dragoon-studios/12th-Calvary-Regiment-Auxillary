@@ -15,7 +15,7 @@ class CfgWeapons {
 		author = AUTHOR;
 		baseWeapon = QGWEAPON(m392);
 		displayName = "[12th] M392 DMR 7.62mm";
-		magazineWell[] = {QGMAGWELL(15rd_762x51)};
+		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(BTHP)};
 		magazines[] = {QGMAG(15rd_762x51)};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
 	};

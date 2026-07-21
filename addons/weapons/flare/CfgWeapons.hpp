@@ -14,12 +14,12 @@ class CfgWeapons {
 		displayname = "[12th] Flare Gun";
 		baseWeapon = QGWEAPON(flaregun);
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
-		magazineWell[] = {QGMAGWELL(m139)};
+		magazineWell[] = {QGMAGWELL(flares_flaregun),QGMAGWELL(signalsmokes_flaregun),QGMAGWELL(1rd_smokes_flaregun),QGMAGWELL(3rd_smokes_flaregun),QGMAGWELL(1rd_smokes_impact_flaregun),QGMAGWELL(3rd_smokes_impact_flaregun)};
 	};
 	class GWEAPON(flaregun_black): TCP_hgun_Pistol_FlareGun_Black {
 		displayname = "[12th] Flare Gun (Black)";
 		baseWeapon = QGWEAPON(flaregun_black);
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
-		magazineWell[] = {QGMAGWELL(m139)};
+		magazineWell[] = {QGMAGWELL(flares_flaregun),QGMAGWELL(signalsmokes_flaregun),QGMAGWELL(1rd_smokes_flaregun),QGMAGWELL(3rd_smokes_flaregun),QGMAGWELL(1rd_smokes_impact_flaregun),QGMAGWELL(3rd_smokes_impact_flaregun)};
 	};
 };

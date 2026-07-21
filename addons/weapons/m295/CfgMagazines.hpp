@@ -31,27 +31,32 @@ class CfgMagazines {
         displayname = "[12th] 9.5x40mm 36Rnd Tracer Mag (Red)";
         lastRoundsTracer = 36;
         tracersEvery = 1;
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(36rd_95x40_Green): GMAG(36rd_95x40_Red)
     {
         displayname = "[12th] 9.5x40mm 36Rnd Tracer Mag (Green)";
         ammo = "TCP_B_95x40_Ball_Tracer_Green";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(36rd_95x40_Yellow): GMAG(36rd_95x40_Red)
     {
         displayname = "[12th] 9.5x40mm 36Rnd Tracer Mag (Yellow)";
         ammo = "TCP_B_95x40_Ball_Tracer_Yellow";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(36rd_95x40_DIM): GMAG(36rd_95x40_Red)
     {
         displayname = "[12th] 9.5x40mm 36Rnd Tracer Mag (IR)";
         ammo = "TCP_B_95x40_Ball_Tracer_DIM";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(36rd_95x40_MixedRed): GMAG(36rd_95x40_Red)
     {
         displayname = "[12th] 9.5x40mm 36Rnd Mag (Mixed, Red Tracer)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(36rd_95x40_MixedGreen): GMAG(36rd_95x40_MixedRed)
     {

@@ -16,7 +16,16 @@ class CfgWeapons {
 		baseWeapon = QGWEAPON(m319);
 		scope = 2;
 		magazines[] = {QGMAG(1rnd_shell_HE)};
-		magazineWell[] = {QGMAGWELL(m139)};
+		magazineWell[] = {
+			QGMAGWELL(lightHE),
+			QGMAGWELL(heavyHE),
+			QGMAGWELL(40mm_flare),
+			QGMAGWELL(40mm_signalsmoke),
+			QGMAGWELL(40mm_smoke),
+			QGMAGWELL(40mm_smoke_impact),
+			QGMAGWELL(3rnd_40mm_smoke),
+			QGMAGWELL(3rnd_40mm_smoke_impact)
+		};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
 	};
 };

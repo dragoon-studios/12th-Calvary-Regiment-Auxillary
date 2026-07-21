@@ -51,7 +51,15 @@ class CfgWeapons {
 		class M301: M301
 		{
 			magazines[] = {QGMAG(1rnd_shell_HE)};
-			magazineWell[] = {QGMAGWELL(m139)};
+			magazineWell[] = {
+				QGMAGWELL(lightHE),
+				QGMAGWELL(40mm_flare),
+				QGMAGWELL(40mm_signalsmoke),
+				QGMAGWELL(40mm_smoke),
+				QGMAGWELL(40mm_smoke_impact),
+				QGMAGWELL(3rnd_40mm_smoke),
+				QGMAGWELL(3rnd_40mm_smoke_impact)
+			};
 		};
 	};
 	class GWEAPON(MA40): TCP_arifle_MA40
@@ -78,7 +86,15 @@ class CfgWeapons {
 		class M301: M301
 		{
 			magazines[] = {QGMAG(1rnd_shell_HE)};
-			magazineWell[] = {QGMAGWELL(m139)};
+			magazineWell[] = {				
+				QGMAGWELL(lightHE),
+				QGMAGWELL(40mm_flare),
+				QGMAGWELL(40mm_signalsmoke),
+				QGMAGWELL(40mm_smoke),
+				QGMAGWELL(40mm_smoke_impact),
+				QGMAGWELL(3rnd_40mm_smoke),
+				QGMAGWELL(3rnd_40mm_smoke_impact)
+			};
 		};
 	};
 	class GWEAPON(MA5K): TCP_arifle_MA5K

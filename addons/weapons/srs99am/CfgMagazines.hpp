@@ -55,6 +55,7 @@ class CfgMagazines {
     class GMAG(4rd_127x99_APFSDS): TCP_4Rnd_127x99_Mag_APFSDS
     {
         displayname = "[12th] 12.7x99mm 4Rnd APFSDS Mag";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(4rd_127x99_APFSDS_Green): GMAG(4rd_127x99_APFSDS)
     {
@@ -79,6 +80,7 @@ class CfgMagazines {
     class GMAG(4rd_127x99_HEAP): TCP_4Rnd_127x99_Mag_HEAP
     {
         displayname = "[12th] 12.7x99mm 4Rnd HEAP Mag";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(4rd_127x99_HEAP_Green): GMAG(4rd_127x99_HEAP)
     {
@@ -103,6 +105,7 @@ class CfgMagazines {
     class GMAG(4rd_127x99_HVAP): TCP_4Rnd_127x99_Mag_HVAP
     {
         displayname = "[12th] 12.7x99mm 4Rnd HVAP Mag";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(4rd_127x99_HVAP_Green): GMAG(4rd_127x99_HVAP)
     {

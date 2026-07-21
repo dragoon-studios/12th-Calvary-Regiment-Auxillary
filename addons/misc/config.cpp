@@ -24,3 +24,4 @@ class DefaultEventhandlers;
 #include "CfgVehicles.hpp"
 #include "CfgWeapons.hpp"
 #include "XtdGearModels.hpp"
+#include "radio/RadioUI.hpp"

@@ -217,6 +217,7 @@ class CfgMagazines {
         displayname = "[12th] 7.62x51mm 15Rnd Mag (Mixed, Red Tracer)";
         lastRoundsTracer = 4;
         tracersEvery = 4;
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(15rd_762x51_MixedYellow): GMAG(15rd_762x51_MixedRed)
     {

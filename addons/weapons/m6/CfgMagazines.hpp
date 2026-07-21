@@ -20,6 +20,7 @@ class CfgMagazines {
         lastRoundsTracer = 8;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(8Rnd_127x30_46_Red): GMAG(8Rnd_127x30_46_Green)
     {
@@ -40,6 +41,7 @@ class CfgMagazines {
         lastRoundsTracer = 8;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(8Rnd_127x30_52_Red): GMAG(8Rnd_127x30_52_Green)
     {
@@ -67,6 +69,7 @@ class CfgMagazines {
         lastRoundsTracer = 12;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(12Rnd_127x30_46_Red): GMAG(12Rnd_127x30_46_Green)
     {
@@ -94,6 +97,7 @@ class CfgMagazines {
         lastRoundsTracer = 12;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(12Rnd_127x30_52_Red): GMAG(12Rnd_127x30_52_Green)
     {
@@ -121,6 +125,7 @@ class CfgMagazines {
         lastRoundsTracer = 24;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(24Rnd_127x30_Red): GMAG(24Rnd_127x30_Green)
     {
@@ -148,6 +153,7 @@ class CfgMagazines {
         lastRoundsTracer = 36;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
+        cra_logistics_arsenals_whitelists[] = {"Command"};
     };
     class GMAG(36Rnd_127x30_Red): GMAG(36Rnd_127x30_Green)
     {
@@ -167,6 +173,7 @@ class CfgMagazines {
         lastRoundsTracer = 12;
         tracersEvery = 3;
         displayNameShort = "Tracer (Mixed, Green)";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(36Rnd_127x30_MixedRed): GMAG(36Rnd_127x30_Green)
     {
@@ -175,6 +182,7 @@ class CfgMagazines {
         lastRoundsTracer = 12;
         tracersEvery = 3;
         displayNameShort = "Tracer (Mixed, Red)";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
     class GMAG(36Rnd_127x30_MixedYellow): GMAG(36Rnd_127x30_Green)
     {
@@ -183,5 +191,6 @@ class CfgMagazines {
         lastRoundsTracer = 12;
         tracersEvery = 3;
         displayNameShort = "Tracer (Mixed, Yellow)";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
     };
 };

@@ -16,7 +16,6 @@ class TCP_B_Rifleman_6_ANPRC171_Patrol_M35_Buttpack_Green;
 class GBACKPACK(sql_predef): TCP_B_Rifleman_6_ANPRC171_Patrol_M35_Buttpack_Green {
     scope = 1;
     class TransportMagazines {
-        MACRO_ADDMAGAZINE(TCP_1Rnd_40_Shell_HE,4);
         MACRO_ADDMAGAZINE(1Rnd_Smoke_Grenade_shell,4);
         MACRO_ADDMAGAZINE(UGL_FlareRed_F,4);
     };

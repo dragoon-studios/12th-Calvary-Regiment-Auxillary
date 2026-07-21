@@ -6,7 +6,7 @@
 // #define DISABLE_COMPILE_CACHE
 // #define ENABLE_PERFORMANCE_COUNTERS
 
-
+#include "\z\tfar\addons\core\defines.hpp"
 
 #ifdef DEBUG_ENABLED_MISC
     #define DEBUG_MODE_FULL
