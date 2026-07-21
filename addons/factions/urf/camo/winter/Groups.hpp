@@ -6,7 +6,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf_winter);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_SQUAD(squadleader_w,rifleman_w,radio_w,grenadier_w,medic_w,autorifleman_w,lightat_w,marksman_w,sniper_w)
+        MACRO_OPFOR_SQUAD(squadleader_w,rifleman_w,radio_w,autorifleman_w,medic_w,autorifleman_w,lightat_w,marksman_w,sniper_w)
     };
     class GVAR(AssaultSquad_O)
     {
@@ -14,7 +14,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf_winter);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_SQUAD(squadleader_w,rifleman_w,autorifleman_w,grenadier_w,medic_w,autorifleman_w,at_w,marksman_w,sniper_w)
+        MACRO_OPFOR_SQUAD(squadleader_w,rifleman_w,autorifleman_w,autorifleman_w,medic_w,autorifleman_w,at_w,marksman_w,sniper_w)
     };
     class GVAR(AssaultTeam_O)
     {
@@ -22,7 +22,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf_winter);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_4TEAM(squadleader_w,rifleman_w,autorifleman_w,grenadier_w)
+        MACRO_OPFOR_4TEAM(squadleader_w,rifleman_w,autorifleman_w,autorifleman_w)
     };
     class GVAR(AATeam_O)
     {

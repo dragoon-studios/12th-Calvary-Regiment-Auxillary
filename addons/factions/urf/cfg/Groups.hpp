@@ -6,7 +6,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_SQUAD(squadleader,rifleman,radio,grenadier,medic,autorifleman,lightat,marksman,sniper)
+        MACRO_OPFOR_SQUAD(squadleader,rifleman,radio,rifleman,medic,autorifleman,lightat,marksman,sniper)
     };
     class GVAR(AssaultSquad_O)
     {
@@ -14,7 +14,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_SQUAD(squadleader,rifleman,autorifleman,grenadier,medic,autorifleman,at,marksman,sniper)
+        MACRO_OPFOR_SQUAD(squadleader,rifleman,autorifleman,autorifleman,medic,autorifleman,at,marksman,sniper)
     };
     class GVAR(AssaultTeam_O)
     {
@@ -22,7 +22,7 @@ class Infantry {
         side = 0;
         faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_inf.paa";
-        MACRO_OPFOR_4TEAM(squadleader,rifleman,autorifleman,grenadier)
+        MACRO_OPFOR_4TEAM(squadleader,rifleman,autorifleman,rifleman)
     };
     class GVAR(AATeam_O)
     {
@@ -96,7 +96,7 @@ class Motorized_MTP
     {
         name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInfTeam0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -124,7 +124,7 @@ class Motorized_MTP
     {
         name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_AT0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -159,7 +159,7 @@ class Motorized_MTP
     {
         name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_AA0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -194,7 +194,7 @@ class Motorized_MTP
     {
         name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_MGTeam0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -229,7 +229,7 @@ class Motorized_MTP
     {
         name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_GMGTeam0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -260,46 +260,11 @@ class Motorized_MTP
             position[] = {0,-10,0};
         };
     };
-    // class GVAR(MotInf_MortTeam)
-    // {
-    //     name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_MortTeam0";
-    //     side = 0;
-    //     faction = "OPF_F";
-    //     icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
-    //     class Unit0
-    //     {
-    //         side = 0;
-    //         vehicle = QGVAR(warthog_troop);
-    //         rank = "SERGEANT";
-    //         position[] = {0,0,0};
-    //     };
-    //     class Unit1
-    //     {
-    //         side = 0;
-    //         vehicle = QGUNIT(squadleader);
-    //         rank = "SERGEANT";
-    //         position[] = {5,-5,0};
-    //     };
-    //     class Unit2
-    //     {
-    //         side = 0;
-    //         vehicle = "O_support_Mort_F";
-    //         rank = "CORPORAL";
-    //         position[] = {-5,-5,0};
-    //     };
-    //     class Unit3
-    //     {
-    //         side = 0;
-    //         vehicle = "O_support_AMort_F";
-    //         rank = "PRIVATE";
-    //         position[] = {0,-10,0};
-    //     };
-    // };
     class GVAR(MotInf_Reinforce)
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Motorized_BUS_MotInf_Reinforce0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_motor_inf.paa";
         class Unit0
         {
@@ -325,7 +290,7 @@ class Motorized_MTP
         class Unit3
         {
             side = 0;
-            vehicle = QGVAR(lightat);
+            vehicle = QGUNIT(lightat);
             rank = "CORPORAL";
             position[] = {5,-4,0};
         };
@@ -381,14 +346,14 @@ class Motorized_MTP
         class Unit11
         {
             side = 0;
-            vehicle = QGVAR(grenadier);
+            vehicle = QGUNIT(rifleman);
             rank = "PRIVATE";
             position[] = {-5,-4,0};
         };
         class Unit12
         {
             side = 0;
-            vehicle = QGVAR(lightat);
+            vehicle = QGUNIT(lightat);
             rank = "PRIVATE";
             position[] = {-5,-6,0};
         };
@@ -401,7 +366,7 @@ class Mechanized
     {
         name = "$STR_A3_cfggroups_West_BLU_F_Mechanized_BUS_MechInfSquad0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_mech_inf.paa";
         class Unit0
         {
@@ -471,7 +436,7 @@ class Mechanized
     {
         name = "$STR_A3_cfggroups_West_BLU_F_Mechanized_BUS_MechInf_AT0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_mech_inf.paa";
         class Unit0
         {
@@ -541,7 +506,7 @@ class Mechanized
     {
         name = "$STR_A3_cfggroups_West_BLU_F_Mechanized_BUS_MechInf_AA0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_mech_inf.paa";
         class Unit0
         {
@@ -611,7 +576,7 @@ class Mechanized
     {
         name = "$STR_A3_cfggroups_West_BLU_F_Mechanized_BUS_MechInf_Support0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_mech_inf.paa";
         class Unit0
         {
@@ -665,7 +630,7 @@ class Mechanized
         class Unit7
         {
             side = 0;
-            vehicle = QGUNIT(grenadier);
+            vehicle = QGUNIT(rifleman);
             rank = "PRIVATE";
             position[] = {20,-20,0};
         };
@@ -685,7 +650,7 @@ class Armored
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Armored_BUS_TankPlatoon0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_armor.paa";
         class Unit0
         {
@@ -720,7 +685,7 @@ class Armored
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Armored_BUS_TankPlatoon_AA0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_armor.paa";
         class Unit0
         {
@@ -755,7 +720,7 @@ class Armored
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Armored_BUS_TankSection0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_armor.paa";
         class Unit0
         {
@@ -776,7 +741,7 @@ class Armored
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Armored_BUS_SPGPlatoon_Scorcher0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_art.paa";
         class Unit0
         {
@@ -811,7 +776,7 @@ class Armored
     {
         name = "$STR_A3_CfgGroups_West_BLU_F_Armored_BUS_SPGSection_Scorcher0";
         side = 0;
-        faction = "OPF_F";
+        faction = QEGVAR(faction,urf);
         icon = "\A3\ui_f\data\map\markers\nato\o_art.paa";
         class Unit0
         {
