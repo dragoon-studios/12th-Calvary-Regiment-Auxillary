@@ -25,24 +25,25 @@ class GVAR(grenades): Land_TCP_Crate_Small_01_Olive
         MACRO_ADDMAGAZINE(GMAG(shellsmoke),10);
         MACRO_ADDMAGAZINE(GMAG(40mm_Mine),10);
         MACRO_ADDMAGAZINE(GMAG(40mm_Cluster),10);
+        MACRO_ADDMAGAZINE(TCP_M9R_Frag,15);
+        MACRO_ADDMAGAZINE(TCP_M21_Smoke,15);
+        MACRO_ADDMAGAZINE(tsp_flashbang_m84,10);
+        MACRO_ADDMAGAZINE(tsp_flashbang_cts,6);
+        MACRO_ADDMAGAZINE(TCP_M21_SmokeRed,15);
+        MACRO_ADDMAGAZINE(TCP_M21_SmokeBlue,15);
+        MACRO_ADDMAGAZINE(TCP_M21_SmokePurple,15);
+        MACRO_ADDMAGAZINE(TCP_M21_SmokeGreen,15);
+        MACRO_ADDMAGAZINE(TCP_M21_SmokeYellow,15);
+        MACRO_ADDMAGAZINE(SKY_JCA_HandFlare_White,15);
+        MACRO_ADDMAGAZINE(SKY_JCA_SignalFlare_Blue,15);
+        MACRO_ADDMAGAZINE(JCA_SignalFlare_Green,15);
+        MACRO_ADDMAGAZINE(JCA_SignalFlare_Red,15);
+        MACRO_ADDMAGAZINE(SKY_JCA_SignalFlare_Purple,15);
+        MACRO_ADDMAGAZINE(SKY_JCA_SignalFlare_Yellow,15);
     };
     class TransportItems
     {
-        MACRO_ADDITEM(TCP_M9R_Frag,30);
-        MACRO_ADDITEM(TCP_M21_Smoke,30);
-        MACRO_ADDITEM(tsp_flashbang_m84,20);
-        MACRO_ADDITEM(tsp_flashbang_cts,6);
-        MACRO_ADDITEM(TCP_M21_SmokeRed,15);
-        MACRO_ADDITEM(TCP_M21_SmokeBlue,15);
-        MACRO_ADDITEM(TCP_M21_SmokePurple,15);
-        MACRO_ADDITEM(TCP_M21_SmokeGreen,15);
-        MACRO_ADDITEM(TCP_M21_SmokeYellow,15);
-        MACRO_ADDITEM(SKY_JCA_HandFlare_White,15);
-        MACRO_ADDITEM(SKY_JCA_SignalFlare_Blue,15);
-        MACRO_ADDITEM(JCA_SignalFlare_Green,15);
-        MACRO_ADDITEM(JCA_SignalFlare_Red,15);
-        MACRO_ADDITEM(SKY_JCA_SignalFlare_Purple,15);
-        MACRO_ADDITEM(SKY_JCA_SignalFlare_Yellow,15);
+
     };
 };
 class GVAR(grenades_pod): GVAR(grenades)

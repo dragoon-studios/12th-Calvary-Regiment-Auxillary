@@ -2,7 +2,7 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     scope = 2;
     scopeCurator = 2;
     author = AUTHOR;
-    displayName = "[12th] Vehicle Service Crate";
+    displayName = "[12th] Heavy Vehicle Service Crate";
     ace_repair_canRepair = 1;
     ace_rearm_defaultSupply = 12000;
     ace_rearm_supply = 12000;
@@ -14,6 +14,22 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     editorSubcategory = QEGVAR(edsubcat,Logistics);
     EGVAR(vehicles,canService) = 1;
     EGVAR(vehicles,service_repairOnly) = 1;
+};
+
+class GVAR(resupply_weak): Land_TCP_Crate_02_Olive {
+    scope = 2;
+    scopeCurator = 2;
+    author = AUTHOR;
+    displayName = "[12th] Vehicle Service Crate";
+    ace_repair_canRepair = 1;
+    ace_rearm_defaultSupply = 12000;
+    ace_rearm_supply = 12000;
+    ace_refuel_fuelCargo = 99999;
+    ace_dragging_canDrag = 1;
+    ace_dragging_canCarry = 1;
+    ace_dragging_ignoreWeight = 1;
+    editorCategory = QEGVAR(edcat,Supplies);
+    editorSubcategory = QEGVAR(edsubcat,Logistics);
 };
 
 class GVAR(resupply_pod): GVAR(resupply) {

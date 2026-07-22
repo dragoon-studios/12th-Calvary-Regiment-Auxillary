@@ -7,5 +7,7 @@ class CfgVehicles {
 	#include "cfg\grenades.hpp"
 	#include "cfg\medical.hpp"
 	#include "cfg\resupply.hpp"
+	#include "cfg\launcher.hpp"
+	#include "cfg\weaponspecific.hpp"
 	// #include "modules\OPTRE_Supplydrop.hpp"
 };

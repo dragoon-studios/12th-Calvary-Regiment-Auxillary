@@ -11,7 +11,7 @@ class CfgPatches {
             ITEM_LIST
         };
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {};
+        requiredAddons[] = {"OPTRE_FunctionsLibrary"};
         author = AUTHOR;
         authors[] = {""};
         url = ECSTRING(main,URL);

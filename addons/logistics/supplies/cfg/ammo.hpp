@@ -17,7 +17,7 @@ class GVAR(standardammo): Land_TCP_Crate_Small_01_Olive
         MACRO_ADDMAGAZINE(GMAG(48Rnd_5x23_Mag),15);
         MACRO_ADDMAGAZINE(GMAG(60Rnd_5x23_Mag),15);
         MACRO_ADDMAGAZINE(GMAG(8Rnd_12Gauge_Slug),5);
-        MACRO_ADDMAGAZINE(GMAG(8rnd_12Gauge_Pellet),5);
+        MACRO_ADDMAGAZINE(GMAG(8Rnd_12Gauge_Pellets),5);
         MACRO_ADDMAGAZINE(GMAG(12rnd_10x31),5);
         MACRO_ADDMAGAZINE(GMAG(20Rnd_65x48),10);
         MACRO_ADDMAGAZINE(GMAG(15rd_762x51_BTHP),10);

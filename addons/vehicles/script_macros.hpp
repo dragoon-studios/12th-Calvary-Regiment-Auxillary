@@ -33,7 +33,7 @@
 
 #define VEHICLE_CARGO_BASE class ACE_Cargo {\
         class Cargo {\
-            CARGO_XX(cra_logistics_resupply,1);\
+            CARGO_XX(cra_logistics_resupply_weak,1);\
         };\
     }
 

@@ -23,9 +23,11 @@ class CfgPatches {
 class SensorTemplateDataLink;
 class DefaultVehicleSystemsDisplayManagerLeft;
 class DefaultVehicleSystemsDisplayManagerRight;
+class DefaultEventHandlers;
 
 #include "CfgVehicles.hpp"
 #include "CfgGlasses.hpp"
+#include "CfgGroups.hpp"
 
 class CfgFactionClasses {
 	class EGVAR(faction,vfs) {
@@ -36,8 +38,8 @@ class CfgFactionClasses {
 };
 
 class CfgEditorSubcategories {
-    class EGVAR(edsubcat,infantry) {
-        displayName = "Infantry";
+    class EGVAR(edsubcat,melee) {
+        displayName = "Men (Melee)";
     };
 };
 

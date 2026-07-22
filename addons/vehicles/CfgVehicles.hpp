@@ -304,4 +304,7 @@ class CfgVehicles {
 			};
 		};
 	};
+
+	class Module_F;
+	#include "Module_OPTRE_PelicanSupplyDrop.hpp"
 };

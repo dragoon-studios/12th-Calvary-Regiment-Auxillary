@@ -8,22 +8,27 @@ class GVAR(explosives): Land_TCP_Crate_Small_01_Olive
     displayName = "(12th) Resupply Crate (Explosives)";
     class TransportMagazines
     {
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SALH,3);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SACLOS,3);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_G,3);
-        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_AA),2);
-        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_HE),4);
-        MACRO_ADDMAGAZINE(GMAG(M44_Lykoi_HEAT),2);
+        MACRO_ADDMAGAZINE(OPTRE_c7_remote_throwable_sticky_mag,4);
+        MACRO_ADDMAGAZINE(C7_Remote_Mag,10);
+        MACRO_ADDMAGAZINE(C12_Remote_Mag,5);
+        MACRO_ADDMAGAZINE(APERSMineDispenser_Mag,1);
+        MACRO_ADDMAGAZINE(ATMine_Range_Mag,1);
+        MACRO_ADDMAGAZINE(DemoCharge_Remote_Mag,1);
+        MACRO_ADDMAGAZINE(UNSCMine_Range_Mag,1);
+        MACRO_ADDMAGAZINE(TCP_M168_Remote_Mag,1);
+        MACRO_ADDMAGAZINE(M168_Remote_Mag,1);
+        MACRO_ADDMAGAZINE(ClaymoreDirectionalMine_Remote_Mag,1);
+        MACRO_ADDMAGAZINE(TCP_M250_Remote_Mag,1);
+        MACRO_ADDMAGAZINE(SLAMDirectionalMine_Wire_Mag,1);
+        MACRO_ADDMAGAZINE(TCP_M725_Remote_Mag,1);
     };
     class TransportWeapons
     {
-        MACRO_ADDWEAPON(GWEAPON(m44),6);
+
     };
     class TransportItems
     {
-        MACRO_ADDITEM(OPTRE_c7_remote_throwable_sticky_mag,4);
-        MACRO_ADDITEM(C7_Remote_Mag,10);
-        MACRO_ADDITEM(C12_Remote_Mag,5);
+        MACRO_ADDMAGAZINE(ACE_Clacker,2);
     };
 };
 class GVAR(explosives_pod): GVAR(explosives)

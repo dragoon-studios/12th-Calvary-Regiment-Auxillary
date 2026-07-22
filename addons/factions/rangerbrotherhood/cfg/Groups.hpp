@@ -98,7 +98,7 @@ class Motorized_MTP
     };
     class GVAR(MotInf_specialist)
     {
-        name = "$STR_A3_cfggroups_East_OPF_F_Motorized_MTP_OIA_MotInf_specialist0";
+        name = "Motorized HMG Team";
         side = 0;
         faction = "OPF_F";
         icon = "\A3\ui_f\dspecialista\map\markers\nspecialisto\o_motor_inf.paa";
@@ -161,7 +161,7 @@ class Motorized_MTP
         class Unit3
         {
             side = 0;
-            vehicle = QGVAR(raider);
+            vehicle = QGUNIT(raider);
             rank = "CORPORAL";
             position[] = {5,-4,0};
         };
@@ -217,14 +217,14 @@ class Motorized_MTP
         class Unit11
         {
             side = 0;
-            vehicle = QGVAR(rifleman);
+            vehicle = QGUNIT(rifleman);
             rank = "PRIVATE";
             position[] = {-5,-4,0};
         };
         class Unit12
         {
             side = 0;
-            vehicle = QGVAR(raider);
+            vehicle = QGUNIT(raider);
             rank = "PRIVATE";
             position[] = {-5,-6,0};
         };
