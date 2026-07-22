@@ -139,9 +139,11 @@ class Attachments {
     MACRO_WHITELIST(TCP_acc_pointer_lam_MA37);
     MACRO_WHITELIST(TCP_acc_pointer_lam_MA40);
     MACRO_WHITELIST(OPTRE_M250_Bipod);
+
+    #include "Python/Attachments.hpp"
 };
 class Backpacks {
-
+    #include "Python/Backpacks.hpp"
 };
 
 class Goggles {
@@ -184,6 +186,7 @@ class Goggles {
     MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Olive_Blue);
     MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_Tan_Blue);
     MACRO_WHITELIST(TCP_G_BalaclavaTacticalGlasses_White_Blue);
+    #include "Python/Goggles.hpp"
 };
 
 class Headgear {
@@ -270,6 +273,7 @@ class Headgear {
     MACRO_WHITELIST(TCP_H_WatchCap_Tan);
     MACRO_WHITELIST(TCP_H_WatchCap_White);
 
+    #include "Python/Headgear.hpp"
 };
 
 class Items {
@@ -437,6 +441,7 @@ class Items {
     MACRO_WHITELIST(cigs_voron_cigpack);
     MACRO_WHITELIST(tsp_breach_package_mag);
     MACRO_WHITELIST(tsp_breach_linear_mag);
+    #include "Python/Items.hpp"
 };
 
 
@@ -477,16 +482,22 @@ class Magazines {
     MACRO_WHITELIST(JCA_SignalFlare_Red);
     MACRO_WHITELIST(SKY_JCA_SignalFlare_White);
     MACRO_WHITELIST(SKY_JCA_SignalFlare_Yellow);
+    #include "Python/Magazines.hpp"
 };
 
 
-class Uniforms {};
+class Uniforms {
+    #include "Python/Uniforms.hpp"
+};
 
-class Vests {};
+class Vests {
+    #include "Python/Vests.hpp"
+};
 
 class Weapons {
     MACRO_WHITELIST(OPTRE_Smartfinder);
     MACRO_WHITELIST(TCP_binoculars_M98);
     MACRO_WHITELIST(ACE_Vector);
     MACRO_WHITELIST(hgun_esd_01_F);
+    #include "Python/Weapons.hpp"
 };

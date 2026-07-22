@@ -3,9 +3,7 @@ class Attachments: Attachments {
 };
 
 class Backpacks: Backpacks {
-
-
-
+#include "TCP/Backpacks.hpp"
 };
 class Goggles: Goggles {
     
@@ -58,10 +56,12 @@ class Magazines: Magazines {
     MACRO_WHITELIST(OPTRE_M41_Twin_Smoke_Y);
 };
 
-class Uniforms: Uniforms {};
+class Uniforms: Uniforms {
+    #include "TCP/Uniforms.hpp"
+};
 
 class Vests: Vests {
-
+    #include "TCP/Vests.hpp"
 };
 
 class Weapons: Weapons {

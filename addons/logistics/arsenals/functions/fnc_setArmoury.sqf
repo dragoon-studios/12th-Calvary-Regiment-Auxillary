@@ -31,11 +31,11 @@ _object setVariable [QGVAR(isArmoury), true, true];
 
 private _parentAction = [
 	QGVAR(armouryParent),
-	"Permission",
+	"Permissions",
 	"", // icontodo
 	{},
 	{ _target getVariable [QGVAR(isArmoury),false] },
 	{[_target,_player] call FUNC(insertArmouryActions)}
 ] call ACE_interact_menu_fnc_createAction;
 
-[QEGVAR(common,ace_addActionToObject),[_object, 0, ["ACE_MainActions"], _parentAction]] call CBA_fnc_globalEventJIP;
+[QGVAR(ace_addActionToObject),[_object, 0, ["ACE_MainActions"], _parentAction]] call CBA_fnc_globalEventJIP;

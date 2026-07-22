@@ -43,7 +43,7 @@ if (isNil QGVAR(whitelists)) then {
 	} forEach ("true" configClasses _x);
 } forEach ("getNumber (_x >> 'scope') > 0" configClasses (configFile >> QGVAR(whitelists)));
 
-// Parse CfgWeapons, CfgVehicles, CfgMagazines, CfgGlasses for config property
+// Parse CfgMagazines, CfgGlasses for config property
 {
 	// iterate through each "visible" class in the respective config and check for whitelist property
 	{
@@ -56,7 +56,7 @@ if (isNil QGVAR(whitelists)) then {
 			_typeList pushBackUnique _item;
 		} forEach _types;
 	} forEach (QUOTE(isArray (_x >> QQGVAR(whitelists))) configClasses (configFile >> _x)); // todo: consider using scopeArsenal instead?
-} forEach ["CfgWeapons", "CfgVehicles", "CfgMagazines", "CfgGlasses"];
+} forEach ["CfgMagazines", "CfgGlasses"];
 
 // Collect all whitelist items in special #all typelist for command/testing arsenals
 private _allList = [];

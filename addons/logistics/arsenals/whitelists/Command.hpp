@@ -10,7 +10,7 @@ class Goggles: Goggles {
 class Headgear: Headgear {};
 
 class Items: Items {
-
+MACRO_WHITELIST(cra_misc_babyfirstsr);
 };
 
 class Magazines: Magazines {
