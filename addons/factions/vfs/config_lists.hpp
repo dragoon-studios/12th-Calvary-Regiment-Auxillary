@@ -22,4 +22,19 @@
 "cra_factions_vfs_unit_Para_7", \
 "cra_factions_vfs_unit_Para_8", \
 "cra_factions_vfs_unit_Helipilot", \
-"cra_factions_vfs_unit_Soldier_unarmed"
+"cra_factions_vfs_unit_Soldier_unarmed", \
+"cra_factions_vfs_boat_1", \
+"cra_factions_vfs_boat_2", \
+"cra_factions_vfs_offroad_1", \
+"cra_factions_vfs_offroad_2", \
+"cra_factions_vfs_offroad_3", \
+"cra_factions_vfs_offroad_4", \
+"cra_factions_vfs_quadbike_1", \
+"cra_factions_vfs_van_transport", \
+"cra_factions_vfs_van_transport_2", \
+"cra_factions_vfs_unit_bandit_1_melee", \
+"cra_factions_vfs_unit_bandit_2_melee", \
+"cra_factions_vfs_unit_bandit_3_melee", \
+"cra_factions_vfs_unit_bandit_4_melee", \
+"cra_factions_vfs_unit_bandit_5_melee", \
+"cra_factions_vfs_unit_bandit_6_melee"

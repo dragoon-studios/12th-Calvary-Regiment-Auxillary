@@ -1,31 +1,89 @@
 class CfgVehicles {
-	class Car_F;
+	class LandVehicle;
+	class Car: LandVehicle
+	{
+		class NewTurret;
+	};
+	class Car_F: Car
+	{
+		class HitPoints
+		{
+			class HitLFWheel;
+			class HitLF2Wheel;
+			class HitRFWheel;
+			class HitRF2Wheel;
+			class HitBody;
+			class HitFuel;
+			class HitEngine;
+			class HitGlass1;
+			class HitGlass2;
+		};
+		class EventHandlers;
+		class AnimationSources;
+		class Turrets
+		{
+			class MainTurret: NewTurret
+			{
+				class ViewOptics;
+				class ViewGunner;
+			};
+		};
+	};
 	class DMNS_M511_Springbok_base: Car_F {
-		class Turrets;
+		class Turrets: Turrets
+		{
+			class MainTurret: MainTurret{
+				class OpticsIn;
+			};
+			class CommandersTurret: MainTurret{
+				class ViewOptics;
+				class ViewGunner;
+			};
+		};
 		class AnimationSources;
 	};
 	class DMNS_M511_Springbok_IFV: DMNS_M511_Springbok_base {
 		class Turrets: Turrets {
-			class MainTurret;
-            class CommandersTurret;
+			class MainTurret: MainTurret{
+				class OpticsIn;
+			};
+            class CommandersTurret: MainTurret{
+				class ViewOptics;
+				class ViewGunner;
+			};
 		};
 	};
 	class DMNS_M511_Springbok_APC: DMNS_M511_Springbok_base {
 		class Turrets: Turrets {
-			class MainTurret;
-			class CommandersTurret;
+			class MainTurret: MainTurret{
+				class OpticsIn;
+			};
+            class CommandersTurret: MainTurret{
+				class ViewOptics;
+				class ViewGunner;
+			};
 		};
 	};
 	class DMNS_M511_Springbok_MGS: DMNS_M511_Springbok_base {
 		class Turrets: Turrets {
-			class MainTurret;
-			class CommandersTurret;
+			class MainTurret: MainTurret{
+				class OpticsIn;
+			};
+            class CommandersTurret: MainTurret{
+				class ViewOptics;
+				class ViewGunner;
+			};
 		};
 	};
 	class DMNS_M511_Springbok_AA: DMNS_M511_Springbok_base {
 		class Turrets: Turrets {
-			class MainTurret;
-			class CommandersTurret;
+			class MainTurret: MainTurret{
+				class OpticsIn;
+			};
+            class CommandersTurret: MainTurret{
+				class ViewOptics;
+				class ViewGunner;
+			};
 		};
 	};
 	class GVAR(ifv): DMNS_M511_Springbok_IFV {

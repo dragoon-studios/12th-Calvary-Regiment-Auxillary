@@ -17,4 +17,19 @@
 "cra_logistics_supplies_medical", \
 "cra_logistics_supplies_medical_pod", \
 "cra_logistics_supplies_resupply", \
-"cra_logistics_supplies_resupply_pod"
+"cra_logistics_supplies_resupply_weak", \
+"cra_logistics_supplies_resupply_pod", \
+"cra_logistics_supplies_Launcher", \
+"cra_logistics_supplies_launcher_pod", \
+"cra_logistics_supplies_srs99am", \
+"cra_logistics_supplies_spnkr", \
+"cra_logistics_supplies_m250", \
+"cra_logistics_supplies_m319", \
+"cra_logistics_supplies_br55", \
+"cra_logistics_supplies_m45", \
+"cra_logistics_supplies_srs99am_pod", \
+"cra_logistics_supplies_spnkr_pod", \
+"cra_logistics_supplies_m250_pod", \
+"cra_logistics_supplies_m319_pod", \
+"cra_logistics_supplies_br55_pod", \
+"cra_logistics_supplies_m45_pod"

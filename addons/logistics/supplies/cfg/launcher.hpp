@@ -1,4 +1,3 @@
-class Land_TCP_Crate_Long_01_Olive;
 class GVAR(Launcher): Land_TCP_Crate_Long_01_Olive
 {
     scope = 2;
@@ -9,14 +8,14 @@ class GVAR(Launcher): Land_TCP_Crate_Long_01_Olive
     displayName = "(12th) Resupply Crate (Launchers)";
     class TransportMagazines
     {
-        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_AA, 4);
-        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_HE, 4);
-        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_HEAT, 4);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SACLOS, 2);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_G_AA, 2);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HE, 2);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SALH, 2);
-        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT, 2);
+        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_AA,4);
+        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_HE,4);
+        MACRO_ADDMAGAZINE(cra_mag_M44_Lykoi_HEAT,4);
+        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SACLOS,2);
+        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_G_AA,2);
+        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HE,2);
+        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT_SALH,2);
+        MACRO_ADDMAGAZINE(OPTRE_M41_Twin_HEAT,2);
     };
     class TransportWeapons
     {
@@ -25,7 +24,7 @@ class GVAR(Launcher): Land_TCP_Crate_Long_01_Olive
     {
     };
 };
-class GVAR(launcher_pod): GVAR(launcher)
+class GVAR(launcher_pod): GVAR(Launcher)
 {
     scope = 2;
     scopeCurator = 2;
