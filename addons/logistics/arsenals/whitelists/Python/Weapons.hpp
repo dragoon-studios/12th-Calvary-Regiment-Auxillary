@@ -19,8 +19,6 @@ MACRO_WHITELIST(cra_weapon_MA37);
 MACRO_WHITELIST(cra_weapon_MA37_GL);
 MACRO_WHITELIST(cra_weapon_MA40);
 MACRO_WHITELIST(cra_weapon_MA40_GL);
-MACRO_WHITELIST(cra_weapon_MA5B);
-MACRO_WHITELIST(cra_weapon_MA5K);
 MACRO_WHITELIST(cra_weapon_br55);
 MACRO_WHITELIST(cra_weapon_flaregun);
 MACRO_WHITELIST(cra_weapon_flaregun_black);

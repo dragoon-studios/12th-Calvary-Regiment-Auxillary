@@ -22,5 +22,6 @@ class Uniforms: Uniforms {};
 class Vests: Vests {};
 
 class Weapons: Weapons {
-
+MACRO_WHITELIST(cra_weapon_MA5B);
+MACRO_WHITELIST(cra_weapon_MA5K);
 };
