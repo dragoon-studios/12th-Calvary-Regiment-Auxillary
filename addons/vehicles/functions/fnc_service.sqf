@@ -20,7 +20,7 @@ Example:
     (end)
 
 Author:
-	Mokka
+	Mokka, modified by Ramsey
 */
 
 params ["_target", "_player", ["_actionParams", []]];

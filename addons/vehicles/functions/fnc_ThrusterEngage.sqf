@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * [vehicle player] call fmf_aircraft_fnc_ThrusterEngage;
+ * [vehicle player] call cra_vehicles_fnc_ThrusterEngage;
  *
  * Public: Yes
  */

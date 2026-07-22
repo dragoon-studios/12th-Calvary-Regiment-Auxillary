@@ -98,7 +98,7 @@ class BabyfirstSR_Radio_Dialog
         h = "0.0198 * safezoneH";
         tooltip = "Clear frequency";
         action = QUOTE(\
-            ctrlSetText [ARR_2(IDC_ANPRC152_EDIT, '')]; \
+            ctrlSetText [ARR_2(IDC_ANPRC152_EDIT,'')]; \
             ctrlSetFocus ((findDisplay IDD_BabyfirstSR_Radio_Dialog) displayCtrl IDC_ANPRC152_EDIT); \
         );
     };
@@ -144,7 +144,7 @@ class BabyfirstSR_Radio_Dialog
         y = "0.65895 * safezoneH + safezoneY";
         w = "0.0198 * safezoneW";
         h = "0.024475 * safezoneH";
-        action = QUOTE( \
+        action = QUOTE(\
             [ARR_2(TF_sw_dialog_radio,((TF_sw_dialog_radio call TFAR_fnc_getCurrentSwStereo) + 1) mod TFAR_MAX_STEREO)] call TFAR_fnc_setSwStereo; \
             [TF_sw_dialog_radio] call TFAR_fnc_showRadioVolume; \
         );

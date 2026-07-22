@@ -55,4 +55,11 @@ class CfgMagazines {
         ammo = QGAMMO(dragonbreath);
         count = 8;
     };
+    class GMAG(8Rnd_12Gauge_Beanbag): TCP_1Rnd_12Gauge_Shell_Slug
+    {
+        displayname = "[12th] 12 Gauge 8Rnd Beanbag";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(beanbag);
+        count = 8;
+    };
 };

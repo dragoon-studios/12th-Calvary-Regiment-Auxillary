@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [vehicle player] call fmf_aircraft_fnc_AirbrakeEngage;
+ * [vehicle player] call cra_vehicles_fnc_AirbrakeEngage;
  *
  * Public: Yes
  */

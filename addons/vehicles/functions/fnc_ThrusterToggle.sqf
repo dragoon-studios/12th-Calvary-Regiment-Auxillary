@@ -10,7 +10,7 @@
  * None
  *
  * Example:
- * [vehicle player] call fmf_aircraft_fnc_ThrusterToggle;
+ * [vehicle player] call cra_vehicles_fnc_ThrusterToggle;
  *
  * Public: Yes
  */

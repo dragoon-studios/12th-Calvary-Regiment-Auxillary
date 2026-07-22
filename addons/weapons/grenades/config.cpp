@@ -6,10 +6,8 @@ class CfgPatches {
         addonRootClass = QADDON;
         name = COMPONENT_NAME;
         units[] = {
-            UNIT_LIST
         };
         weapons[] = {
-            ITEM_LIST
         };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {

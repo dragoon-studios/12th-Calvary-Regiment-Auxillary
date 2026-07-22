@@ -79,4 +79,10 @@ class CfgAmmo {
             hitWood = QEGVAR(weapons_core,Thermal_Impact);
         };
     };
+    class GAMMO(beanbag): TCP_B_8Gauge_Slug
+    {
+        hit = 0.1;
+        caliber = 0.1;
+        EGVAR(weapons_core,ammoType) = AMMOTYPE_BEANBAG;
+    };
 };

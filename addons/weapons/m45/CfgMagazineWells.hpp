@@ -8,7 +8,8 @@ class CfgMagazineWells {
             QGMAG(8Rnd_12Gauge_Signal_White),
             QGMAG(8Rnd_12Gauge_Signal_Yellow),
             QGMAG(8Rnd_12Gauge_HE),
-            QGMAG(8Rnd_12Gauge_DB)
+            QGMAG(8Rnd_12Gauge_DB),
+            QGMAG(8Rnd_12Gauge_Beanbag)
         };
     };
 };

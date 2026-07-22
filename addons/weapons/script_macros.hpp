@@ -12,3 +12,4 @@
 // ammo types
 #define AMMOTYPE_NONE 0
 #define AMMOTYPE_FIRE 1
+#define AMMOTYPE_BEANBAG 2

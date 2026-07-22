@@ -63,10 +63,10 @@ switch (_ammoType) do {
         ["ace_fire_burn", [_target, _intensity], _target] call CBA_fnc_targetEvent;
         _deleteProjectile = true;
     };
-
-    default {};
+    case AMMOTYPE_BEANBAG: {
+        [QGVAR(onHit_BeanBag),[_target,_shooter,_ammoClass],_target] call CBA_fnc_targetEvent;
+    };
 };
-
 if (_deleteProjectile) then {
     deleteVehicle _projectile;
 };

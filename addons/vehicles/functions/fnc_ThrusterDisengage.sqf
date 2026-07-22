@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [vehicle player] call fmf_aircraft_fnc_ThrusterDisengage;
+ * [vehicle player] call cra_vehicles_fnc_ThrusterDisengage;
  *
  * Public: Yes
  */
