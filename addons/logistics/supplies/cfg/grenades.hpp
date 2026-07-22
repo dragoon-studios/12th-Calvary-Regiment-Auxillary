@@ -13,7 +13,6 @@ class GVAR(grenades): Land_TCP_Crate_Small_01_Olive
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_red),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_green),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_yellow),8);
-        MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_yellow),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_orange),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_purple),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_signalsmoke_pink),8);
@@ -21,7 +20,7 @@ class GVAR(grenades): Land_TCP_Crate_Small_01_Olive
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_red),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_green),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_orange),8);
-        MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_red),8);
+        MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_blue),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_purple),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_yellow),8);
         MACRO_ADDMAGAZINE(GMAG(1rnd_40mm_smoke_white),8);

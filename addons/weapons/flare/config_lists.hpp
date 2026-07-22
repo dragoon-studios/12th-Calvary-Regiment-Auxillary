@@ -6,3 +6,5 @@
 "cra_weapon_flaregun_black"
 
 #define UNIT_LIST \
+"cra_weapon_flaregun_GH", \
+"cra_weapon_flaregun_black_GH"

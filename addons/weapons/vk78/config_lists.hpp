@@ -6,3 +6,5 @@
 "cra_weapon_vk78_hGrip"
 
 #define UNIT_LIST \
+"cra_weapon_vk78_GH", \
+"cra_weapon_vk78_hGrip_GH"

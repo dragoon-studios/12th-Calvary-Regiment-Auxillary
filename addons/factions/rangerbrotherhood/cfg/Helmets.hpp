@@ -5,6 +5,7 @@ class GHELMET(cowboy): ItemCore
 {
     author = AUTHOR;
     scope = 2;
+    scopeArsenal = 2;
     picture = QPATHTOF(data\tx\cowboy_hat_ca.paa);
     weaponPoolAvailable = 1;
     displayName = "Eposz Ranger Brotherhood Hat";

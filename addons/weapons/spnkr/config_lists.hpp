@@ -5,3 +5,4 @@
 "cra_weapon_spnkr"
 
 #define UNIT_LIST \
+"cra_weapon_spnkr_GH"

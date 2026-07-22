@@ -52,4 +52,6 @@ class CfgWeapons {
 	#include "camo\winter\Vests.hpp"
 	#include "camo\winter\Helmets.hpp"
 	#include "camo\winter\Uniforms.hpp"
+
+	#include "groundholders.hpp"
 };

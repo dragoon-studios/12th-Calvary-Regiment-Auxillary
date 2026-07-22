@@ -5,3 +5,4 @@
 "cra_weapon_br55"
 
 #define UNIT_LIST \
+"cra_weapon_br55_GH"

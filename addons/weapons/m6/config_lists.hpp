@@ -8,3 +8,7 @@
 "cra_weapon_M6J"
 
 #define UNIT_LIST \
+"cra_weapon_M6C2_GH", \
+"cra_weapon_M6G_GH", \
+"cra_weapon_M6G2_GH", \
+"cra_weapon_M6J_GH"

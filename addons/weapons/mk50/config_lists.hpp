@@ -6,3 +6,5 @@
 "cra_weapon_mk50_sidekick"
 
 #define UNIT_LIST \
+"cra_weapon_mk50_GH", \
+"cra_weapon_mk50_sidekick_GH"

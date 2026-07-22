@@ -34,4 +34,16 @@
 "cra_factions_rangerbrotherhood_trakker_covered", \
 "cra_factions_rangerbrotherhood_trakker_ammo", \
 "cra_factions_rangerbrotherhood_trakker_box", \
-"cra_factions_rangerbrotherhood_trakker_fuel"
+"cra_factions_rangerbrotherhood_trakker_fuel", \
+"cra_factions_rangerbrotherhood_helmet_cowboy_GH", \
+"cra_factions_rangerbrotherhood_helmet_cowboy_black_GH", \
+"cra_factions_rangerbrotherhood_helmet_cowboy_white_GH", \
+"cra_factions_rangerbrotherhood_helmet_cowboy_green_GH", \
+"cra_factions_rangerbrotherhood_helmet_cowboy_darkbrown_GH", \
+"cra_factions_rangerbrotherhood_uniform_Base_GH", \
+"cra_factions_rangerbrotherhood_uniform_stalker_GH", \
+"cra_factions_rangerbrotherhood_uniform_enforcer_GH", \
+"cra_factions_rangerbrotherhood_vest_ranger_GH", \
+"cra_factions_rangerbrotherhood_vest_ranger_webbing_GH", \
+"cra_factions_rangerbrotherhood_HR12_GH", \
+"cra_factions_rangerbrotherhood_HunterShotgun_GH"

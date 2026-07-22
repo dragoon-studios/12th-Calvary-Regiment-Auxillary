@@ -43,4 +43,5 @@ class CfgVehicles{
 		class TransportItems{};
     };
     #include "flags\flags.hpp"
+    #include "groundholders.hpp"
 };

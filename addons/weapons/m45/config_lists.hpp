@@ -5,3 +5,4 @@
 "cra_weapon_m45"
 
 #define UNIT_LIST \
+"cra_weapon_m45_GH"
