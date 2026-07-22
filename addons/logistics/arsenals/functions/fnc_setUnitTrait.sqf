@@ -46,28 +46,44 @@ if (_setExclusive) then {
 };
 
 switch (_trait) do {
-	case "medic": {
-		if (_value isEqualType true) then {
-			_value = parseNumber _value;
-		};
 
-		_unit setVariable ["ace_medical_medicClass", _value, true];
+	case "medic": {
+		MACRO_NUM_TO_BOOL;
+
+		_unit setVariable ["ace_medical_medicClass", [0, 1] select (_value), true];
+	};
+
+	case "doctor": {
+		MACRO_NUM_TO_BOOL;
+
+		_unit setVariable ["ace_medical_medicClass", [0, 2] select (_value), true];
 	};
 
 	case "demo": {
 		MACRO_NUM_TO_BOOL;
+
 		_unit setVariable ["ACE_isEOD", _value, true];
 		_unit setUnitTrait ["Demo", _value, true];
 	};
 
 	case "engineer": {
 		MACRO_NUM_TO_BOOL;
-		_unit setVariable ["ACE_isEngineer", _value, true];
+
+		_unit setVariable ["ACE_isEngineer", [0, 1] select (_value), true];
+		_unit setUnitTrait ["Engineer", _value, true];
+	};
+
+	case "advengineer": {
+		MACRO_NUM_TO_BOOL;
+
+		_unit setVariable ["ACE_isEngineer", [0, 2] select (_value), true];
 		_unit setUnitTrait ["Engineer", _value, true];
 	};
 
 	case "none": {
-		// nop
+		{
+			[_unit, _x, false, false, false] call FUNC(setUnitTrait);
+		} forEach GVAR(allTraits);
 	};
 
 	default {

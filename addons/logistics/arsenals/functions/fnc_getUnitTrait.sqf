@@ -29,21 +29,29 @@ private _hasTrait = false;
 
 switch (_trait) do {
 
-	case "medic": {
-		_hasTrait = [_unit] call ACE_common_fnc_isMedic;
-	};
+    case "medic": {
+        _hasTrait = [_unit, 1] call ACE_common_fnc_isMedic;
+    };
 
-	case "demo": {
-		_hasTrait = [_unit] call ACE_common_fnc_isEOD;
-	};
+    case "doctor": {
+        _hasTrait = [_unit, 2] call ACE_common_fnc_isMedic;
+    };
 
-	case "engineer": {
-		_hasTrait = [_unit] call ACE_common_fnc_isEngineer;
-	};
+    case "demo": {
+        _hasTrait = [_unit] call ACE_common_fnc_isEOD;
+    };
 
-	default {
-		_hasTrait = false;
-	};
+    case "engineer": {
+        _hasTrait = [_unit, 1] call ACE_common_fnc_isEngineer;
+    };
+
+    case "advengineer": {
+        _hasTrait = [_unit, 2] call ACE_common_fnc_isEngineer;
+    };
+
+    default {
+        _hasTrait = false;
+    };
 };
 
 _hasTrait
