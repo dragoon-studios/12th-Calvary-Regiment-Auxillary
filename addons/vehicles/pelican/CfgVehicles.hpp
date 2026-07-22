@@ -27,6 +27,104 @@ class CfgVehicles {
 		crewExplosionProtection = 0.0001;
 		ace_cargo_space = 12;
 		cra_vehicles_hasCamos = 1;
+        class ACE_SelfActions {
+            class GVAR(thrusterToggle) {
+                displayName = "Toggle Thrusters";
+                condition = QUOTE(_player == currentPilot _target);
+                statement = QUOTE([_target] call FUNC(ThrusterToggle));
+                icon = "";
+            };
+            class GVAR(airbrakeEngage): GVAR(thrusterToggle) {
+                displayName = "Engage Airbrakes";
+                condition = QUOTE(_player == currentPilot _target && {speed _target > 100});
+                statement = QUOTE([_target] call FUNC(AirbrakeEngage));
+            };
+        };
+		class UserActions
+		{
+			class PelLift_LoadVehicle
+			{
+				userActionID = 6;
+				displayName = "Load Vehicle";
+				displayNameDefault = "Load Vehicle";
+				textToolTip = "Load Vehicle";
+				position = "cargo_door_handle";
+				showWindow = 0;
+				radius = 15;
+				priority = 2;
+				onlyForPlayer = 0;
+				condition = "!(player in [gunner this, driver this]) AND (player == driver vehicle player) AND (str (this getVariable [""OPTRE_Pelican_AttachedToVehiclesEffect"",[]]) == ""[]"") AND (vehicle player != player)";
+				statement = "0 = [this,vehicle player] spawn OPTRE_fnc_PelicanLoadValidate;";
+			};
+			class PelLift_LoadPodMenu
+			{
+				userActionID = 9;
+				displayName = "Load Supply Pods";
+				displayNameDefault = "Load Supply Pods";
+				textToolTip = "Load Supply Pods";
+				position = "cargo_door_handle";
+				showWindow = 0;
+				radius = 15;
+				priority = 2;
+				onlyForPlayer = 0;
+				condition = "!(player in [gunner this, driver this]) AND (player == driver vehicle player) AND ((vehicle player) isKindOf ""OPTRE_cart_base"")";
+				statement = "OPTRE_PelicanLoadSupplyPods_Menu_PelicanObject = this; createDialog ""OPTRE_PelicanLoadSupplyPods_Menu""; OPTRE_PelicanLoadSupplyPods_Menu_cam = ""camera"" CamCreate getPosATL OPTRE_PelicanLoadSupplyPods_Menu_PelicanObject;  OPTRE_PelicanLoadSupplyPods_Menu_cam CamSetTarget OPTRE_PelicanLoadSupplyPods_Menu_PelicanObject; OPTRE_PelicanLoadSupplyPods_Menu_cam CameraEffect [""Internal"",""Back""]; OPTRE_PelicanLoadSupplyPods_Menu_cam camSetRelPos [4,-12,-2.4]; OPTRE_PelicanLoadSupplyPods_Menu_cam CamCommit 0; showCinemaBorder false; if (sunOrMoon == 0) then {camUseNVG true;};";
+			};
+			class PelLift_UnLoadVehicle
+			{
+				userActionID = 7;
+				displayName = "Unload Vehicle / Supply Pods";
+				displayNameDefault = "Unload Vehicle / Supply Pods";
+				textToolTip = "Unload Vehicle / Supply Pods";
+				position = "cargo_door_handle";
+				showWindow = 0;
+				radius = 5;
+				priority = 3;
+				onlyForPlayer = 0;
+				condition = "(player in [gunner this, driver this]) AND ((count (vehicle player getVariable [""OPTRE_Pelican_AttachedToVehiclesEffect"",[]])) > 0)";
+				statement = "0 = [this] spawn OPTRE_fnc_PelicanUnLoadValidate;";
+			};
+			class PelLift_OpenDetachPodMenu
+			{
+				userActionID = 8;
+				displayName = "Detach Individual Supply Pod Menu";
+				displayNameDefault = "Detach Individual Supply Pod Menu";
+				textToolTip = "Detach Individual Supply Pod Menu";
+				position = "cargo_door_handle";
+				showWindow = 0;
+				radius = 5;
+				priority = 3;
+				onlyForPlayer = 0;
+				condition = "(player in [gunner this, driver this]) AND (({_x isKindOf ""OPTRE_Ammo_SupplyPod_Empty""} count (this getVariable [""OPTRE_Pelican_AttachedToVehiclesEffect"",[]])) > 0)";
+				statement = "0 = this spawn OPTRE_fnc_PelicanLoadSupplyPodMenuDetachMenu;";
+			};
+			class RampOpen
+			{
+				userActionID = 50;
+				displayName = "Close Ramp";
+				displayNameDefault = "Close Ramp";
+				textToolTip = "Close Ramp";
+				position = "cargo_door_handle";
+				showWindow = 0;
+				radius = 100000;
+				priority = 4;
+				onlyForPlayer = 0;
+				condition = "((this animationPhase ""cargoDoor_1"" < 0.5) AND (alive this) AND (player in [gunner this, driver this]))";
+				statement = "this animate [""cargoDoor_1"",1]";
+				animPeriod = 5;
+			};
+			class RampClose : RampOpen
+			{
+				userActionID = 51;
+				displayName = "Open Ramp";
+				displayNameDefault = "Open Ramp";
+				textToolTip = "Open Ramp";
+				priority = 4;
+				condition = "((this animationPhase ""cargoDoor_1"" > 0.5) AND (alive this) AND (player in [gunner this, driver this]))";
+				statement = "this animate [""cargoDoor_1"",0]";
+				animPeriod = 5;
+			};
+		};
         class pilotCamera
         {
             class OpticsIn

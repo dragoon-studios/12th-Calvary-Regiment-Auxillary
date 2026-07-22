@@ -229,7 +229,7 @@ class GUNIT(stalker): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Stalker";
-	model = "a3\characters_f\common\ghillie";
+	model = "a3\characters_f\common\ghillie.p3d";
 	vehicleClass = "MenSniper";
 	threat[] = {0.8,0.3,0.3};
 	tLightInfluence = 0.015;

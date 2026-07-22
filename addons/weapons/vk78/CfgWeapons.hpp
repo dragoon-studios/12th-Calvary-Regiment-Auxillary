@@ -18,5 +18,23 @@ class CfgWeapons {
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
 		magazineWell[] = {QGMAGWELL(20Rnd_65x48)};
 		magazines[] = {QGMAG(20Rnd_65x48),QGMAG(20Rnd_65x48_Red)};
+		class TCP_weaponTypes
+		{
+			class UnderBarrelSlot
+			{
+				class hGrip
+				{
+					class compatibleItems
+					{
+						TCP_bipod_Grip_VK78 = 1;
+					};
+				};
+			};
+		};
+	};
+	class GWEAPON(vk78_hGrip): GWEAPON(vk78)
+	{
+		author = AUTHOR;
+		handAnim[] = {"OFP2_ManSkeleton","\TCP\Weapons\LongRangeRifles\VK78\data\anim\VK78_handAnim_hGrip.rtm"};
 	};
 };

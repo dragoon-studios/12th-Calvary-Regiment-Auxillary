@@ -16,12 +16,6 @@ class Extended_PostInit_EventHandlers {
     };
 };
 
-class Extended_firedBIS_EventHandlers {
-    class CAManBase {
-        ADDON = QUOTE(_this call COMPILE_SCRIPT(XEH_firedBIS));
-    };
-};
-
 class Extended_HitPart_EventHandlers {
     class CAManBase {
         ADDON = QUOTE((_this select 0) call FUNC(onHit));

@@ -1,3 +1,5 @@
+
+
 [
     QGVAR(serviceTime_short),
     "SLIDER",
@@ -26,4 +28,12 @@
     true,
     true, {},
     false
+] call CBA_fnc_addSetting;
+
+[
+    QGVAR(hintDisplay), "LIST",
+    ["Aircraft Hint Display", "Changes the type of status hints for thrusters and airbrakes."],
+    COMPONENT_NAME, [
+        [0, 1, 2], ["Disabled", "Hint", "Local Chat"], 1
+    ]
 ] call CBA_fnc_addSetting;

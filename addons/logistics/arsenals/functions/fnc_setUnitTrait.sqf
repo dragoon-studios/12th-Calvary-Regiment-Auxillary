@@ -79,7 +79,3 @@ switch (_trait) do {
 	};
 };
 
-if (_notify) then {
-	private _message = format ["Set Trait %1: %2",toUpper _trait,_value];
-	[QEGVAR(admin_messages,receiveMessage),[profileName,getPlayerUID player,_message,{[] call mti_admin_messages_fnc_isAdminOrZeus}]] call CBA_fnc_globalEvent;
-};
