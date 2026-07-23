@@ -1,4 +1,6 @@
-class GVAR(resupply): Land_TCP_Crate_02_Olive {
+class Box_NATO_AmmoVeh_F;
+class GVAR(resupply): Box_NATO_AmmoVeh_F
+    {
     scope = 2;
     scopeCurator = 2;
     author = AUTHOR;
@@ -10,10 +12,14 @@ class GVAR(resupply): Land_TCP_Crate_02_Olive {
     ace_dragging_canDrag = 1;
     ace_dragging_canCarry = 1;
     ace_dragging_ignoreWeight = 1;
+    transportAmmo = 1e+12;
     editorCategory = QEGVAR(edcat,Supplies);
     editorSubcategory = QEGVAR(edsubcat,Logistics);
     EGVAR(vehicles,canService) = 1;
-    EGVAR(vehicles,service_repairOnly) = 1;
+    EGVAR(vehicles,service_repairOnly) = 0;
+    class TransportItems {
+        MACRO_ADDITEM(ToolKit,1);
+    };
 };
 
 class GVAR(resupply_weak): Land_TCP_Crate_02_Olive {
@@ -30,6 +36,8 @@ class GVAR(resupply_weak): Land_TCP_Crate_02_Olive {
     ace_dragging_ignoreWeight = 1;
     editorCategory = QEGVAR(edcat,Supplies);
     editorSubcategory = QEGVAR(edsubcat,Logistics);
+    EGVAR(vehicles,canService) = 1;
+    EGVAR(vehicles,service_repairOnly) = 1;
 };
 
 class GVAR(resupply_pod): GVAR(resupply) {

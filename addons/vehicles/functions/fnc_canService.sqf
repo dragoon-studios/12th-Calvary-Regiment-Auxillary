@@ -32,4 +32,4 @@ private _canService = {
 	((alive _x) && {_canServiceVar || _canServiceCfg})
 } count (_target nearObjects SEARCH_RADIUS);
 
-((_canService > 0) && {(!GVAR(requireEngineer)) || (_player getUnitTrait "Engineer")})
+((_canService > 0) && {[_player, "ToolKit"] call ace_common_fnc_hasItem})

@@ -5,4 +5,5 @@ PREP(ThrusterEngage);
 PREP(ThrusterToggle);
 PREP(canSelectCamo);
 PREP(canService);
+PREP(crew);
 PREP(service);
