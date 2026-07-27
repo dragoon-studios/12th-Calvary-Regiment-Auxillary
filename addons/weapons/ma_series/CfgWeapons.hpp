@@ -8,9 +8,22 @@ class Mode_Burst;
 class UGL_F;
 
 class CfgWeapons {
-	class TCP_arifle_MA37;
+	class Rifle_Base_F;
+	class TCP_arifle_MA37: Rifle_Base_F
+	{
+		class Single;
+		class FullAuto;
+		class Single_Close_Optics;
+		class Single_Medium_Optics;
+		class FullAuto_Close_Optics;
+	};
 	class TCP_arifle_MA37_GL: TCP_arifle_MA37 {
 		class M301;
+		class Single;
+		class FullAuto;
+		class Single_Close_Optics;
+		class Single_Medium_Optics;
+		class FullAuto_Close_Optics;
 	};
 	class TCP_arifle_MA40;
 	class TCP_arifle_MA40_GL: TCP_arifle_MA40 {
@@ -37,6 +50,28 @@ class CfgWeapons {
 				slot = "PointerSlot";
 			};
 		};
+		class Single:Single
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto:FullAuto
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
 	};
 	class GWEAPON(MA37_GL): TCP_arifle_MA37_GL
 	{
@@ -59,6 +94,28 @@ class CfgWeapons {
 				QGMAGWELL(40mm_smoke_impact),
 				QGMAGWELL(3rnd_40mm_smoke),
 				QGMAGWELL(3rnd_40mm_smoke_impact)
+			};
+		};
+		class Single:Single
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto:FullAuto
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 		};
 	};

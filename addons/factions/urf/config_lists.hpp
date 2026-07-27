@@ -39,11 +39,13 @@
 "cra_factions_urf_helmet_mediumv32", \
 "cra_factions_urf_helmet_heavy", \
 "cra_factions_urf_helmet_bj", \
+"cra_factions_urf_helmet_juggernaut", \
 "cra_factions_urf_uniform_Base", \
 "cra_factions_urf_uniform_bj", \
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
 "cra_factions_urf_vest_bj", \
+"cra_factions_urf_vest_juggernaut", \
 "cra_factions_urf_MA5A", \
 "cra_factions_urf_MA32GL", \
 "cra_factions_urf_M392", \
@@ -162,6 +164,7 @@
 "cra_factions_urf_unit_bjgrenadier", \
 "cra_factions_urf_unit_bjsquadleader", \
 "cra_factions_urf_unit_bjengineer", \
+"cra_factions_urf_unit_juggernaut", \
 "cra_factions_urf_bison", \
 "cra_factions_urf_bison_unarmed", \
 "cra_factions_urf_bison_mgs", \

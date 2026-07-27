@@ -44,3 +44,6 @@ class CfgEditorCategories {
         displayName = "[12th] Argyre Colonial Liberation Army";
     };
 };
+
+#include "CfgWeapons.hpp"
+#include "CfgVehicles.hpp"

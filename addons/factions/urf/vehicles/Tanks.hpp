@@ -3,7 +3,7 @@ class GVAR(scorpion): OPTRE_M808B_INS{
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,tanks);
     crew = QGUNIT(rifleman);
     animationList[] = {"showCamonetCannon",0.5,"showCamonetPlates1",0.5,"showCamonetPlates2",0.5,"showCamonetTurret",0.5,"showCamonetHull",0.5};
@@ -68,7 +68,7 @@ class GVAR(scorpion_mg): OPTRE_M808BM_UNSC{
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,tanks);
     crew = QGUNIT(rifleman);
     animationList[] = {"showCamonetCannon",0.5,"showCamonetPlates1",0.5,"showCamonetPlates2",0.5,"showCamonetTurret",0.5,"showCamonetHull",0.5};
@@ -134,7 +134,7 @@ class GVAR(scorpion_eng): OPTRE_M808R_Engineer_INS{
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,tanks);
     crew = QGUNIT(rifleman);
     class HitPoints {
@@ -199,7 +199,7 @@ class GVAR(sundevil):OPTRE_M808B2
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,aa);
     hiddenSelectionsTextures[] = {QPATHTOF(data\tank\sunfire_1.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_3.paa),QPATHTOF(data\tank\sunfire_4.paa),QPATHTOF(data\tank\sunfire_5.paa)};
     crew = QGUNIT(rifleman);
@@ -273,7 +273,7 @@ class GVAR(sundevil_a1): OPTRE_M808B2A1
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,aa);
     hiddenSelectionsTextures[] = {QPATHTOF(data\tank\sunfire_1.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_3.paa),QPATHTOF(data\tank\sunfire_4.paa),QPATHTOF(data\tank\sunfire_5.paa)};
     crew = QGUNIT(rifleman);
@@ -346,7 +346,7 @@ class GVAR(bastion): AFV_Wheeled_01_base_F
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,tanks);
     crew = QGUNIT(rifleman);
     armor = 240;
@@ -367,7 +367,7 @@ class GVAR(scorpion_s):OPTRE_M808S
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,tanks);
     hiddenSelectionsTextures[] = {QPATHTOF(data\tank\sunfire_1.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_2.paa),QPATHTOF(data\tank\sunfire_3.paa),QPATHTOF(data\tank\808s1.paa),QPATHTOF(data\tank\808s2.paa),QPATHTOF(data\tank\808s3.paa)};
     crew = QGUNIT(rifleman);
@@ -441,7 +441,7 @@ class GVAR(scorpion_arty): OPTRE_M875_SPH
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,arty);
     hiddenSelectionsTextures[] = {
         "OPTRE_Vehicles_Tracked\Scorpion\data\texture\ins\Scorp_base_ins_co.paa",

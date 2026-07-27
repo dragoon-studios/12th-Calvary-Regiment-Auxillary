@@ -4,7 +4,7 @@ class GVAR(bison): OPTRE_M412_IFV_INS {
     displayName = "M412 Bison IFV";
     author = AUTHOR;
 	faction = QEGVAR(faction,urf);
-	editorCategory = QEGVAR(edcat,urf);
+
     editorsubcategory = QEGVAR(edsubcat,apc);
     armor = 500;
     crew = QGUNIT(rifleman);
@@ -84,7 +84,7 @@ class GVAR(bison_unarmed): OPTRE_M411_APC_UNSC
     displayName = "M412 Bison APC Unarmed";
     author = AUTHOR;
 	faction = QEGVAR(faction,urf);
-	editorCategory = QEGVAR(edcat,urf);
+
     editorsubcategory = QEGVAR(edsubcat,apc);
     armor = 500;
     crew = QGUNIT(rifleman);
@@ -162,7 +162,7 @@ class GVAR(bison_mgs): OPTRE_M413_MGS_INS{
     displayName = "M413 Bison MGS";
     author = AUTHOR;
 	faction = QEGVAR(faction,urf);
-	editorCategory = QEGVAR(edcat,urf);
+
     editorsubcategory = QEGVAR(edsubcat,apc);
     armor = 500;
     crew = QGUNIT(rifleman);
@@ -240,7 +240,6 @@ class GVAR(oryx): OPTRE_M494_INS{
     displayName = "M494 Oryx IFV";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorsubcategory = QEGVAR(edsubcat,apc);
     crew = QGUNIT(rifleman);
     class EventHandlers: DefaultEventHandlers {
@@ -303,7 +302,6 @@ class GVAR(oryx_mgs): OPTRE_M493_M37_Ins{
     displayName = "M493 Oryx M37";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorsubcategory = QEGVAR(edsubcat,apc);
     crew = QGUNIT(rifleman);
     class EventHandlers: DefaultEventHandlers {
@@ -366,7 +364,6 @@ class GVAR(Bullfrog): FCF_APC_U
     displayName = "M90 Bullfrog APC";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,apc);
     crew = QGUNIT(rifleman);
     hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa)};
@@ -386,7 +383,6 @@ class GVAR(Bullfrog_ifv): FCF_APC_IFV
     displayName = "M90 Bullfrog IFV";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,apc);
     crew = QGUNIT(rifleman);
     hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCTurrets_FCF_CO.paa"};
@@ -406,7 +402,6 @@ class GVAR(Bullfrog_mgs): FCF_APC_MGS
     displayName = "M90 Bullfrog MGS";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,apc);
     crew = QGUNIT(rifleman);
     hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCATTurret_FCF_CO.paa"};
@@ -426,7 +421,6 @@ class GVAR(Bullfrog_aa): FCF_APC_AA
     displayName = "M90 Bullfrog SPAAG";
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,aa);
     crew = QGUNIT(rifleman);
     hiddenSelectionsTextures[] = {QPATHTOF(data\vehicles\tkeapc.paa),"TKE_Unit_Groups\Textures\MDAPCTurrets_FCF_CO.paa"};
@@ -448,7 +442,6 @@ class GVAR(Anvil): O_MBT_02_arty_F
     side = 0;
     author = AUTHOR;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
     editorSubcategory = QEGVAR(edsubcat,arty);
     crew = QGUNIT(rifleman);
     animationList[] = {"showCamonetHull",0.5,"showCamonetCannon",0.5,"showCamonetTurret",0.5,"showLog",0.5};

@@ -160,7 +160,7 @@ class GVAR(VLS): GVAR(VLS_Base)
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,turrets);
     crew = "O_UAV_AI";
     typicalCargo[] = {"O_UAV_AI"};
@@ -183,7 +183,7 @@ class GVAR(VLS_AA): B_SAM_System_03_F
     scope = 2;
     side = 0;
     faction = QEGVAR(faction,urf);
-    editorCategory = QEGVAR(edcat,urf);
+
     editorSubcategory = QEGVAR(edsubcat,aa);
     crew = "O_UAV_AI";
     typicalCargo[] = {"O_UAV_AI"};

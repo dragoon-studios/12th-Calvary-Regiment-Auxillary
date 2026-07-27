@@ -86,4 +86,8 @@ class CfgEditorSubcategories {
 	class EGVAR(edsubcat,turrets) {
 		displayName = "Turrets";
 	};
+
+	class EGVAR(edsubcat,HVT) {
+		displayName = "High Value Targets";
+	};
 };

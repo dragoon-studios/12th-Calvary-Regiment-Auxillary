@@ -1,0 +1,147 @@
+class TCP_B_UNSC_A_LAAG_M41;
+class TCP_B_UNSC_A_ALIM_M68A;
+class TCP_B_UNSC_A_ALIM_M68B;
+class OPTRE_AIE_486H_Static_HMG_Innie;
+class OPTRE_AIE_486H_Low_Static_HMG_Innie;
+class OPTRE_M460AGL_Static_GMG_innie;
+class OPTRE_M460AGL_Low_Static_GMG_innie;
+class OPTRE_Static_FG75;
+class OPTRE_AU_44_INS_Mortar;
+class B_T_Static_AT_F;
+class B_T_Static_AA_F;
+
+class GVAR(LAAG): TCP_B_UNSC_A_LAAG_M41
+{
+    displayName = "M41 LAAG";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {"\TCP\Static\M41_LAAG\data\camo\woodland\M117_PWSP_01_CO.paa","\TCP\Static\M41_LAAG\data\camo\woodland\M41_LAAG_01_CO.paa","\TCP\Static\M41_LAAG\data\camo\black\M41_LAAG_DecalSheet_CA.paa"};
+};
+class GVAR(M68A): TCP_B_UNSC_A_ALIM_M68A
+{
+    displayName = "M68A ALIM";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {"\TCP\Static\M41_LAAG\data\camo\woodland\M117_PWSP_01_CO.paa","\TCP\Static\M68A_ALIM\data\camo\woodland\M68A_ALIM_01_CO.paa","\TCP\Static\M68A_ALIM\data\camo\woodland\M68A_ALIM_Stand_CO.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_MFD_CO.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_Glass_CA.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_DecalSheet_CA.paa"};
+};
+class GVAR(M68B): TCP_B_UNSC_A_ALIM_M68B
+{
+    displayName = "M68B ALIM";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+    hiddenSelectionsTextures[] = {"\TCP\Static\M41_LAAG\data\camo\woodland\M117_PWSP_01_CO.paa","\TCP\Static\M68B_ALIM\data\camo\woodland\M68B_ALIM_01_CO.paa","\TCP\Static\M68A_ALIM\data\camo\woodland\M68A_ALIM_Stand_CO.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_MFD_CO.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_Glass_CA.paa","\TCP\Static\M68A_ALIM\data\camo\default\M68A_ALIM_DecalSheet_CA.paa"};
+};
+class GVAR(HMG): OPTRE_AIE_486H_Static_HMG_Innie
+{
+    displayName = "AIE-486H MG";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(LowHMG): OPTRE_AIE_486H_Low_Static_HMG_Innie
+{
+    displayName = "AIE-486H MG (Low)";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(GMG): OPTRE_M460AGL_Static_GMG_innie
+{
+    displayName = "M460AGL GMG";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(LowGMG): OPTRE_M460AGL_Low_Static_GMG_innie
+{
+    displayName = "M460AGL GMG (Low)";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(FG75): OPTRE_Static_FG75
+{
+    displayName = "FG-75";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(Mortar): OPTRE_AU_44_INS_Mortar
+{
+    displayName = "AU-44 Mortar";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,arty);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(spike_AT): B_T_Static_AT_F
+{
+    displayName = "Spike AT Launcher";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,turrets);
+    crew = QGUNIT(rifleman);
+};
+class GVAR(stinger_AA): B_T_Static_AA_F
+{
+    displayName = "Stinger AA Launcher";
+    scope = 2;
+    scopeCurator = 2;
+    side = 0;
+    author = AUTHOR;
+    faction = QEGVAR(faction,slm);
+
+    editorSubcategory = QEGVAR(edsubcat,aa);
+    crew = QGUNIT(rifleman);
+};

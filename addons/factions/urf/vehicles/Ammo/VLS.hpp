@@ -53,3 +53,11 @@ class GVAR(VLS_ammo): ammo_Missile_Cruise_01
         distance = 1;
     };
 };
+
+
+class BombDemine_01_Ammo_F;
+class GVAR(Dronebomb): BombDemine_01_Ammo_F 
+{
+	hit = 100;
+	aiAmmoUsageFlags = 16320;
+};

@@ -3,6 +3,7 @@ class CfgVehicles {
     #include "cfg\Backpacks.hpp"
     #include "cfg\Units.hpp"
     #include "cfg\BJ_Units.hpp"
+    #include "cfg\HVTs.hpp"
     class OPTRE_M411_APC_UNSC;
     class OPTRE_M412_IFV_INS;
     class OPTRE_M413_MGS_INS;
@@ -103,4 +104,5 @@ class CfgVehicles {
     #include "camo\winter\Aircraft.hpp"
     #include "camo\winter\Vehicles.hpp"
     #include "camo\winter\Turrets.hpp"
+
 };

@@ -166,3 +166,30 @@ class GHELMET(bj): OPTRE_Ins_BJ_Helmet {
         HEAVY_HELMET_PROTECTION;
     };
 };
+	class TKE_CSTRHelm;
+	class TKE_CSTRHelmVD: TKE_CSTRHelm {
+		class ItemInfo;
+	};
+class GHELMET(juggernaut): TKE_CSTRHelmVD {
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] URF Juggernaut Helmet";
+    class ItemInfo: ItemInfo{
+        class HitpointsProtectionInfo
+        {
+            class Head
+            {
+                hitpointName = "HitHead";
+                armor = 28;
+                passThrough = 0.1;
+            };
+            class Face
+            {
+                hitpointName = "HitFace";
+                armor = 28;
+                passThrough = 0.1;
+            };
+        };
+    };
+};

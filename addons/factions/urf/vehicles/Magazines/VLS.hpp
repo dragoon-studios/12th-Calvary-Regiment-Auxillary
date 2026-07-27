@@ -11,3 +11,15 @@
 		count = 4;
 		nameSound = "missiles";
 	};
+
+class PylonRack_4Rnd_BombDemine_01_F;
+class GVAR(Dronebomb_mag): PylonRack_4Rnd_BombDemine_01_F
+{
+	displayName = "Drone Bombs";
+	displayNameShort = "Drone Bombs";
+	ammo = QGVAR(Dronebomb);
+	count = 8;
+	descriptionShort = "Bombs used by drones for demolition and area denial.";
+	hardpoints[] = {QGVAR(Missiles)};
+	pylonWeapon = QGVAR(Dronebomb_Weapon);
+};

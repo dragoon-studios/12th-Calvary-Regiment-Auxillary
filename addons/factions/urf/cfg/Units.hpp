@@ -20,7 +20,6 @@ class GUNIT(Base): O_Soldier_base_F
 	hiddenSelectionsTextures[] = {QPATHTOF(data\uniform.paa)};	
 	hiddenSelectionsMaterials[] = {"\TKE_Kuiper_Engagements\TKE_Uniforms\data\TKE_uniform.rvmat"};
 	faction = QEGVAR(faction,urf);
-	editorCategory = QEGVAR(edcat,urf);
 	editorSubcategory = "EdSubcat_Personnel";
 	side = 0;
 	identityTypes[] = {QGVAR(Insurrectionist),QGVAR(Insurrectionist_Gear),"LanguageENG_F"};

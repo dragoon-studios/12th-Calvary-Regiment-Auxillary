@@ -40,3 +40,14 @@ class GVAR(VLS): weapon_VLSBase
     lockingTargetSound[] = {"A3\Sounds_F\arsenal\weapons_static\Missile_Launcher\Locking_Titan.wss",0.56234133,1};
     soundFly[] = {"A3\Sounds_F\arsenal\weapons_static\Missile_Launcher\rocket_fly.wss",1,1.1,700};
 };
+
+
+class BombDemine_01_F;
+class GVAR(Dronebomb_Weapon): BombDemine_01_F
+{
+	displayName = "Drone Bombs";
+	displayNameShort = "Drone Bombs";
+	scope = 2;
+	magazines[] = {QGVAR(Dronebomb_mag)};
+	aiAmmoUsageFlags = 16320;
+};
