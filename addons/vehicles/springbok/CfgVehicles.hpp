@@ -98,7 +98,7 @@ class CfgVehicles {
 		author = AUTHOR;
 		faction = QEGVAR(faction,cra);
 		editorSubcategory = "EdSubcat_APCs";
-		ace_cargo_space = 5;
+		ace_cargo_space = 9;
 		fuelCapacity = 150;
 		tf_range = 120000;
 		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};
@@ -448,7 +448,7 @@ class CfgVehicles {
 		tf_dialogUpdate = "call TFAR_fnc_updateLRDialogToChannel;";
 		tf_hasLRradio = 1;
 		tf_isolatedAmount = 0.4;
-		ace_cargo_space = 5;
+		ace_cargo_space = 9;
 		fuelCapacity = 150;
 		tf_range = 120000;
 		TFAR_ExternalIntercomInteractionPoint[] = {1.07031,-3.85647,-0.856963};

@@ -20,7 +20,11 @@ class CfgMagazineWells {
             QGMAG(24Rnd_127x30),
             QGMAG(24Rnd_127x30_Green),
             QGMAG(24Rnd_127x30_Red),
-            QGMAG(24Rnd_127x30_Yellow),
+            QGMAG(24Rnd_127x30_Yellow)
+        };
+    };
+    class GMAGWELL(36Rnd_127x30) {
+        PREFIX[] = {
             QGMAG(36Rnd_127x30),
             QGMAG(36Rnd_127x30_Green),
             QGMAG(36Rnd_127x30_Red),

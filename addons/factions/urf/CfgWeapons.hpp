@@ -47,7 +47,10 @@ class CfgWeapons {
 	#include "cfg\Weapons.hpp"
 	#include "cfg\Mementos.hpp"
 
+	    class CannonCore;
 	#include "vehicles\weapons\VLS.hpp"
+	#include "aircraft\weapons\weapons.hpp"
+
 
 	#include "camo\winter\Vests.hpp"
 	#include "camo\winter\Helmets.hpp"

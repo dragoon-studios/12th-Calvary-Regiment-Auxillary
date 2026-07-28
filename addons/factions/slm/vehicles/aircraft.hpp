@@ -20,7 +20,7 @@
 		cargoDoors[] = {"Door_RF"};
 		crewVulnerable = 1;
 		incomingMissileDetectionSystem = 16;
-		weaponLockSystem = "2+4";
+		weaponLockSystem = 6;
 		reportRemoteTargets = 1;
 		receiveRemoteTargets = 1;
 		reportOwnPosition = 1;

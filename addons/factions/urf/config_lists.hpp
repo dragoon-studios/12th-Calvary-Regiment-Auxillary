@@ -66,6 +66,7 @@
 "cra_Memento_tooth", \
 "cra_Memento_letter", \
 "cra_factions_urf_VLS", \
+"cra_factions_urf_Dronebomb_Weapon", \
 "cra_factions_urf_vest_medium_w", \
 "cra_factions_urf_helmet_medium_w", \
 "cra_factions_urf_uniform_winter", \
@@ -224,6 +225,7 @@
 "cra_factions_urf_taru_repair", \
 "cra_factions_urf_taru_covered", \
 "cra_factions_urf_stomper", \
+"cra_factions_urf_Crow", \
 "cra_factions_urf_VLS_Base", \
 "cra_factions_urf_VLS", \
 "cra_factions_urf_VLS_AA", \

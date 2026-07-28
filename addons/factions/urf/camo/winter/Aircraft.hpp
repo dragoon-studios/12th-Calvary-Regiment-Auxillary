@@ -77,7 +77,7 @@ class GVAR(pelican_armed_w): GVAR(pelican_armed)
     textureList[] = {"Winter1",1,"Winter2",1};
     crew = QGUNIT(rifleman_w);
 };
-class GVAR(pelican_armed_70mm_w): GVAR(pelican_armed_70mm)
+class GVAR(pelican_armed_70mm_w): GVAR(pelican_cas)
 {
     faction = QEGVAR(faction,urf_winter);
     editorCategory = QEGVAR(edcat,urf_winter);

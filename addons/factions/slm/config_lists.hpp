@@ -14,7 +14,8 @@
 "cra_factions_slm_LMG", \
 "cra_factions_slm_MDD", \
 "cra_factions_slm_AT9X", \
-"cra_factions_slm_D06"
+"cra_factions_slm_D06", \
+"cra_factions_slm_Dronebomb_Weapon"
 
 #define UNIT_LIST \
 "cra_factions_slm_unit_Base", \
@@ -31,4 +32,27 @@
 "cra_factions_slm_unit_officer", \
 "cra_factions_slm_backpack_AT_predef", \
 "cra_factions_slm_backpack_gren_predef", \
-"cra_factions_slm_backpack_sql_predef"
+"cra_factions_slm_backpack_sql_predef", \
+"cra_factions_slm_Caesar", \
+"cra_factions_slm_Bullfrog", \
+"cra_factions_slm_Bullfrog_ifv", \
+"cra_factions_slm_Bullfrog_mgs", \
+"cra_factions_slm_Bullfrog_aa", \
+"cra_factions_slm_Nomad", \
+"cra_factions_slm_warthog_m41", \
+"cra_factions_slm_warthog_troop", \
+"cra_factions_slm_warthog", \
+"cra_factions_slm_bulldog_mg", \
+"cra_factions_slm_bulldog", \
+"cra_factions_slm_LAAG", \
+"cra_factions_slm_M68A", \
+"cra_factions_slm_M68B", \
+"cra_factions_slm_HMG", \
+"cra_factions_slm_LowHMG", \
+"cra_factions_slm_GMG", \
+"cra_factions_slm_LowGMG", \
+"cra_factions_slm_FG75", \
+"cra_factions_slm_Mortar", \
+"cra_factions_slm_spike_AT", \
+"cra_factions_slm_stinger_AA", \
+"cra_factions_slm_Crow"

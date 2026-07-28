@@ -7,10 +7,10 @@ _unitClasses params ["_redClass", "_blueClass"];
 private _hasredblue = _target getVariable [QGVAR(redblue_Active), false];
 
 if (!_hasredblue) then {
-    _red = group _player createUnit [_redClass, [0, 0, 0], [], 0, "FORM"];
+    private _red = group _player createUnit [_redClass, [0, 0, 0], [], 0, "FORM"];
 	_red moveInTurret [_target, [0]];
 
-	_blue = group _player createUnit [_blueClass, [0, 0, 0], [], 0, "FORM"];
+	private _blue = group _player createUnit [_blueClass, [0, 0, 0], [], 0, "FORM"];
 	_blue moveInTurret [_target, [1]];
 
 	_target setVariable [QGVAR(redblue_Active), true];

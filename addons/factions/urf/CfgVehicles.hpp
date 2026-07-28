@@ -64,8 +64,18 @@ class CfgVehicles {
     #include "vehicles\Tanks.hpp"
 
     class WSD_AlbatrossInnie;
+	class Helicopter_Base_H;
+	class OPTRE_Pelican_F: Helicopter_Base_H {
+		class Components;
+        class AnimationSources;
+	};
+	class OPTRE_Pelican_armed: OPTRE_Pelican_F {
+		class Components: Components {
+			class TransportPylonsComponent;
+		};
+	};
     class OPTRE_Pelican_unarmed_ins;
-    class OPTRE_Pelican_armed_ins;
+    class OPTRE_Pelican_armed_ins: OPTRE_Pelican_armed {};
     class OPTRE_Pelican_armed_70mm_ins;
     class O_Heli_Transport_04_F;
     class O_Heli_Transport_04_ammo_F;
