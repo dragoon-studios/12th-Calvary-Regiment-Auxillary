@@ -27,6 +27,11 @@ class Headgear: Headgear {
     MACRO_WHITELIST(TCP_H_Helmet_ECH35J_Olive_Blue);
     MACRO_WHITELIST(TCP_H_Helmet_ECH35J_White_Blue);
     MACRO_WHITELIST(TCP_H_Helmet_ECH35J_Green_Blue);
+    MACRO_WHITELIST(cra_factions_rangerbrotherhood_helmet_cowboy);
+    MACRO_WHITELIST(cra_factions_rangerbrotherhood_helmet_cowboy_black);
+    MACRO_WHITELIST(cra_factions_rangerbrotherhood_helmet_cowboy_darkbrown);
+    MACRO_WHITELIST(cra_factions_rangerbrotherhood_helmet_cowboy_green);
+    MACRO_WHITELIST(cra_factions_rangerbrotherhood_helmet_cowboy_white);
 };
 
 class Items: Items {

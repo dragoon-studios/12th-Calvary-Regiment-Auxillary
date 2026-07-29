@@ -10,6 +10,9 @@ class GVEST(TacVest): TKE_TacCrewVest {
         LIGHT_VEST_PROTECTION;
     };
 };
+class TKE_UCMCArmour1: Vest_Camo_Base {
+    class ItemInfo;
+};
 
 class GVEST(MedTacVest): TKE_UCMCArmour1 {
     author = AUTHOR;

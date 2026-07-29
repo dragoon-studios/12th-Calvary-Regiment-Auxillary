@@ -8,7 +8,7 @@ class GHELMET(cowboy): ItemCore
     scopeArsenal = 2;
     picture = QPATHTOF(data\tx\cowboy_hat_ca.paa);
     weaponPoolAvailable = 1;
-    displayName = "Eposz Ranger Brotherhood Hat";
+    displayName = "Ranger Hat";
     model = QPATHTOF(data\mesh\cowboy_hat.p3d);
     hiddenSelections[] = {"camo"};
     hiddenSelectionsTextures[] = {QPATHTOF(data\tx\cowboy_hat_co.paa)};
@@ -33,28 +33,28 @@ class GHELMET(cowboy_black): GHELMET(cowboy)
 {
     author = AUTHOR;
     scope = 2;
-    displayName = "Eposz Ranger Brotherhood Hat (Black)";
+    displayName = "Ranger Hat (Black)";
     hiddenSelectionsTextures[] = {QPATHTOF(data\tx\cowboy_hat_black_co.paa)};
 };
 class GHELMET(cowboy_white): GHELMET(cowboy)
 {
     author = AUTHOR;
     scope = 2;
-    displayName = "Eposz Ranger Brotherhood Hat (White)";
+    displayName = "Ranger Hat (White)";
     hiddenSelectionsTextures[] = {QPATHTOF(data\tx\cowboy_hat_white_co.paa)};
 };
 class GHELMET(cowboy_green): GHELMET(cowboy)
 {
     author = AUTHOR;
     scope = 2;
-    displayName = "Eposz Ranger Brotherhood Hat (Green)";
+    displayName = "Ranger Hat (Green)";
     hiddenSelectionsTextures[] = {QPATHTOF(data\tx\cowboy_hat_green_co.paa)};
 };
 class GHELMET(cowboy_darkbrown): GHELMET(cowboy)
 {
     author = AUTHOR;
     scope = 2;
-    displayName = "Eposz Ranger Brotherhood Hat (Dark Brown)";
+    displayName = "Ranger Hat (Dark Brown)";
     hiddenSelectionsTextures[] = {QPATHTOF(data\tx\cowboy_hat_darkbrown_co.paa)};
 };
 class H_Bandanna_gry;
