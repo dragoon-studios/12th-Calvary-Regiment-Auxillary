@@ -27,6 +27,7 @@ class CfgVehicles {
 		crewExplosionProtection = 0.0001;
 		ace_cargo_space = 12;
 		cra_vehicles_hasCamos = 1;
+        cra_vehicles_canThruster = 1;
         class ACE_SelfActions {
             class GVAR(thrusterToggle) {
                 displayName = "Toggle Thrusters";

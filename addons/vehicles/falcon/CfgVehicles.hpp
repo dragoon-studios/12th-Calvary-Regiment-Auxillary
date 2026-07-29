@@ -7,6 +7,7 @@ class CfgVehicles{
         displayName = "[12th] UH-144 Falcon";
         faction = QEGVAR(faction,cra);
 		cra_vehicles_hasCamos = 1;
+		cra_vehicles_canThruster = 1;
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\Falcon_Main_Green.paa),
             QPATHTOF(data\Falcon_Attachments_Green.paa),

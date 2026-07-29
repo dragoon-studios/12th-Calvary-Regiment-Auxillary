@@ -16,11 +16,12 @@
  * Public: Yes
  */
 
+
 params [
     ["_vehicle", objNull, [objNull]]
 ];
 
-if (isNull _vehicle || {_vehicle getVariable [QGVAR(thrusterActive), false]}) exitWith {};
+if (isNull _vehicle || {_vehicle getVariable [QGVAR(thrusterActive), false]} || {!(_vehicle call FUNC(CanThruster))}) exitWith {};
 
 _vehicle setVariable [QGVAR(thrusterActive), true, true];
 
