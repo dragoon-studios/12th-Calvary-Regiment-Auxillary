@@ -57,3 +57,5 @@ class SensorTemplatePassiveRadar;
 
 #include "CfgWeapons.hpp"
 #include "CfgVehicles.hpp"
+#include "CfgGroups.hpp"
+#include "CfgEventHandlers.hpp"

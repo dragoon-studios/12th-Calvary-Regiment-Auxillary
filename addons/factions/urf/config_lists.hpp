@@ -67,6 +67,10 @@
 "cra_Memento_letter", \
 "cra_factions_urf_VLS", \
 "cra_factions_urf_Dronebomb_Weapon", \
+"cra_factions_urf_Pelican_Cannon", \
+"cra_factions_urf_Pelican_Dumbrocket_Weapon", \
+"cra_factions_urf_AA_Missile_Launcher", \
+"cra_factions_urf_Pelican_Minigun_Weapon", \
 "cra_factions_urf_vest_medium_w", \
 "cra_factions_urf_helmet_medium_w", \
 "cra_factions_urf_uniform_winter", \
@@ -215,7 +219,9 @@
 "cra_factions_urf_albatross", \
 "cra_factions_urf_pelican_unarmed", \
 "cra_factions_urf_pelican_armed", \
-"cra_factions_urf_pelican_armed_70mm", \
+"cra_factions_urf_pelican_cas", \
+"cra_factions_urf_pelican_minigun", \
+"cra_factions_urf_pelican_aa", \
 "cra_factions_urf_taru", \
 "cra_factions_urf_taru_bench", \
 "cra_factions_urf_taru_fuel", \
