@@ -67,5 +67,5 @@ class Mode_CRA_Fake: Mode_SemiAuto {
 #include "CfgLights.hpp"
 #include "ComplexEffects.hpp"
 #include "CfgWeapons.hpp"
-
-
+#include "CfgHeads.hpp"
+#include "CfgFaces.hpp"

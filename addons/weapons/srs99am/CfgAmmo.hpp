@@ -32,6 +32,7 @@ class CfgAmmo {
         typicalSpeed = 1400;
         visibleFire = 3;
         visibleFireTime = 3;
+        cra_weapons_core_decapChance = 1;
     };
     class GAMMO(145x114_HVAP): GAMMO(145x114_APFSDS) {
         hit = 85;  
@@ -39,13 +40,14 @@ class CfgAmmo {
     class TCP_B_127x99_Ball;
     class GAMMO(127x99_Ball): TCP_B_127x99_Ball {
         hitMan[] = {"soundHitBody1",0.25,"soundHitBody2",0.25,"soundHitBody3",0.25,"soundHitBody4",0.25,"soundHitBody5",0.25,"soundHitBody6",0.25,"soundHitBody7",0.25};
-        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",1,4,200};
-        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",1,4,200};
-        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",1,4,200};
-        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",1,4,200};
-        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",1,4,200};
-        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",1,4,200};
-        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",1,4,200};
+        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",6,1,200};
+        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",6,1,200};
+        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",6,1,200};
+        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",6,1,200};
+        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",6,1,200};
+        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",6,1,200};
+        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",6,1,200};
+        cra_weapons_core_decapChance = 0.5;
     };
     class GAMMO(127x99_Ball_Tracer_Green): GAMMO(127x99_Ball) {
         model = "\A3\Weapons_f\Data\bullettracer\tracer_green";
@@ -62,13 +64,14 @@ class CfgAmmo {
     class TCP_B_127x99_APFSDS;
     class GAMMO(127x99_APFSDS): TCP_B_127x99_APFSDS {
         hitMan[] = {"soundHitBody1",0.25,"soundHitBody2",0.25,"soundHitBody3",0.25,"soundHitBody4",0.25,"soundHitBody5",0.25,"soundHitBody6",0.25,"soundHitBody7",0.25};
-        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",1,4,200};
-        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",1,4,200};
-        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",1,4,200};
-        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",1,4,200};
-        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",1,4,200};
-        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",1,4,200};
-        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",1,4,200};
+        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",6,1,200};
+        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",6,1,200};
+        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",6,1,200};
+        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",6,1,200};
+        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",6,1,200};
+        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",6,1,200};
+        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",6,1,200};
+        cra_weapons_core_decapChance = 0.6;
     };
     class GAMMO(127x99_APFSDS_Tracer_Green): GAMMO(127x99_APFSDS) {
         model = "\A3\Weapons_f\Data\bullettracer\tracer_green";
@@ -85,13 +88,14 @@ class CfgAmmo {
     class TCP_B_127x99_HEAP;
     class GAMMO(127x99_HEAP): TCP_B_127x99_HEAP {
         hitMan[] = {"soundHitBody1",0.25,"soundHitBody2",0.25,"soundHitBody3",0.25,"soundHitBody4",0.25,"soundHitBody5",0.25,"soundHitBody6",0.25,"soundHitBody7",0.25};
-        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",1,4,200};
-        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",1,4,200};
-        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",1,4,200};
-        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",1,4,200};
-        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",1,4,200};
-        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",1,4,200};
-        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",1,4,200};
+        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",6,1,200};
+        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",6,1,200};
+        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",6,1,200};
+        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",6,1,200};
+        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",6,1,200};
+        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",6,1,200};
+        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",6,1,200};
+        cra_weapons_core_decapChance = 0.6;
     };
     class GAMMO(127x99_HEAP_Tracer_Green): GAMMO(127x99_HEAP) {
         model = "\A3\Weapons_f\Data\bullettracer\tracer_green";
@@ -108,13 +112,14 @@ class CfgAmmo {
     class TCP_B_127x99_HVAP;
     class GAMMO(127x99_HVAP): TCP_B_127x99_HVAP {
         hitMan[] = {"soundHitBody1",0.25,"soundHitBody2",0.25,"soundHitBody3",0.25,"soundHitBody4",0.25,"soundHitBody5",0.25,"soundHitBody6",0.25,"soundHitBody7",0.25};
-        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",1,4,200};
-        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",1,4,200};
-        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",1,4,200};
-        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",1,4,200};
-        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",1,4,200};
-        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",1,4,200};
-        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",1,4,200};
+        soundHitBody1[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh1.wss",6,1,200};
+        soundHitBody2[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh2.wss",6,1,200};
+        soundHitBody3[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh3.wss",6,1,200};
+        soundHitBody4[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh4.wss",6,1,200};
+        soundHitBody5[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh5.wss",6,1,200};
+        soundHitBody6[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh6.wss",6,1,200};
+        soundHitBody7[] = {"\z\cra\addons\weapons\sounds\impacts\sniper_flesh\sniper_proj_flesh7.wss",6,1,200};
+        cra_weapons_core_decapChance = 0.7;
     };
     class GAMMO(127x99_HVAP_Tracer_Green): GAMMO(127x99_HVAP) {
         model = "\A3\Weapons_f\Data\bullettracer\tracer_green";
