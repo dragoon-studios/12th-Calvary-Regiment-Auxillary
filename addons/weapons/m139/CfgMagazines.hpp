@@ -6,6 +6,7 @@ class CfgMagazines {
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
         displayname = "[12th] 1Rnd 40mm HE Shell";
         count = 1;
+        ammo = QGAMMO(40mm_HE);
     };
     class GMAG(3rnd_shell_HE): TCP_1Rnd_40_Shell_HE
     {
@@ -13,6 +14,7 @@ class CfgMagazines {
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
         displayname = "[12th] 3Rnd 40mm HE Shell";
         count = 3;
+        ammo = QGAMMO(40mm_HE);
     };
     class GMAG(40mm_Mine): TCP_1Rnd_40_Shell_HE
     {

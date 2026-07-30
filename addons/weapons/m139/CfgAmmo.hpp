@@ -1,4 +1,11 @@
 class CfgAmmo {
+    class TCP_G_40_HE;
+    class GAMMO(40mm_HE): TCP_G_40_HE {
+        multiSoundHit[] = {"soundHit1",0.34,"soundHit2",0.33,"soundHit3",0.33};
+        soundHit1[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl1.wss",6.16228,1,1500};
+        soundHit2[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl2.wss",6.16228,1,1500};
+        soundHit3[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl3.wss",6.16228,1,1500};
+    };
     class G_40mm_HE;
     class GAMMO(40mm_Mine): G_40mm_HE {
         author = AUTHOR;
@@ -37,11 +44,10 @@ class CfgAmmo {
         minDamageForCamShakeHit = 0.25;
         explosionForceCoef = 1.5;
         explosionTime = 0;
-        multiSoundHit[] = {"soundHit1",0.25,"soundHit2",0.25,"soundHit3",0.25,"soundHit4",0.25};
-        soundHit1[] = {"A3\Sounds_F\arsenal\explosives\Explosion_mini_grenade_01.wss",3.16228,1,1300};
-        soundHit2[] = {"A3\Sounds_F\arsenal\explosives\Explosion_mini_grenade_02.wss",3.16228,1,1300};
-        soundHit3[] = {"A3\Sounds_F\arsenal\explosives\Explosion_mini_grenade_03.wss",3.16228,1,1300};
-        soundHit4[] = {"A3\Sounds_F\arsenal\explosives\Explosion_mini_grenade_04.wss",3.16228,1,1300};
+        multiSoundHit[] = {"soundHit1",0.34,"soundHit2",0.33,"soundHit3",0.33};
+        soundHit1[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl1.wss",6.16228,1,1500};
+        soundHit2[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl2.wss",6.16228,1,1500};
+        soundHit3[] = {"\z\cra\addons\weapons\sounds\explosion\grenade_launcher_expl3.wss",6.16228,1,1500};
         SoundSetExplosion[] = {"MiniGrenade_Exp_SoundSet","MiniGrenade_Tail_SoundSet","Explosion_Debris_SoundSet"};
 
         class CamShakeExplode {
@@ -93,7 +99,7 @@ class CfgAmmo {
 
     class GAMMO(40mm_cluster): GAMMO(40mm_Submunition_Base) {
         submunitionAmmo[] = {QGAMMO(40mm_Cluster_Deploy),12};
-        submunitionConeAngle = 3;
+        submunitionConeAngle = 6;
         submunitionConeType[] = {"poissondisccenter",12};
         submunitionCount = 12;
         submunitionInitSpeed = 77.5;
@@ -110,7 +116,7 @@ class CfgAmmo {
         indirectHit = 1;
         indirectHitRange = 10;
         hit = 10;
-        explosiontime = 3;
+        explosiontime = 6;
         effectsSmoke = "ACE_Incendiary";
         explosionEffects = "ACE_Incendiary";
         fuseDistance = 0;
@@ -120,7 +126,7 @@ class CfgAmmo {
 
     class GAMMO(40mm_incind_cluster): GAMMO(40mm_Submunition_Base) {
         submunitionAmmo[] = {QGAMMO(40mm_incind),12};
-        submunitionConeAngle = 3;
+        submunitionConeAngle = 6;
         submunitionConeType[] = {"poissondisccenter",12};
         submunitionCount = 12;
         submunitionInitSpeed = 77.5;

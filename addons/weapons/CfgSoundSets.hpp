@@ -24,6 +24,11 @@ class CfgSoundSets
 	{
 		soundShaders[] = {"TCP_M6_Closure_SoundShader","CRA_MagnumSilenced_Close","TCP_M6_midShot_SoundShader","TCP_M6_distShot_SoundShader"};
 	};
+	class TCP_M731_Shot_SoundSet;
+	class CRA_M731_SoundSet: TCP_M731_Shot_SoundSet
+	{
+		soundShaders[] = {"TCP_M731_Closure_SoundShader","CRA_M731_Close","CRA_M731_midShot_SoundShader","TCP_M731_distShot_SoundShader"};
+	};
 	class Launcher_RPG32_Shot_SoundSet;
 	class CRA_SPNKR_SoundSet: Launcher_RPG32_Shot_SoundSet
 	{

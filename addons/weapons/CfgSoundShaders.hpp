@@ -20,6 +20,16 @@ class CfgSoundShaders
 	{
 		samples[] = {{QPATHTOF(sounds\magnum\magnum_silenced1.wss),1},{QPATHTOF(sounds\magnum\magnum_silenced2.wss),1},{QPATHTOF(sounds\magnum\magnum_silenced3.wss),1}};
 	};
+	class CRA_M731_Close: CRA_MA37_Close
+	{
+		volume = 1.6;
+		samples[] = {{QPATHTOF(sounds\m731\m731fire_1.wss),1},{QPATHTOF(sounds\m731\m731fire_2.wss),1},{QPATHTOF(sounds\m731\m731fire_3.wss),1}};
+	};
+	class TCP_M731_midShot_SoundShader;
+	class CRA_M731_midShot_SoundShader: TCP_M731_midShot_SoundShader
+	{
+		samples[] = {{QPATHTOF(sounds\m731\m731fire_dist_1.wss),1},{QPATHTOF(sounds\m731\m731fire_dist_2.wss),1}};
+	};
 	class Launcher_RPG32_closeShot_SoundShader;
 	class Launcher_SPNKR_closeShot_SoundShader: Launcher_RPG32_closeShot_SoundShader
 	{
