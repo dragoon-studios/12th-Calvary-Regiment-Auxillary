@@ -12,6 +12,7 @@
 
 #include "..\script_component.hpp"
 
+
 params ["_pos"];
 
 if (isDedicated) exitWith {};

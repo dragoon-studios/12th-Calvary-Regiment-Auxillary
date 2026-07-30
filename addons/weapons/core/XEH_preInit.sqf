@@ -11,3 +11,4 @@ PREP_RECOMPILE_END;
 #include "initsettings.inc.sqf"
 
 ADDON = true;
+

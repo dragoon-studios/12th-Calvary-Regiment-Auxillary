@@ -14,12 +14,6 @@ private _headPos = _unit modelToWorldVisual (
     _unit selectionPosition "head"
 );
 
-// Blood effect
-[_headPos] remoteExec [
-    QFUNC(decapitateBloodFX),
-    0
-];
-// Global CBA event
 [
     QGVAR(decapitated),
     [
