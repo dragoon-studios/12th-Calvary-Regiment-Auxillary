@@ -10,48 +10,53 @@ class UGL_F;
 class CfgWeapons {
 	class GrenadeLauncher;
 	class Throw: GrenadeLauncher {
-		class ThrowMuzzle;
 		muzzles[] += {
-			QGWEAPON(M8_Handflare_White_Muzzle),
-			QGWEAPON(M8_Handflare_Red_Muzzle),
-			QGWEAPON(M8_Handflare_Green_Muzzle),
-			QGWEAPON(M8_Handflare_Blue_Muzzle),
-			QGWEAPON(M8_Handflare_Yellow_Muzzle),
-			QGWEAPON(M8_Handflare_Orange_Muzzle),
-			QGWEAPON(M8_Handflare_Purple_Muzzle),
-			QGWEAPON(M8_Handflare_Pink_Muzzle)
+			QGVAR(M8_Handflare_White_Muzzle),
+			QGVAR(M8_Handflare_Red_Muzzle),
+			QGVAR(M8_Handflare_Green_Muzzle),
+			QGVAR(M8_Handflare_Blue_Muzzle),
+			QGVAR(M8_Handflare_Yellow_Muzzle),
+			QGVAR(M8_Handflare_Orange_Muzzle),
+			QGVAR(M8_Handflare_Purple_Muzzle),
+			QGVAR(M8_Handflare_Pink_Muzzle),
+			QGVAR(M9_HandGrenade_Muzzle)
 		};
-		class GWEAPON(M8_Handflare_White_Muzzle): ThrowMuzzle
+		class ThrowMuzzle;
+		class GVAR(M8_Handflare_White_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_White)};
+			magazines[] = {QGVAR(M8_Handflare_White)};
 		};
-		class GWEAPON(M8_Handflare_Red_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Red_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Red)};
+			magazines[] = {QGVAR(M8_Handflare_Red)};
 		};
-		class GWEAPON(M8_Handflare_Green_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Green_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Green)};
+			magazines[] = {QGVAR(M8_Handflare_Green)};
 		};
-		class GWEAPON(M8_Handflare_Blue_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Blue_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Blue)};
+			magazines[] = {QGVAR(M8_Handflare_Blue)};
 		};
-		class GWEAPON(M8_Handflare_Yellow_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Yellow_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Yellow)};
+			magazines[] = {QGVAR(M8_Handflare_Yellow)};
 		};
-		class GWEAPON(M8_Handflare_Orange_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Orange_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Orange)};
+			magazines[] = {QGVAR(M8_Handflare_Orange)};
 		};
-		class GWEAPON(M8_Handflare_Purple_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Purple_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Purple)};
+			magazines[] = {QGVAR(M8_Handflare_Purple)};
 		};
-		class GWEAPON(M8_Handflare_Pink_Muzzle): ThrowMuzzle
+		class GVAR(M8_Handflare_Pink_Muzzle): ThrowMuzzle
 		{
-			magazines[] = {QGMAG(M8_Handflare_Pink)};
+			magazines[] = {QGVAR(M8_Handflare_Pink)};
+		};
+		class GVAR(M9_HandGrenade_Muzzle): ThrowMuzzle
+		{
+			magazines[] = {QGVAR(M9_HandGrenade)};
 		};
 	};
 };

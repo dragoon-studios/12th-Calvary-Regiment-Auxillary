@@ -242,8 +242,8 @@ class GUNIT(rifleman): GUNIT(Base)
 	displayName = "Rifleman";
 	weapons[] = {QGVAR(ARX12),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(ARX12),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(30rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(30rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(30rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(30rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGVEST(TacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	linkeditemsRespawn[] = {QGVEST(TacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
@@ -254,8 +254,8 @@ class GUNIT(medic): GUNIT(rifleman)
 	backpack = "TKE_AlicePackUCNArmyM_Med";
 	weapons[] = {QGVAR(KMCSMG),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(KMCSMG),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(LMG): GUNIT(rifleman)
 {
@@ -266,8 +266,8 @@ class GUNIT(LMG): GUNIT(rifleman)
 	hiddenSelectionsTextures[] = {"\TKE_Kuiper_Engagements\TKE_Uniform_Revamp\data\TKE_CombatUniPantsFCF_co.paa","\TKE_Kuiper_Engagements\TKE_Uniform_Revamp\data\TKE_CombatUniTopFCF_co.paa","\TKE_Kuiper_Engagements\TKE_Uniform_Revamp\data\TKE_CombatUniExtrasFCF_co.paa"};
 	weapons[] = {QGVAR(LMG),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(LMG),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(100rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(100rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(100rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(100rd_762x51)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGVEST(HeavyTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	linkeditemsRespawn[] = {QGVEST(HeavyTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	uniformClass = QGUNIFORM(Heavy);
@@ -301,8 +301,8 @@ class GUNIT(marksman): GUNIT(rifleman)
 	displayName = "Marksman";
 	weapons[] = {QGVAR(MDD),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(MDD),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(15rd_762x51_BTHP)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(15rd_762x51_BTHP)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(15rd_762x51_BTHP)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(15rd_762x51_BTHP)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGVEST(SniperTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	linkeditemsRespawn[] = {QGVEST(SniperTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
@@ -312,8 +312,8 @@ class GUNIT(sniper): GUNIT(rifleman)
 	displayName = "Sniper";
 	weapons[] = {QGVAR(D06),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(D06),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGVEST(SniperTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	linkeditemsRespawn[] = {QGVEST(SniperTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
@@ -353,8 +353,8 @@ class GUNIT(radiooperator): GUNIT(sql)
 	displayName = "Radio Operator";
 	weapons[] = {QGVAR(KMCSMG),"cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {QGVAR(KMCSMG),"cra_weapon_M6C2","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48Rnd_5x23_Mag)),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(railgun): GUNIT(rifleman)
 {
@@ -363,8 +363,8 @@ class GUNIT(railgun): GUNIT(rifleman)
 	weapons[] = {"TKE_UCNLasRifle","cra_weapon_M6C2","Throw","Put"};
 	RespawnWeapons[] = {"TKE_UCNLasRifle","cra_weapon_M6C2","Throw","Put"};
 	backpack = "B_CombinationUnitRespirator_01_F";
-	magazines[] = {MACRO_REPEAT_5("TKE_Powerpack"),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
-	respawnMagazines[] = {MACRO_REPEAT_5("TKE_Powerpack"),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"OPTRE_M9_Frag","OPTRE_M9_Frag"};
+	magazines[] = {MACRO_REPEAT_5("TKE_Powerpack"),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5("TKE_Powerpack"),MACRO_REPEAT_2("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGVEST(HeavyTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	linkeditemsRespawn[] = {QGVEST(HeavyTacVest),"TKE_Headset","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };

@@ -214,8 +214,8 @@ class GUNIT(rifleman): GUNIT(Base)
     displayName = "Insurgent";
     weapons[] = {QGWEAPON(AK), "Throw", "Put"};
     respawnWeapons[] = {QGWEAPON(AK), "Throw", "Put"};
-    magazines[] = {MACRO_REPEAT_4("30Rnd_762x39_Mag_Green_F"), "HandGrenade", "SmokeShell"};
-    respawnMagazines[] = {MACRO_REPEAT_4("30Rnd_762x39_Mag_Green_F"), "HandGrenade", "SmokeShell"};
+    magazines[] = {MACRO_REPEAT_4("30Rnd_762x39_Mag_Green_F"), "cra_weapons_grenades_M9_HandGrenade", "SmokeShell"};
+    respawnMagazines[] = {MACRO_REPEAT_4("30Rnd_762x39_Mag_Green_F"), "cra_weapons_grenades_M9_HandGrenade", "SmokeShell"};
     linkedItems[] = {QGHELMET(shemag), QGVEST(acla), "ItemMap", "ItemWatch"};
     linkedItemsRespawn[] = {QGHELMET(shemag), QGVEST(acla), "ItemMap", "ItemWatch"};
 };
@@ -235,6 +235,6 @@ class GUNIT(sniper): GUNIT(rifleman)
     displayName = "Sniper";
     weapons[] = {QGWEAPON(cbs), "Throw", "Put"};
     respawnWeapons[] = {QGWEAPON(cbs), "Throw", "Put"};
-    magazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"), "HandGrenade", "SmokeShell"};
-    respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"), "HandGrenade", "SmokeShell"};
+    magazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"), "cra_weapons_grenades_M9_HandGrenade", "SmokeShell"};
+    respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"), "cra_weapons_grenades_M9_HandGrenade", "SmokeShell"};
 };

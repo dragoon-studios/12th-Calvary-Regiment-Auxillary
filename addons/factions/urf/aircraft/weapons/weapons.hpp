@@ -17,7 +17,7 @@ class GVAR(Pelican_Cannon): ACE_gatling_20mm_Comanche
 	};
 	class manual: CannonCore
 	{
-		displayName="[SOB] Pelican Main Cannons";
+		displayName="Pelican Main Cannons";
 		autoFire=1;
 		sounds[]=
 		{
@@ -123,7 +123,7 @@ class GVAR(Pelican_Dumbrocket_Weapon): LMG_RCWS
 	{
 		class StandardSound
 		{
-			soundSetShot[] = {"Launcher_MRAWS_Shot_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
+			soundSetShot[] = {"CRA_SPNKR_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
 		};
 		reloadTime=0.5;
 		dispersion = 0.12;
@@ -135,7 +135,7 @@ class GVAR(Pelican_Dumbrocket_Weapon): LMG_RCWS
 	{
 		class StandardSound
 		{
-			soundSetShot[] = {"Launcher_MRAWS_Shot_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
+			soundSetShot[] = {"CRA_SPNKR_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
 		};
 		reloadTime=0.5;
 		dispersion = 0.12;
@@ -147,7 +147,7 @@ class GVAR(Pelican_Dumbrocket_Weapon): LMG_RCWS
 	{
 		class StandardSound
 		{
-			soundSetShot[] = {"Launcher_MRAWS_Shot_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
+			soundSetShot[] = {"CRA_SPNKR_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
 		};
 		reloadTime=0.5;
 		dispersion = 0.12;
@@ -159,7 +159,7 @@ class GVAR(Pelican_Dumbrocket_Weapon): LMG_RCWS
 	{
 		class StandardSound
 		{
-			soundSetShot[] = {"Launcher_MRAWS_Shot_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
+			soundSetShot[] = {"CRA_SPNKR_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
 		};
 		reloadTime=0.5;
 		dispersion = 0.12;
@@ -171,7 +171,7 @@ class GVAR(Pelican_Dumbrocket_Weapon): LMG_RCWS
 	{
 		class StandardSound
 		{
-			soundSetShot[] = {"Launcher_MRAWS_Shot_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
+			soundSetShot[] = {"CRA_SPNKR_SoundSet","Launcher_MRAWS_Tail_SoundSet"};
 		};
 		reloadTime = 0.1;
 		dispersion = 0.12;

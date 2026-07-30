@@ -25,7 +25,13 @@ class CfgWeapons {
 		class Single_Medium_Optics;
 		class FullAuto_Close_Optics;
 	};
-	class TCP_arifle_MA40;
+	class TCP_arifle_MA40: Rifle_Base_F {
+		class FullAuto;
+		class FullAuto_Close_Optics;
+		class Single;
+		class Single_Close_Optics;
+		class Single_Medium_Optics;
+	};
 	class TCP_arifle_MA40_GL: TCP_arifle_MA40 {
 		class M301;
 	};
@@ -54,22 +60,55 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 		};
 		class FullAuto:FullAuto
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Close_Optics:Single_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Medium_Optics:Single_Medium_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto_Close_Optics:FullAuto_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 		};
 	};
@@ -95,27 +134,74 @@ class CfgWeapons {
 				QGMAGWELL(3rnd_40mm_smoke),
 				QGMAGWELL(3rnd_40mm_smoke_impact)
 			};
+			class StandardSound
+			{
+			begin1[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire01.wss",1.1,1.8,200};
+			begin2[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire02.wss",1.1,1.8,200};
+			begin3[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire03.wss",1.1,1.8,200};
+			begin4[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire04.wss",1.1,1.8,200};
+			begin5[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire05.wss",1.1,1.8,200};
+			begin6[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire06.wss",1.1,1.8,200};
+			begin7[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire07.wss",1.1,1.8,200};
+			begin8[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire08.wss",1.1,1.8,200};
+			begin9[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire09.wss",1.1,1.8,200};
+			begin10[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire10.wss",1.1,1.8,200};
+			soundBegin[] = {"begin1",0.1,"begin2",0.1,"begin3",0.1,"begin4",0.1,"begin5",0.1,"begin6",0.1,"begin7",0.1,"begin8",0.1,"begin9",0.1,"begin10",0.1};
+			};
 		};
 		class Single:Single
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 		};
 		class FullAuto:FullAuto
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_MA5C_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Close_Optics:Single_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Medium_Optics:Single_Medium_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto_Close_Optics:FullAuto_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
 			};
 		};
 	};
@@ -129,6 +215,61 @@ class CfgWeapons {
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
+		class Single:Single
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto:FullAuto
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Close_Optics:Single_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Medium_Optics:Single_Medium_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto_Close_Optics:FullAuto_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
 	};
 	class GWEAPON(MA40_GL): TCP_arifle_MA40_GL
 	{
@@ -140,6 +281,61 @@ class CfgWeapons {
 		magazines[] = {QGMAG(15rd_762x51)};
 		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
 		cra_logistics_arsenals_whitelists[] = {"UNSC"};
+		class Single:Single
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto:FullAuto
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Close_Optics:Single_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class Single_Medium_Optics:Single_Medium_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
+		class FullAuto_Close_Optics:FullAuto_Close_Optics
+		{
+			class SilencedSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+			};
+		};
 		class M301: M301
 		{
 			magazines[] = {QGMAG(1rnd_shell_HE)};
@@ -151,6 +347,20 @@ class CfgWeapons {
 				QGMAGWELL(40mm_smoke_impact),
 				QGMAGWELL(3rnd_40mm_smoke),
 				QGMAGWELL(3rnd_40mm_smoke_impact)
+			};
+			class StandardSound
+			{
+			begin1[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire01.wss",1.1,1.8,200};
+			begin2[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire02.wss",1.1,1.8,200};
+			begin3[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire03.wss",1.1,1.8,200};
+			begin4[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire04.wss",1.1,1.8,200};
+			begin5[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire05.wss",1.1,1.8,200};
+			begin6[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire06.wss",1.1,1.8,200};
+			begin7[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire07.wss",1.1,1.8,200};
+			begin8[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire08.wss",1.1,1.8,200};
+			begin9[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire09.wss",1.1,1.8,200};
+			begin10[] = {"\z\cra\addons\weapons\sounds\gl\grenade_launcher_fire10.wss",1.1,1.8,200};
+			soundBegin[] = {"begin1",0.1,"begin2",0.1,"begin3",0.1,"begin4",0.1,"begin5",0.1,"begin6",0.1,"begin7",0.1,"begin8",0.1,"begin9",0.1,"begin10",0.1};
 			};
 		};
 	};

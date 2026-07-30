@@ -218,8 +218,8 @@ class GUNIT(rifleman): GUNIT(Base)
 	displayName = "Ranger";
 	weapons[] = {QGVAR(HR12),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(HR12),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51_BTHP)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51_BTHP)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51_BTHP)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51_BTHP)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGHELMET(cowboy),QGVEST(ranger),"TKE_ReconNVGFCF","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(cowboy),QGVEST(ranger),"TKE_ReconNVGFCF","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
@@ -254,8 +254,8 @@ class GUNIT(enforcer): GUNIT(rifleman)
 
 	weapons[] = {QGVAR(HunterShotgun),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(HunterShotgun),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGHELMET(cowboy),QGVEST(ranger_webbing),"TKE_ReconNVGFCF","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(cowboy),QGVEST(ranger_webbing),"TKE_ReconNVGFCF","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
@@ -267,8 +267,8 @@ class GUNIT(oppressor): GUNIT(rifleman)
 	displayName = "Oppressor";
 	weapons[] = {QGWEAPON(M6J),"Throw","Put"};
 	respawnWeapons[] = {QGWEAPON(M6J),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(specialist): GUNIT(rifleman)
 {
@@ -279,8 +279,8 @@ class GUNIT(specialist): GUNIT(rifleman)
 	backpack = "B_Kitbag_cbr_Para_5_F";
 	weapons[] = {QGWEAPON(M6J),"launch_RPG7_F","Throw","Put"};
 	respawnWeapons[] = {QGWEAPON(M6J),"launch_RPG7_F","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(raider): GUNIT(rifleman)
 {
@@ -290,8 +290,8 @@ class GUNIT(raider): GUNIT(rifleman)
 	displayName = "Raider";
 	weapons[] = {QGWEAPON(MA37),"Throw","Put"};
 	respawnWeapons[] = {QGWEAPON(MA37),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(gunslinger): GUNIT(rifleman)
 {
@@ -301,6 +301,6 @@ class GUNIT(gunslinger): GUNIT(rifleman)
 	displayName = "Gunslinger";
 	weapons[] = {QGWEAPON(M6G2),"Throw","Put"};
 	respawnWeapons[] = {QGWEAPON(M6G2),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };

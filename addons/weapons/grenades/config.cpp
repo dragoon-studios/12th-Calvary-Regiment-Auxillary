@@ -11,6 +11,8 @@ class CfgPatches {
         };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
+            "A3_Weapons_F",
+            "ace_explosives"
         };
         skipWhenMissingDependencies = 1;
         VERSION_CONFIG;

@@ -28,8 +28,8 @@ class GUNIT(Base): O_Soldier_base_F
 	};
 	weapons[] = {QGVAR(MA5A),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(MA5A),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	CBA_vestList[] = {"",0.2,QGVEST(medium),1,"V_TacVest_blk",1};
 	class HitPoints: HitPoints
 	{
@@ -258,8 +258,8 @@ class GUNIT(radio): GUNIT(rifleman)
 	backpack = "TCP_B_Rifleman_5_ANPRC171_Olive";
 	weapons[] = {"TCP_arifle_M6J","Throw","Put"};
 	respawnWeapons[] = {"TCP_arifle_M6J","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(autorifleman): GUNIT(rifleman)
 {
@@ -269,8 +269,8 @@ class GUNIT(autorifleman): GUNIT(rifleman)
 	displayName = "Autorifleman";
 	weapons[] = {"TCP_LMG_M731","Throw","Put"};
 	respawnWeapons[] = {"TCP_LMG_M731","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	backpack = "TCP_B_Autorifleman_1_M43_Medium_Rucksack_Assault_M2_Buttpack_Olive";
 };
 class GUNIT(marksman): GUNIT(rifleman)
@@ -281,8 +281,8 @@ class GUNIT(marksman): GUNIT(rifleman)
 	displayName = "Marksman";
 	weapons[] = {QGVAR(M392),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(M392),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(15rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(lightat): GUNIT(rifleman)
 {
@@ -334,8 +334,8 @@ class GUNIT(sniper): GUNIT(rifleman)
 	displayName = "Sniper";
 	weapons[] = {QGVAR(SRS99AM),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(SRS99AM),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"HandGrenade","HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"HandGrenade","HandGrenade"};
+	magazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_4rd_127x99"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	backpack = "TCP_B_Sniper_2_Green";
 };
 class GUNIT(medic): GUNIT(rifleman)

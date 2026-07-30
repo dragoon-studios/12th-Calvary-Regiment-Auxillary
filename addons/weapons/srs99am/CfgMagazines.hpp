@@ -27,6 +27,7 @@ class CfgMagazines {
     {
         displayname = "[12th] 12.7x99mm 4Rnd Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(127x99_Ball);
     };
     class GMAG(4rd_127x99_Green): GMAG(4rd_127x99)
     {
@@ -34,7 +35,7 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
-        ammo = "TCP_B_127x99_Ball_Tracer_Green";
+        ammo = QGAMMO(127x99_Ball_Tracer_Green);
     };
     class GMAG(4rd_127x99_Red): GMAG(4rd_127x99)
     {
@@ -42,7 +43,7 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Red)";
-        ammo = "TCP_B_127x99_Ball_Tracer_Red";
+        ammo = QGAMMO(127x99_Ball_Tracer_Red);
     };
     class GMAG(4rd_127x99_Yellow): GMAG(4rd_127x99)
     {
@@ -50,12 +51,21 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Yellow)";
-        ammo = "TCP_B_127x99_Ball_Tracer_Yellow";
+        ammo = QGAMMO(127x99_Ball_Tracer_Yellow);
+    };
+    class GMAG(4rd_127x99_DIM): GMAG(4rd_127x99_Yellow)
+    {
+        displayname = "[12th] 12.7x99mm 4Rnd Mag (DIM)";
+        lastRoundsTracer = 4;
+        tracersEvery = 1;
+        displayNameShort = "Tracer (DIM)";
+        ammo = QGAMMO(127x99_Ball_Tracer_DIM);
     };
     class GMAG(4rd_127x99_APFSDS): TCP_4Rnd_127x99_Mag_APFSDS
     {
         displayname = "[12th] 12.7x99mm 4Rnd APFSDS Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(127x99_APFSDS);
     };
     class GMAG(4rd_127x99_APFSDS_Green): GMAG(4rd_127x99_APFSDS)
     {
@@ -63,24 +73,33 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
-        ammo = "TCP_B_127x99_APFSDS_Tracer_Green";
+        ammo = QGAMMO(127x99_APFSDS_Tracer_Green);
     };
     class GMAG(4rd_127x99_APFSDS_Red): GMAG(4rd_127x99_APFSDS_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd APFSDS Mag (Red)";
         displayNameShort = "Tracer (Red)";
-        ammo = "TCP_B_127x99_APFSDS_Tracer_Red";
+        ammo = QGAMMO(127x99_APFSDS_Tracer_Red);
     };
     class GMAG(4rd_127x99_APFSDS_Yellow): GMAG(4rd_127x99_APFSDS_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd APFSDS Mag (Yellow)";
         displayNameShort = "Tracer (Yellow)";
-        ammo = "TCP_B_127x99_APFSDS_Tracer_Yellow";
+        ammo = QGAMMO(127x99_APFSDS_Tracer_Yellow);
+    };
+    class GMAG(4rd_127x99_APFSDS_DIM): GMAG(4rd_127x99_APFSDS_Yellow)
+    {
+        displayname = "[12th] 12.7x99mm 4Rnd APFSDS Mag (DIM)";
+        lastRoundsTracer = 4;
+        tracersEvery = 1;
+        displayNameShort = "Tracer (DIM)";
+        ammo = QGAMMO(127x99_APFSDS_Tracer_DIM);
     };
     class GMAG(4rd_127x99_HEAP): TCP_4Rnd_127x99_Mag_HEAP
     {
         displayname = "[12th] 12.7x99mm 4Rnd HEAP Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(127x99_HEAP);
     };
     class GMAG(4rd_127x99_HEAP_Green): GMAG(4rd_127x99_HEAP)
     {
@@ -88,24 +107,33 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
-        ammo = "TCP_B_127x99_HEAP_Tracer_Green";
+        ammo = QGAMMO(127x99_HEAP_Tracer_Green);
     };
     class GMAG(4rd_127x99_HEAP_Red): GMAG(4rd_127x99_HEAP_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd HEAP Mag (Red)";
         displayNameShort = "Tracer (Red)";
-        ammo = "TCP_B_127x99_HEAP_Tracer_Red";
+        ammo = QGAMMO(127x99_HEAP_Tracer_Red);
     };
     class GMAG(4rd_127x99_HEAP_Yellow): GMAG(4rd_127x99_HEAP_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd HEAP Mag (Yellow)";
         displayNameShort = "Tracer (Yellow)";
-        ammo = "TCP_B_127x99_HEAP_Tracer_Yellow";
+        ammo = QGAMMO(127x99_HEAP_Tracer_Yellow);
+    };
+    class GMAG(4rd_127x99_HEAP_DIM): GMAG(4rd_127x99_HEAP_Yellow)
+    {
+        displayname = "[12th] 12.7x99mm 4Rnd HEAP Mag (DIM)";
+        lastRoundsTracer = 4;
+        tracersEvery = 1;
+        displayNameShort = "Tracer (DIM)";
+        ammo = QGAMMO(127x99_HEAP_Tracer_DIM);
     };
     class GMAG(4rd_127x99_HVAP): TCP_4Rnd_127x99_Mag_HVAP
     {
         displayname = "[12th] 12.7x99mm 4Rnd HVAP Mag";
         cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(127x99_HVAP);
     };
     class GMAG(4rd_127x99_HVAP_Green): GMAG(4rd_127x99_HVAP)
     {
@@ -113,18 +141,26 @@ class CfgMagazines {
         lastRoundsTracer = 4;
         tracersEvery = 1;
         displayNameShort = "Tracer (Green)";
-        ammo = "TCP_B_127x99_HVAP_Tracer_Green";
+        ammo = QGAMMO(127x99_HVAP_Tracer_Green);
     };
     class GMAG(4rd_127x99_HVAP_Red): GMAG(4rd_127x99_HVAP_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd HVAP Mag (Red)";
         displayNameShort = "Tracer (Red)";
-        ammo = "TCP_B_127x99_HVAP_Tracer_Red";
+        ammo = QGAMMO(127x99_HVAP_Tracer_Red);
     };
     class GMAG(4rd_127x99_HVAP_Yellow): GMAG(4rd_127x99_HVAP_Green)
     {
         displayname = "[12th] 12.7x99mm 4Rnd HVAP Mag (Yellow)";
         displayNameShort = "Tracer (Yellow)";
-        ammo = "TCP_B_127x99_HVAP_Tracer_Yellow";
+        ammo = QGAMMO(127x99_HVAP_Tracer_Yellow);
+    };
+    class GMAG(4rd_127x99_HVAP_DIM): GMAG(4rd_127x99_HVAP_Yellow)
+    {
+        displayname = "[12th] 12.7x99mm 4Rnd HVAP Mag (DIM)";
+        lastRoundsTracer = 4;
+        tracersEvery = 1;
+        displayNameShort = "Tracer (DIM)";
+        ammo = QGAMMO(127x99_HVAP_Tracer_DIM);
     };
 };

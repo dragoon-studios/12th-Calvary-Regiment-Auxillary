@@ -19,6 +19,8 @@ class CfgPatches {
     };
 };
 
+#include "CfgSoundSets.hpp"
+#include "CfgSoundShaders.hpp"
 #include "CfgMagazineWells.hpp"
 #include "CfgMagazines.hpp"
 #include "CfgWeapons.hpp"

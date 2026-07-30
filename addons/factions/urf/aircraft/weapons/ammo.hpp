@@ -8,6 +8,7 @@
 		aiAmmoUsageFlags = 960;
 		CraterEffects = "DeminingExplosiveCrater";
         explosive = 0.1;
+		SoundSetExplosion[] = {"CRA_RocketExp_SoundSet","RocketsMedium_Tail_SoundSet","Explosion_Debris_SoundSet"};
 	};
     class GVAR(Pelican_Cannon_Heavy_Ammo): GVAR(Pelican_Cannon_Light_Ammo)
     {
@@ -17,6 +18,7 @@
         indirecthitRange = 1.5;
         aiAmmoUsageFlags = "256";
         effectfly = "CRA_Rocket_effect_Yellow_fly";
+		SoundSetExplosion[] = {"CRA_RocketExp_SoundSet","RocketsMedium_Tail_SoundSet","Explosion_Debris_SoundSet"};
     };
 
 	class B_30mm_AP_Tracer_Green;
@@ -49,6 +51,7 @@
         submunitionInitialOffset[] = {0,0,-0.2};
         submunitionAmmo = "ammo_Penetrator_105mm";
         effectfly = "CRA_Rocket_effect_Red_fly";
+		SoundSetExplosion[] = {"CRA_RocketExp_SoundSet","RocketsMedium_Tail_SoundSet","Explosion_Debris_SoundSet"};
         model = "\A3\weapons_f_tank\Launchers\VORONA\Vorona_missile_he_fly.p3d";
 
 		class CamShakeExplode
@@ -133,6 +136,7 @@
 		missileLockCone	= 180;
 		weaponLockDelay = 0.5;
         aiAmmoUsageFlags = "256";
+		SoundSetExplosion[] = {"CRA_RocketExp_SoundSet","RocketsMedium_Tail_SoundSet","Explosion_Debris_SoundSet"};
 		class Components: Components
 		{
 			class SensorsManagerComponent

@@ -27,22 +27,22 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"TCP_M392_Shot_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_M392_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_Battlerifle_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_M392_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
 			};
 		};
 		class FullAuto: FullAuto
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"TCP_M392_Shot_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_M392_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
-				soundSetShot[] = {"OPTRE_Battlerifle_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_M392_SoundSet","TCP_M392_tail_SoundSet","TCP_M392_InteriorTail_SoundSet"};
 			};
 		};
 	};

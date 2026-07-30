@@ -455,7 +455,6 @@ class Magazines {
     MACRO_WHITELIST(TCP_M21_SmokeRed);
     MACRO_WHITELIST(TCP_M21_Smoke);
     MACRO_WHITELIST(TCP_M21_SmokeYellow);
-    MACRO_WHITELIST(TCP_M9R_Frag);
     MACRO_WHITELIST(Chemlight_blue);
     MACRO_WHITELIST(Chemlight_green);
     MACRO_WHITELIST(ACE_Chemlight_HiWhite);
