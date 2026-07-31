@@ -256,10 +256,10 @@ class GUNIT(radio): GUNIT(rifleman)
 	author = AUTHOR;
 	displayName = "Radio Operator";
 	backpack = "TCP_B_Rifleman_5_ANPRC171_Olive";
-	weapons[] = {"TCP_arifle_M6J","Throw","Put"};
-	respawnWeapons[] = {"TCP_arifle_M6J","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_36Rnd_127x30_Mag"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	weapons[] = {"cra_weapon_M6J","Throw","Put"};
+	respawnWeapons[] = {"cra_weapon_M6J","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_8Rnd_127x30_46"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };
 class GUNIT(autorifleman): GUNIT(rifleman)
 {
@@ -267,10 +267,10 @@ class GUNIT(autorifleman): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Autorifleman";
-	weapons[] = {"TCP_LMG_M731","Throw","Put"};
-	respawnWeapons[] = {"TCP_LMG_M731","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_4("TCP_100Rnd_762x51_Mag_Green"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	weapons[] = {"cra_weapon_M731","Throw","Put"};
+	respawnWeapons[] = {"cra_weapon_M731","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4("cra_mag_200rd_762x51"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_4("cra_mag_200rd_762x51"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	backpack = "TCP_B_Autorifleman_1_M43_Medium_Rucksack_Assault_M2_Buttpack_Olive";
 };
 class GUNIT(marksman): GUNIT(rifleman)
@@ -310,10 +310,10 @@ class GUNIT(at): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Rifleman (AT)";
-	weapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
-	respawnWeapons[] = {QGVAR(MA5A),"OPTRE_M41_SSR","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT"};
+	weapons[] = {QGVAR(MA5A),"cra_weapon_spnkr","Throw","Put"};
+	respawnWeapons[] = {QGVAR(MA5A),"cra_weapon_spnkr","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_mag_Twin_HE"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_mag_Twin_HE"};
 	backpack = QGBACKPACK(at_predef);
 };
 class GUNIT(aa): GUNIT(at)
@@ -323,8 +323,8 @@ class GUNIT(aa): GUNIT(at)
 	author = AUTHOR;
 	displayName = "AA Specialist";
 	backpack = QGBACKPACK(aa_predef);
-	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT_G_AA"};
-	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"OPTRE_M41_Twin_HEAT_G_AA"};
+	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_mag_Twin_HEAT_G_AA"};
+	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_mag_Twin_HEAT_G_AA"};
 };
 class GUNIT(sniper): GUNIT(rifleman)
 {
@@ -352,10 +352,10 @@ class GUNIT(grenadier): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Grenadier";
-	weapons[] = {"TCP_launch_M319","Throw","Put"};
-	respawnWeapons[] = {"TCP_launch_M319","Throw","Put"};
-	magazines[] = {MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE"),MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE")};
-	respawnMagazines[] = {MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE"),MACRO_REPEAT_8("TCP_1Rnd_40_Shell_HE")};
+	weapons[] = {"cra_weapon_m319","Throw","Put"};
+	respawnWeapons[] = {"cra_weapon_m319","Throw","Put"};
+	magazines[] = {MACRO_REPEAT_8("cra_mag_1rnd_shell_HE"),MACRO_REPEAT_8("cra_mag_1rnd_shell_HE")};
+	respawnMagazines[] = {MACRO_REPEAT_8("cra_mag_1rnd_shell_HE"),MACRO_REPEAT_8("cra_mag_1rnd_shell_HE")};
 	backpack = "TCP_B_Grenadier_2_Olive";
 };
 class GUNIT(squadleader): GUNIT(rifleman)

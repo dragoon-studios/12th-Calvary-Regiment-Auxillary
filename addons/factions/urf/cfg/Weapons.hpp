@@ -19,16 +19,19 @@ class GVAR(MA5A): OPTRE_MA5A
 		};
     };
 };
-class OPTRE_MA32GL;
-class GVAR(MA32GL): OPTRE_MA32GL
+class cra_weapon_MA37_GL;
+class GVAR(MA32GL): cra_weapon_MA37_GL
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
     displayName="MA3A ICWS 7.62mm w/ M320";
     baseWeapon=QGVAR(MA32GL);
-    magazines[] = {QGMAG(15rd_762x51)};
-    magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(30rd_762x51),QGMAGWELL(32rd_762x51),QGMAGWELL(36rd_762x51)};
+    model = "\OPTRE_Weapons\AR\MA5AGL.p3d";
+    hiddenSelections[] = {"camo","camo1","camo2"};
+    hiddenSelectionsTextures[] = {"optre_weapons\ar\data\weapon_co.paa","optre_weapons\ar\data\smartlink_co.paa","optre_weapons\ar\data\cover_co.paa"};
+    handAnim[] = {"OFP2_ManSkeleton","\OPTRE_Weapons\AR\data\anim\optre_ma5b_new.rtm","Spartan_ManSkeleton","\OPTRE_Weapons\AR\data\anim\optre_ma5b_new_spartan.rtm"};
+    reloadAction = "GestureReloadMA5";
     class LinkedItems {
         class LinkedItemsOptic {
             slot = "CowsSlot";
@@ -40,15 +43,13 @@ class GVAR(MA32GL): OPTRE_MA32GL
         };
     };
 };
-class TCP_srifle_M392;
-class GVAR(M392): TCP_srifle_M392
+class cra_weapon_m392;
+class GVAR(M392): cra_weapon_m392
 {
     author=AUTHOR;
     scope=1;
     scopeArsenal=1;
     displayName="M392 DMR 7.62mm";
-    magazineWell[] = {QGMAGWELL(15rd_762x51)};
-    magazines[] = {QGMAG(15rd_762x51)};
 	class LinkedItems {
 		class LinkedItemsOptic {
 			slot = "CowsSlot";
@@ -68,14 +69,12 @@ class GVAR(M392): TCP_srifle_M392
         };
 	};
 };
-class TCP_srifle_SRS99;
-class GVAR(SRS99AM): TCP_srifle_SRS99
+class cra_weapon_srs99am;
+class GVAR(SRS99AM): cra_weapon_srs99am
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
-    baseWeapon=QGVAR(SRS99AM);
-	magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
 	class LinkedItems {
 		class LinkedItemsOptic {
 			slot = "CowsSlot";
@@ -87,15 +86,13 @@ class GVAR(SRS99AM): TCP_srifle_SRS99
         };
     };
 };
-class TCP_srifle_VK78;
-class GVAR(VK78): TCP_srifle_VK78
+class cra_weapon_vk78;
+class GVAR(VK78): cra_weapon_vk78
 {
     author=AUTHOR;
     scope=2;
     scopeArsenal=1;
     baseWeapon=QGVAR(VK78);
-    magazineWell[] = {QGMAGWELL(20Rnd_65x48)};
-    magazines[] = {QGMAG(20Rnd_65x48),QGMAG(20Rnd_65x48_Red)};
     class LinkedItems {
         class LinkedItemsOptic {
             slot = "CowsSlot";
