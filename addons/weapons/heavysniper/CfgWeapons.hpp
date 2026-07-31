@@ -66,7 +66,7 @@ class CfgWeapons {
 	{
 		scope = 2;
 		author = AUTHOR;
-		displayName = "CBS-Prototype 9 12.7mm";
+		displayName = "[12th] CBS-Prototype 9 12.7mm";
 		class WeaponSlotsInfo
 		{
 			allowedSlots[] = {901};
@@ -169,14 +169,6 @@ class CfgWeapons {
 			maxRangeProbab = 0.3;
 			aiRateOfFire = 7;
 			aiRateOfFireDistance = 1000;
-		};
-
-		class GunParticles {
-			class FirstEffect {
-				effectName=QGVAR(nt_smoke);
-				directionName = "Konec hlavne";
-				positionName = "Usti hlavne";
-			};
 		};
 	};
 };

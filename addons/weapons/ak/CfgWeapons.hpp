@@ -61,7 +61,7 @@ class CfgWeapons {
 		model=QPATHTOF(data\halo_ak47.p3d);
 		hiddenSelectionsMaterials[] = {};
 		selectionfireanim="muzzleFlash";
-		displayName = "BR-74 7.62mm";
+		displayName = "[12th] AK-140 7.62mm";
 		picture = "\A3\Weapons_F_Exp\Rifles\AK12\Data\UI\icon_arifle_AK12_F_X_CA.paa";
 		baseWeapon = QGWEAPON(AK);
 	    reloadAction = QGVAR(Reload);
