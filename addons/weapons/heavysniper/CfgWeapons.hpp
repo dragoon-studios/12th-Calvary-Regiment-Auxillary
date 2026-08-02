@@ -92,6 +92,7 @@ class CfgWeapons {
 				};
 			};
 		};
+		magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
 		baseWeapon = QGWEAPON(cbs);
 		selectionfireanim="muzzleFlash";
 		model = QPATHTOF(data\halo_sniper.p3d);
@@ -103,7 +104,6 @@ class CfgWeapons {
 		ace_overheating_mrbs = 100000;
 		handAnim[] = {"OFP2_ManSkeleton","\OPTRE_Weapons\M58S\data\anims\M58_handanim.rtm"};
 		reloadAction = "TCP_GestureReloadSRS99";
-		magazineWell[] = {"cra_magwell_4rd_127x99","cra_magwell_srs99am"};
 		class LinkedItems
 		{
 			class LinkedItemsOptic

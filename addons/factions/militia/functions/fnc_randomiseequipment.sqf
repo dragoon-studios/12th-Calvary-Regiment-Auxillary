@@ -52,7 +52,25 @@ private _uniform = [
 	"TKE_CIVOutfit3_U_B",
 	"TKE_CombatShirtMPDF_U_B",
 	"TKE_FCFSweaterMPDF_U_B",
-	"cra_factions_civ_uniform_Jacket_orange"
+	"cra_factions_civ_uniform_Jacket_orange",
+	"OPTRE_Ins_ER_rolled_jean_orca",
+	"OPTRE_Ins_ER_rolled_OD_blknblu",
+	"OPTRE_Ins_ER_rolled_OD_crimson",
+	"OPTRE_Ins_ER_rolled_surplus_black",
+	"OPTRE_Ins_ER_rolled_surplus_crimson",
+	"TKE_CIVOutfit3TanBlack_U_B",
+	"TKE_CIVOutfit1Smelvin_U_B",
+	"TCP_U_B_CBUU_TShirt_Tucked_Bloused_Olive",
+	"TCP_U_B_CBUU_TShirt_Tucked_Gloves_Bloused_Olive",
+	"TCP_U_B_CBUU_TShirt_Untucked_Bloused_Olive",
+	"TCP_U_B_CBUU_TShirt_Untucked_Woodland",
+	"TKE_CIVOutfit3Grey_U_B",
+	"TKE_FCFSweaterV2_U_B",
+	"TKE_FCFSweater_U_B",
+	"TKE_CombatShirtArmy_U_B",
+	"TKE_SweaterUCFN_U_B",
+	"TKE_CombatShirt_U_B",
+	"U_I_L_Uniform_01_tshirt_black_F"
 ];
 private _vest = [
 	"WOLFoT_TcP_Militia_Flak_Armor_S_OD",

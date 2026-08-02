@@ -50,8 +50,8 @@ class GUNIT(bandit_2): I_C_Soldier_Bandit_2_F
     side = 0;
     faction = QEGVAR(faction,vfs);
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
-    weapons[] = {"cra_weapon_m7","launch_RPG7_F","Throw","Put"};
-    respawnWeapons[] = {"cra_weapon_m7","launch_RPG7_F","Throw","Put"};
+    weapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
+    respawnWeapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
     magazines[] = {"cra_mag_32rd_762x51","cra_mag_32rd_762x51","RPG7_F"};
     respawnMagazines[] = {"cra_mag_32rd_762x51","cra_mag_32rd_762x51","RPG7_F"};
     headgearList[] = {
@@ -427,8 +427,8 @@ class GUNIT(Para_5): I_C_Soldier_Para_5_F
     scopeCurator = 2;
     side = 0;
     faction = QEGVAR(faction,vfs);
-    weapons[] = {"cra_weapon_m7","launch_RPG7_F","Throw","Put"};
-    respawnWeapons[] = {"cra_weapon_m7","launch_RPG7_F","Throw","Put"};
+    weapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
+    respawnWeapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
     magazines[] = {"cra_mag_60Rnd_5x23_Mag","cra_mag_60Rnd_5x23_Mag","TCP_M9I_Frag","RPG7_F"};
     respawnMagazines[] = {"cra_mag_60Rnd_5x23_Mag","cra_mag_60Rnd_5x23_Mag","TCP_M9I_Frag","RPG7_F"};
     headgearList[] = {

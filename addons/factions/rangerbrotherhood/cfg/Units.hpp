@@ -277,8 +277,8 @@ class GUNIT(specialist): GUNIT(rifleman)
 	author = AUTHOR;
 	displayName = "Specialist";
 	backpack = "B_Kitbag_cbr_Para_5_F";
-	weapons[] = {QGWEAPON(M6J),"launch_RPG7_F","Throw","Put"};
-	respawnWeapons[] = {QGWEAPON(M6J),"launch_RPG7_F","Throw","Put"};
+	weapons[] = {QGWEAPON(M6J),QGWEAPON(rpg7),"Throw","Put"};
+	respawnWeapons[] = {QGWEAPON(M6J),QGWEAPON(rpg7),"Throw","Put"};
 	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 };

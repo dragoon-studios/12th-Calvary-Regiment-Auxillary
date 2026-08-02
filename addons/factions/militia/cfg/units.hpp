@@ -193,6 +193,22 @@ class GUNIT(Base): O_Soldier_base_F
 		};
 	};
 	BASICMEDICAL;
+	headgearList[] = {
+		"",2,
+		"H_FakeHeadgear_Syndikat_F",5,
+		"TKE_CIVHatNRBlack",1,
+		"TKE_CIVHatNRGrey",1,
+		"WOLFoT_TcP_Militia_DCH_Wild",1,
+		"WOLFoT_TcP_Militia_DCH_Stalker",1,
+		"WOLFoT_TcP_Ins_Rebel_DCH_Stalker",1,
+		"WOLFoT_TcP_Militia_DCH_Revian",1,
+		"WOLFoT_TcP_Militia_DCH_Splinter",1,
+		"WOLFoT_TcP_Militia_DCH_BR",1,
+		"WOLFoT_TcP_Militia_DCH_Epsilon2",1,
+		"WOLFoT_TcP_Militia_DCH_OD",1,
+		"TKE_HeadsetGrey",1,
+		"TKE_BoonieHatHSFCF",1
+	};
 };
 class GUNIT(rifleman): GUNIT(Base)
 {
@@ -202,4 +218,56 @@ class GUNIT(rifleman): GUNIT(Base)
 	RespawnWeapons[] = {QGWEAPON(greaser),"Throw","Put"};
 	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+};
+class GUNIT(sniper): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Assassin";
+	weapons[] = {QGWEAPON(cbs),"Throw","Put"};
+	RespawnWeapons[] = {QGWEAPON(cbs),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+};
+class GUNIT(shotgunner): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Shotgunner";
+	weapons[] = {QGWEAPON(m45),"Throw","Put"};
+	RespawnWeapons[] = {QGWEAPON(m45),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+};
+class GUNIT(medic): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Bonesetter";
+	weapons[] = {QGWEAPON(greaser_short),"Throw","Put"};
+	RespawnWeapons[] = {QGWEAPON(greaser_short),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+};
+class GUNIT(AT): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Rocketman";
+	weapons[] = {QGWEAPON(greaser_short),QGWEAPON(rpg7),"Throw","Put"};
+	RespawnWeapons[] = {QGWEAPON(greaser_short),QGWEAPON(rpg7),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"RPG7_F"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"RPG7_F"};
+	backpack = "B_Kitbag_cbr_Bandit_2_F";
+};
+class GUNIT(autorifleman): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Gunner";
+	weapons[] = {QGWEAPON(AK),"Throw","Put"};
+	RespawnWeapons[] = {QGWEAPON(AK),"Throw","Put"};
+	magazines[] = {MACRO_REPEAT_5("75Rnd_762x39_Mag_Tracer_F")};
+	respawnMagazines[] = {MACRO_REPEAT_5("75Rnd_762x39_Mag_Tracer_F")};
+	backpack = "B_Patrol_Carryall_green_Ammo_F";
+};
+class GUNIT(sharpshooter): GUNIT(Base)
+{
+	scope = 2;
+	displayName = "Sharpshooter";
 };

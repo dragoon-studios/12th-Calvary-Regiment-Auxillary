@@ -27,10 +27,8 @@ class CfgVehicles {
             };
         };
     };
-	class Air;
 	class Helicopter: Air
 	{
-		class ACE_SelfActions;
 		class ACE_Actions {
 			class ACE_MainActions {
 				class GVAR(selectCamo) {
@@ -73,7 +71,6 @@ class CfgVehicles {
 		{
 			class SensorsManagerComponent;
 		};
-		class ACE_SelfActions;
         class ACE_Actions {
             class ACE_MainActions {
                 class GVAR(selectCamo) {

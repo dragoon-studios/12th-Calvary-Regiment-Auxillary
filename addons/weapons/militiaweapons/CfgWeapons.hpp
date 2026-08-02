@@ -219,4 +219,12 @@ class CfgWeapons {
 		displayName = "[12th] Innie Greaser (Short)";
 		baseWeapon = QGWEAPON(greaser_short);
 	};
+	class launch_RPG7_F;
+	class GWEAPON(rpg7): launch_RPG7_F
+	{
+		displayName = "[12th] RPG-7";
+		baseWeapon = QGWEAPON(rpg7);
+		hiddenSelections[] = {"Camo","Camo1","Camo2","Missle"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\rpg\RPG7.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa)};
+	};
 };
