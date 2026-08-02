@@ -4,6 +4,7 @@ class CfgVehicles {
 	{
 		class Components;
 	};
+	class Air;
     class Car: LandVehicle {
 		class Components: Components
 		{
@@ -46,6 +47,7 @@ class CfgVehicles {
 			};
 		};
 	};
+
     class Plane: Air {
 		class ACE_Actions {
 			class ACE_MainActions {
