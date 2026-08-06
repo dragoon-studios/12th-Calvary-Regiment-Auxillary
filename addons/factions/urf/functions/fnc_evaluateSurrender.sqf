@@ -6,6 +6,7 @@
  * - 30% chance to garrison nearby buildings (requires LAMBS, buildings within 150m)
  * - Otherwise, retreat tactically if 2+ units and LAMBS available
  * - Last resort: surrender using ACE captives
+ *   - Small configurable chance for surrendered units to be suicide bombers (dead man's switch enabled)
  * 
  * Units already executing LAMBS tasks (garrison, patrol, etc.) are not re-evaluated.
  * Evaluation loop stops automatically after an action is taken.
@@ -280,12 +281,51 @@ private _evalLoop = [{
                 {
                     if (alive _x && {!(_x getVariable ["ace_captives_isSurrendering", false])}) then {
                         [_x, true] call ace_captives_fnc_setSurrendered;
+                        
+                        if (GVAR(suicideBomberEnabled) && {random 1 < GVAR(suicideBomberChance)}) then {
+                            _x setVariable [QGVAR(isSuicideBomber), true, true];
+                            
+                            [{
+                                params ["_unit"];
+                                
+                                if (!alive _unit || {isNull _unit}) exitWith {};
+                                
+                                [getPosATL _unit, 50, "crowsEW_jam_start", 3] call crowsEW_sounds_fnc_playSoundPos;
+                                ["crowsEW_sounds_addSound", [_unit, 0.5, 50, true, true, "crowsEW_jam_loop", 3, 3]] call CBA_fnc_serverEvent;
+                                ["crowsEW_sounds_setSoundEnable", [_unit, true]] call CBA_fnc_serverEvent;
+                                
+                                private _activationSide = west; // BLUFOR
+                                private _activationRadius = 3; // Close range for surprise
+                                private _explosionSize = GVAR(suicideBomberExplosionSize);
+                                private _explosives = ["cra_weapons_grenades_handgrenade_impact","cra_weapons_grenades_handgrenade_impact","cra_weapons_grenades_handgrenade_impact"];
+                                
+                                [{
+                                    params ["_args", "_pfhID"];
+                                    _args params ["_unit", "_activationSide", "_activationRadius", "_explosionSize", "_explosives"];
+                                    if (isNull _unit) exitWith {
+                                        [_pfhID] call CBA_fnc_removePerFrameHandler;
+                                    };
+                                    private _unconscious = _unit getVariable ["ACE_isUnconscious", false];
+                                    if (
+                                        _unconscious || {!alive _unit} || {
+                                            (_unit nearObjects _activationRadius) findIf {
+                                                side group _x == _activationSide && {_x != _unit} && {alive _x}
+                                            } != -1
+                                        }
+                                    ) then {
+                                        // Stop looping sound before detonation
+                                        ["crowsEW_sounds_setSoundEnable", [_unit, false]] call CBA_fnc_serverEvent;
+                                        createVehicle [_explosives select _explosionSize, _unit, [], 0, "CAN_COLLIDE"];
+                                        [_pfhID] call CBA_fnc_removePerFrameHandler;
+                                    };
+                                }, 1, [_unit, _activationSide, _activationRadius, _explosionSize, _explosives]] call CBA_fnc_addPerFrameHandler;
+                            }, [_x], 5] call CBA_fnc_waitAndExecute; // 5 second arming delay
+                        };
                     };
                 } forEach units _group;
             };
         };
         
-        // Stop evaluation after action
         [_handle] call CBA_fnc_removePerFrameHandler;
     };
     

@@ -30,7 +30,6 @@ class GUNIT(Base): O_Soldier_base_F
 	respawnWeapons[] = {QGVAR(MA5A),"Throw","Put"};
 	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	CBA_vestList[] = {"",0.2,QGVEST(medium),1,"V_TacVest_blk",1};
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace

@@ -182,6 +182,7 @@ class CfgVehicles {
 				canHideGunner = 0;
 				allowLauncherIn = 0;
 				allowLauncherOut = 0;
+				dontCreateAI = 0;
 				class TurnIn
 				{
 					limitsArrayTop[] = {{33.8208,-93.9616},{40.8906,66.5705}};

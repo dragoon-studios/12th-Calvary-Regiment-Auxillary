@@ -1,8 +1,12 @@
-PREP(AIdrag);
 PREP(addPersonalItems);
+PREP(addRandomizedMagazines);
+PREP(AIdrag);
 PREP(aiSprayTag);
 PREP(calculateDragPosition);
 PREP(canFight);
 PREP(evaluateSurrender);
+PREP(getRandomizedEquipment);
 PREP(initAIMedic);
 PREP(initAITagger);
+PREP(randomizeLoadout);
+PREP(setIdentity3DEN);

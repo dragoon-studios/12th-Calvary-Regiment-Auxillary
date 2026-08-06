@@ -108,6 +108,7 @@ class Attachments {
     MACRO_WHITELIST(OPTRE_M6_silencer);
     MACRO_WHITELIST(OPTRE_M6C_compensator);
     MACRO_WHITELIST(OPTRE_M7_silencer);
+    MACRO_WHITELIST(TCP_rail_ammoCounter_VK78);
 
     MACRO_WHITELIST(TCP_optic_KFA_M6C2);
     MACRO_WHITELIST(TCP_optic_KFA_M6G);
@@ -481,6 +482,7 @@ class Magazines {
     MACRO_WHITELIST(JCA_SignalFlare_Red);
     MACRO_WHITELIST(SKY_JCA_SignalFlare_White);
     MACRO_WHITELIST(SKY_JCA_SignalFlare_Yellow);
+    MACRO_WHITELIST(Laserbatteries);
     #include "Python/Magazines.hpp"
 };
 

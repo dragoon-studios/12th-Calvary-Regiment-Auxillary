@@ -13,13 +13,10 @@ class GUNIT(Base): O_Soldier_base_F
 	author = AUTHOR;
 	displayName = "Base";
     faction = QEGVAR(faction,militia);
-	editorSubcategory = "EdSubcat_Personnel";
+	editorSubcategory = QGVAR(militia);
 	side = 0;
 	identityTypes[] = {"LanguageENG_F","Head_Euro","Head_Asian","Head_Tanoan","Head_TK","Head_NATO","Head_Enoch","Head_Russian","G_INS_militia"};
-	class EventHandlers: DefaultEventHandlers
-	{
-		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;}; (_this select 0) execVM ""\z\cra\addons\factions\militia\functions\fnc_randomiseequipment.sqf"";";
-	};
+
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace
@@ -193,9 +190,9 @@ class GUNIT(Base): O_Soldier_base_F
 		};
 	};
 	BASICMEDICAL;
-	headgearList[] = {
+	headgearProbability = 50;
+	CBA_headgearList[] = {
 		"",2,
-		"H_FakeHeadgear_Syndikat_F",5,
 		"TKE_CIVHatNRBlack",1,
 		"TKE_CIVHatNRGrey",1,
 		"WOLFoT_TcP_Militia_DCH_Wild",1,
@@ -207,8 +204,127 @@ class GUNIT(Base): O_Soldier_base_F
 		"WOLFoT_TcP_Militia_DCH_Epsilon2",1,
 		"WOLFoT_TcP_Militia_DCH_OD",1,
 		"TKE_HeadsetGrey",1,
-		"TKE_BoonieHatHSFCF",1
+		"TKE_BoonieHatHSFCF",1,
+		"H_Bandanna_blu",1,
+		"H_Bandanna_cbr",1,
+		"H_Bandanna_khk",1,
+		"H_Bandanna_khk_hs",1,
+		"H_Bandanna_mcamo",1,
+		"H_Bandanna_sgg",1,
+		"H_Bandanna_sand",1,
+		"H_Bandanna_surfer_blk",1,
+		"H_Bandanna_camo",1,
+		"H_Watchcap_blk",1,
+		"H_Watchcap_cbr",1,
+		"H_Watchcap_camo",1,
+		"H_Watchcap_khk",1,
+		"H_Watchcap_sgg",1
+		};
+
+	CBA_uniformList[] = {
+		"cra_factions_civ_uniform_Jacket_gray", 1,
+		"cra_factions_civ_uniform_Jacket_orange", 1,
+		"WOLFoT_TcP_Ins_Kos_Tee2_2_Uni", 1,
+		"WOLFoT_TcP_Ins_Kos_Tee2_3_Uni", 1,
+		"WOLFoT_TcP_Ins_Kos_Tee2_1_Uni", 1,
+		"WOLFoT_TcP_Ins_Kos_Tee2_5_Uni", 1,
+		"WOLFoT_TcP_Ins_Kos_Tee_2_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_1_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_4_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_OD_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_5_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_3_Uni", 1,
+		"WOLFoT_TcP_Militia_BDU_2_Uni", 1,
+		"WOLFoT_TcP_Militia_Gorka_1_Uni", 1,
+		"WOLFoT_TcP_Militia_Gorka_4_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_2_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_5_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_1_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_6_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_4_Uni", 1,
+		"WOLFoT_TcP_Militia_Jacket_3_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_1_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_4_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_OD_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_5_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_3_Uni", 1,
+		"WOLFoT_TcP_Militia_Sweater_2_Uni", 1,
+		"WOLFoT_TcP_Militia_Tee_1_Uni", 1,
+		"WOLFoT_TcP_Militia_Tee_4_Uni", 1,
+		"WOLFoT_TcP_Militia_Tee_5_Uni", 1,
+		"WOLFoT_TcP_Militia_Tee_3_Uni", 1,
+		"WOLFoT_TcP_Militia_Tee_2_Uni", 1,
+		"WOLFoT_TcP_Ins_Rebel_BDU_1_Uni", 1,
+		"WOLFoT_TcP_Ins_Rebel_BDU_3_Uni", 1,
+		"WOLFoT_TcP_Ins_Rebel_BDU_2_Uni", 1,
+		"TKE_CIVOutfit1Black_U_B", 1,
+		"TKE_CIVOutfit1Grey_U_B", 1,
+		"TKE_CIVOutfit1Smelvin_U_B", 1,
+		"TKE_CIVOutfit1Worker1_U_B", 1,
+		"TKE_CIVOutfit2Grey_U_B", 1,
+		"TKE_CIVOutfit2Tan_U_B", 1,
+		"TKE_CIVOutfit2Blue_U_B", 1,
+		"TKE_CIVOutfit2_U_B", 1,
+		"TKE_CIVOutfit3_U_B", 1,
+		"TKE_CIVOutfit3Black_U_B", 1,
+		"TKE_CIVOutfit3TanBlack_U_B", 1,
+		"TKE_FCFSweaterV3_U_B", 1,
+		"TKE_FCFSweater_U_B", 1,
+		"TKE_FCFSweaterV2_U_B", 1,
+		"TKE_CombatShirtFCFV3_U_B", 1,
+		"TKE_CombatShirtFCFV2_U_B", 1,
+		"TKE_CombatShirtFCF_U_B", 1,
+		"TKE_FCFSweaterV4_U_B", 1,
+		"TKE_SweaterMTF_U_B", 1,
+		"TKE_CombatShirtMTF_U_B", 1,
+		"TKE_CombatUniNARolledMTF_U_B", 1
 	};
+	
+	CBA_vestList[] = {
+		"WOLFoT_TcP_Militia_Flak_Armor_S_OD", 1,
+		"WOLFoT_TcP_Militia_Flak_Armor_S_OD2", 1,
+		"WOLFoT_TcP_Militia_Flak_Armor_S_BR", 1,
+		"WOLFoT_TcP_Militia_Flak_Light_S_OD2", 1,
+		"WOLFoT_TcP_Militia_Flak_Light_S_OD", 1,
+		"WOLFoT_TcP_Militia_Flak_Light_S_BR", 1,
+		"WOLFoT_TcP_Militia_Flak_Light", 1,
+		"V_SmershVest_01_F", 1,
+		"V_TacChestrig_grn_F", 1,
+		"V_TacVest_oli", 1,
+		"V_BandollierB_rgr", 1,
+		"WOLFoT_TcP_Militia_Flak_Armor_OD", 1,
+		"WOLFoT_TcP_Militia_Flak_Armor_OD2", 1,
+		"WOLFoT_TcP_Militia_Flak_Armor_BR", 1,
+		"WOLFoT_TcP_Ins_Rebel_Flak_Armor_Blk", 1,
+		"WOLFoT_TcP_Ins_Rebel_Flak_Armor_S_OD", 1,
+		"WOLFoT_TcP_Ins_Rebel_Flak_Light", 1,
+		"TKE_FCFWaistPouches", 1,
+		"TKE_FCFCombatRig", 1,
+		"TKE_FCFWebbing1", 1,
+		"TKE_FCFWebbing2", 1,
+		"V_HarnessO_black", 1,
+		"V_Rangemaster_belt", 1,
+		"TKE_Pattern83VestFCF", 1,
+		"V_Pocketed_black_F", 1,
+		"V_Chestrig_blk", 1,
+		"V_Chestrig_rgr", 1,
+		"V_Chestrig_khk", 1,
+		"V_Chestrig_oli", 1
+	};
+	
+	linkedItems[] = {"ItemMap","ItemCompass","ItemWatch"};
+	respawnLinkedItems[] = {"ItemMap","ItemCompass","ItemWatch"};
+    CBA_primaryList[] = {
+        {"cra_weapon_AK", {{"30Rnd_762x39_Mag_Tracer_F", 8}}}, 1,
+        {"cra_weapon_greaser", {{"cra_mag_48rnd_10x31", 8}}}, 1,
+        {"cra_weapon_greaser_short", {{"cra_mag_48rnd_10x31_T", 8}}}, 1,
+        {"sgun_HunterShotgun_01_sawedoff_F", {{"ACE_2Rnd_12Gauge_Pellets_No4_Buck", 8}}}, 0.2,
+        {QGWEAPON(trg21), {{"30Rnd_762x39_Mag_Tracer_Green_F", 8}}}, 1,
+		{QGWEAPON(microkalash), {{"ACE_10Rnd_762x51_Mk319_Mod_0_Mag", 8}}}, 1,
+		{"cra_weapon_ppsh", {{"30Rnd_762x39_AK12_Mag_Tracer_F", 8}}}, 1,
+		{"cra_weapon_sweeper", {{"cra_mag_60Rnd_5x23_Mag", 8}}}, 1,
+		{"cra_weapon_db_sawedoff", {{"2Rnd_12Gauge_Pellets", 8}}}, 0.2
+    };
 };
 class GUNIT(rifleman): GUNIT(Base)
 {
@@ -216,8 +332,8 @@ class GUNIT(rifleman): GUNIT(Base)
 	displayName = "Insurgent";
 	weapons[] = {QGWEAPON(greaser),"Throw","Put"};
 	RespawnWeapons[] = {QGWEAPON(greaser),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"HandGrenade_Stone","HandGrenade_Stone"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"HandGrenade_Stone","HandGrenade_Stone"};
 };
 class GUNIT(sniper): GUNIT(Base)
 {
@@ -225,8 +341,13 @@ class GUNIT(sniper): GUNIT(Base)
 	displayName = "Assassin";
 	weapons[] = {QGWEAPON(cbs),"Throw","Put"};
 	RespawnWeapons[] = {QGWEAPON(cbs),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"HandGrenade_Stone","HandGrenade_Stone"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"HandGrenade_Stone","HandGrenade_Stone"};
+    CBA_primaryList[] = {
+        {"cra_weapon_cbs", {{"cra_mag_4rd_127x99", 8}}}, 1,
+        {"srifle_DMR_06_hunter_khs_F", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
+		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
+    };
 };
 class GUNIT(shotgunner): GUNIT(Base)
 {
@@ -234,8 +355,14 @@ class GUNIT(shotgunner): GUNIT(Base)
 	displayName = "Shotgunner";
 	weapons[] = {QGWEAPON(m45),"Throw","Put"};
 	RespawnWeapons[] = {QGWEAPON(m45),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"HandGrenade_Stone","HandGrenade_Stone"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(8Rnd_12Gauge_Pellets)),"HandGrenade_Stone","HandGrenade_Stone"};
+    CBA_primaryList[] = {
+        {"cra_weapon_m45", {{"cra_mag_8Rnd_12Gauge_Slug", 8}}}, 1,
+		{"cra_weapon_m45", {{"cra_mag_8Rnd_12Gauge_Pellets", 8}}}, 1,
+		{"cra_weapon_db_sawedoff", {{"2Rnd_12Gauge_Pellets", 8}}}, 1,
+		{"cra_weapon_db", {{"2Rnd_12Gauge_Slug", 8}}}, 1
+    };
 };
 class GUNIT(medic): GUNIT(Base)
 {
@@ -243,8 +370,8 @@ class GUNIT(medic): GUNIT(Base)
 	displayName = "Bonesetter";
 	weapons[] = {QGWEAPON(greaser_short),"Throw","Put"};
 	RespawnWeapons[] = {QGWEAPON(greaser_short),"Throw","Put"};
-	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
-	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+	magazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"HandGrenade_Stone","HandGrenade_Stone"};
+	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(48rnd_10x31)),"HandGrenade_Stone","HandGrenade_Stone"};
 };
 class GUNIT(AT): GUNIT(Base)
 {
@@ -265,9 +392,20 @@ class GUNIT(autorifleman): GUNIT(Base)
 	magazines[] = {MACRO_REPEAT_5("75Rnd_762x39_Mag_Tracer_F")};
 	respawnMagazines[] = {MACRO_REPEAT_5("75Rnd_762x39_Mag_Tracer_F")};
 	backpack = "B_Patrol_Carryall_green_Ammo_F";
+    CBA_primaryList[] = {
+        {"cra_weapon_AK", {{"75Rnd_762x39_Mag_F", 8}}}, 1,
+		{"cra_weapon_AK", {{"75rnd_762x39_AK12_Mag_F", 8}}}, 1,
+		{"cra_weapon_AK", {{"75rnd_762x39_AK12_Arid_Mag_F", 8}}}, 1,
+		{"cra_weapon_ppsh", {{"75Rnd_762x39_Mag_F", 8}}}, 1
+    };
 };
 class GUNIT(sharpshooter): GUNIT(Base)
 {
 	scope = 2;
 	displayName = "Sharpshooter";
+    CBA_primaryList[] = {
+        {"srifle_DMR_06_hunter_khs_F", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
+		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1,
+		{"cra_weapon_jonhson_rifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
+    };
 };

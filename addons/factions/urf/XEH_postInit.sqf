@@ -1,6 +1,11 @@
 
 #include "script_component.hpp"
 
+// Loadout randomization
+// Check missionTime so Eden placed units don't have their loadouts randomized twice
+["CAManBase", "InitPost", { if (CBA_missionTime > 0.1) then { call FUNC(randomizeLoadout) } }] call CBA_fnc_addClassEventHandler;
+["CAManBase", "InitPost", FUNC(addRandomizedMagazines), true, [], true] call CBA_fnc_addClassEventHandler;
+
 // Specialised Surrender Stuff 
 [QGUNIT(Base), "InitPost", {
     params ["_unit"];

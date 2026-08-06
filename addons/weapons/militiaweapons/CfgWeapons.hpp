@@ -227,4 +227,644 @@ class CfgWeapons {
 		hiddenSelections[] = {"Camo","Camo1","Camo2","Missle"};
 		hiddenSelectionsTextures[] = {QPATHTOF(data\rpg\RPG7.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa),QPATHTOF(data\rpg\RPG7_Rocket.paa)};
 	};
+	class srifle_EBR_F;
+	class GWEAPON(microkalash): srifle_EBR_F
+	{
+		author = AUTHOR;
+		baseWeapon = QGWEAPON(microkalash);
+		scope = 2;
+		scopeCurator = 2;
+		displayName = "[12th] Mini-K Hunter";
+		recoil = "recoil_smg_02";
+		handAnim[] = {"OFP2_ManSkeleton","\A3\Weapons_F_Exp\Rifles\AKS\Data\Anim\aks.rtm"};
+		reloadAction = "GestureReloadAKS";
+		model = "\A3\Weapons_F_Exp\Rifles\AKS\AKS_F.p3d";
+		hiddenSelections[] = {"camo_1","camo_2"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\vanillareskin\minik1.paa),QPATHTOF(data\vanillareskin\mink2.paa)};
+		class LinkedItems
+		{
+			class LinkedItemsOptic
+			{
+				slot = "CowsSlot";
+				item = "";
+			};
+		};
+	};
+	class arifle_TRG21_F;
+	class GWEAPON(trg21): arifle_TRG21_F
+	{
+		author = AUTHOR;
+		baseWeapon = QGWEAPON(trg21);
+		scope = 2;
+		scopeCurator = 2;
+		displayName = "[12th] Kestrel Bullpup Rifle";
+		hiddenSelections[] = {"camo"};
+		magazineWell[] = {"AK_762x39","CBA_762x39_AK","CBA_762x39_RPK"};
+		magazines[] = {"30Rnd_762x39_Mag_F","30Rnd_762x39_Mag_Green_F","30Rnd_762x39_Mag_Tracer_F","30Rnd_762x39_Mag_Tracer_Green_F"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\vanillareskin\kestrel.paa)};
+	};
+	class GWEAPON(pruner): arifle_AKS_F
+	{
+		discreteDistance[] = {100,200};
+		discreteDistanceInitIndex = 0;
+		author = "FreeBird0964, Modified by WebKnight";
+		picture = "\z\cra\addons\weapons\militiaweapons\icons\Volk.paa";
+		magazines[] = {"cra_mag_15rd_762x51"};
+		magazineWell[] = {"cra_magwell_15rd_762x51","cra_magwell_30rd_762x51","cra_magwell_32rd_762x51","cra_magwell_36rd_762x51"};
+		model=QPATHTOF(data\models\Volkssturmgewehr.p3d);
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\volkSturmGewerhtex_CO.paa"};
+		hiddenSelectionsMaterials[] = {};
+		selectionfireanim="muzzleFlash";
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			QPATHTOF(animations\Volk_Idle.rtm)
+		};
+		displayName = "[12th] Innie Pruner";
+		baseWeapon = QGWEAPON(pruner);
+	    reloadAction = "WBK_Volk_Reload";
+		muzzles[]=
+		{
+			"this"
+		};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"OPTRE_M6_Pistol_Shot_SoundSet","4Five_Tail_SoundSet","4Five_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.085;
+			recoil = "recoil_single_primary_3outof10";
+			recoilProne = "recoil_single_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=50;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=350;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class FullAuto: Mode_FullAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"OPTRE_M6_Pistol_Shot_SoundSet","4Five_Tail_SoundSet","4Five_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.2;
+			recoil = "recoil_auto_primary_3outof10";
+			recoilProne = "recoil_auto_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=0;
+			minRangeProbab=0.1;
+			midRange=25;
+			midRangeProbab=0.69999999;
+			maxRange=70;
+			maxRangeProbab=0.050000001;
+			aiRateOfFire=0.0049999999;
+			aiRateOfFireDistance=70;
+			aiDispersionCoefY=3;
+			aiDispersionCoefX=2;
+		};
+		class single_medium_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
+	};
+
+	class GWEAPON(ppsh): arifle_AKS_F
+	{
+		discreteDistance[] = {100,200};
+		discreteDistanceInitIndex = 0;
+		author = "WebKnight";
+		picture = "\z\cra\addons\weapons\militiaweapons\icons\PPSH.paa";
+		magazines[] = {"30Rnd_762x39_Mag_F","30Rnd_762x39_Mag_Green_F","30Rnd_762x39_Mag_Tracer_F","30Rnd_762x39_Mag_Tracer_Green_F"};
+		magazineWell[] = {"AK_762x39","CBA_762x39_AK","CBA_762x39_RPK"};
+		model="\z\cra\addons\weapons\militiaweapons\data\ppsh\PPSH_MP_41.p3d";
+		selectionfireanim="muzzleFlash";
+		class WeaponSlotsInfo
+		{
+			allowedSlots[] = {901};
+			mass = 92;
+			class CowsSlot: asdg_OpticRail1913
+			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
+			};
+		};
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			QPATHTOF(animations\MP41R_Idle.rtm)
+		};
+		displayName = "[12th] Zagorsk Typewriter";
+		baseWeapon = QGWEAPON(ppsh);
+	    reloadAction = "WBK_MP41r_Reload";
+		muzzles[]=
+		{
+			"this"
+		};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"TCP_M7_Shot_SoundSet","TCP_M7_tail_SoundSet","TCP_M7_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.025;
+			recoil = "recoil_single_primary_3outof10";
+			recoilProne = "recoil_single_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=50;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=350;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class FullAuto: Mode_FullAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"TCP_M7_Shot_SoundSet","TCP_M7_tail_SoundSet","TCP_M7_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.0631;
+			recoil = "recoil_auto_primary_3outof10";
+			recoilProne = "recoil_auto_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=0;
+			minRangeProbab=0.1;
+			midRange=25;
+			midRangeProbab=0.69999999;
+			maxRange=70;
+			maxRangeProbab=0.050000001;
+			aiRateOfFire=0.0049999999;
+			aiRateOfFireDistance=70;
+			aiDispersionCoefY=3;
+			aiDispersionCoefX=2;
+		};
+		class single_medium_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
+	};
+	class sgun_HunterShotgun_01_F;
+	class UGL_F;
+	class GWEAPON(db): sgun_HunterShotgun_01_F
+	{
+		discreteDistance[] = {100};
+		dispersion = 0;
+		author = "WebKnight";
+		picture = "\z\cra\addons\weapons\militiaweapons\icons\shawty.paa";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\z\cra\addons\weapons\militiaweapons\data\db\m30drilling_tex_CO.paa"};
+		magazines[] = {"2Rnd_12Gauge_Pellets","2Rnd_12Gauge_Slug"};
+		magazineWell[] = {QGMAGWELL(8Rnd_12Gauge)};
+		model="\z\cra\addons\weapons\militiaweapons\data\db\M30Drilling.p3d";
+		selectionfireanim="muzzleFlash";
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			QPATHTOF(animations\M30_Idle.rtm)
+		};
+		displayName = "[12th] Double Barrel Shotgun";
+		baseWeapon = QGWEAPON(db);
+	    reloadAction = "WBK_M30Drilling_Reload";
+		muzzles[]=
+		{
+			"this"
+		};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"OPTRE_Shotgun_SoundSet","M320_Tail_SoundSet","M320_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.025;
+			recoil = "recoil_single_primary_3outof10";
+			recoilProne = "recoil_single_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=50;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=350;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+	};
+	class GWEAPON(db_sawedoff): GWEAPON(db)
+	{
+		model="\z\cra\addons\weapons\militiaweapons\data\db\M30Drilling_sawedOff.p3d";
+		hiddenSelectionsTextures[] = {"z\cra\addons\weapons\militiaweapons\data\db\m30drillingsawnofftex_CO.paa"};
+		displayName = "[12th] Double Barrel Shotgun (Sawed Off)";
+		baseWeapon = QGWEAPON(db_sawedoff);
+	};
+	class GWEAPON(huntingrifle): arifle_AKS_F
+	{
+		recoil = "recoil_dmr_05";
+		discreteDistance[] = {100};
+		discreteDistanceInitIndex = 0;
+		author = "BND - Nobbles Actual, Modified by WebKnight";
+		model="\z\cra\addons\weapons\militiaweapons\data\huntingrifle\Volkssturmgewehr_2.p3d";
+		selectionfireanim="muzzleFlash";
+		class WeaponSlotsInfo
+		{
+			allowedSlots[] = {901};
+			mass = 92;
+			class CowsSlot: asdg_OpticRail1913
+			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
+			};
+			class UnderBarrelSlot: asdg_UnderSlot
+			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
+			};
+		};
+		class LinkedItems
+		{
+			class LinkedItemsOptic
+			{
+				slot = "CowsSlot";
+				item = "OPTRE_BR45_Scope";
+			};
+			class LinkedItemsUnder
+			{
+				slot = "UnderBarrelSlot";
+				item = "TCP_bipod_01";
+			};
+		};
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			"\A3\Weapons_F_Mark\LongRangeRifles\DMR_06\data\Anim\DMR_06.rtm"
+		};
+		displayName = "[12th] Hunting Rifle";
+		baseWeapon = QGWEAPON(huntingrifle);
+		magazineWell[] = {QGMAGWELL(15rd_762x51),QGMAGWELL(BTHP)};
+		magazines[] = {QGMAG(15rd_762x51)};
+	    reloadAction = "WBK_Volk_Rifle_Reload";
+		muzzles[]={"this"};
+		reloadMagazineSound[] = {QPATHTOF(data\sounds\Volk_Rifle_Reload.ogg),0.56234133,1,20};
+		modes[] = {"Single"};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"WBK_TKE_MAWV2_SoundSet"};
+			};
+			reloadTime = 1.7;
+			recoil = "recoil_single_dmr";
+			recoilProne = "recoil_single_prone_dmr";
+			dispersion = 0;
+			minRange=10;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=550;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class single_medium_optics1: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
+	};
+	class GWEAPON(sweeper): GWEAPON(greaser)
+	{
+		picture = "\z\cra\addons\weapons\militiaweapons\icons\reising.paa";
+		magazines[] = {"cra_mag_60Rnd_5x23_Mag"};
+		magazineWell[] = {};
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			"\z\cra\addons\weapons\militiaweapons\animations\M50_Idle.rtm"
+		};
+		model="\z\cra\addons\weapons\militiaweapons\data\models\M50.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\ReisingM50_CO.paa"};
+		displayName = "[12th] Reising M50";
+		baseWeapon = QGWEAPON(sweeper);
+		reloadAction = "WBK_M50_Reload";
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[]=
+				{
+					"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
+				};
+			};
+			reloadTime = 0.025;
+			recoil = "recoil_single_primary_3outof10";
+			recoilProne = "recoil_single_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=50;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=350;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class FullAuto: Mode_FullAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[]=
+				{
+					"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
+				};
+			};
+			reloadTime = 0.09;
+			recoil = "recoil_auto_primary_3outof10";
+			recoilProne = "recoil_auto_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=0;
+			minRangeProbab=0.1;
+			midRange=25;
+			midRangeProbab=0.69999999;
+			maxRange=70;
+			maxRangeProbab=0.050000001;
+			aiRateOfFire=0.0049999999;
+			aiRateOfFireDistance=70;
+			aiDispersionCoefY=3;
+			aiDispersionCoefX=2;
+		};
+		class single_medium_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
+	};
+	class GWEAPON(jonhson_rifle): arifle_AKS_F
+	{
+		recoil = "recoil_dmr_03";
+		discreteDistance[] = {100,200,300,400};
+		discreteDistanceInitIndex = 0;
+		author = "WebKnight";
+		picture = "\z\cra\addons\weapons\militiaweapons\icons\jonhson.paa";
+		magazineWell[] = {"CBA_3006_Spring"};
+		model="\z\cra\addons\weapons\militiaweapons\data\ncnr\JonhsonRifle.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\honshonRifle_CO.paa"};
+		selectionfireanim="muzzleFlash";
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			"\z\cra\addons\weapons\militiaweapons\animations\Jonhson_Idle.rtm"
+		};
+		displayName = "[12th] New Carthage Naval Rifle";
+		baseWeapon = QGWEAPON(jonhson_rifle);
+	    reloadAction = "WBK_Jonhson_Reload";
+		class Library
+		{
+			libTextDesc="The M1941 Johnson Rifle is an American short-recoil operated semi-automatic rifle designed by Melvin Johnson prior to World War II. The M1941 unsuccessfully competed with the contemporary M1 Garand rifle but was used in limited numbers by the US Marines during the Second World War.";
+		};
+		muzzles[]=
+		{
+			"this"
+		};
+		modes[] = {"Single"};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				soundSetShot[] = {"WBK_Jonhson_Rifle_SoundSet","DMR03_tail_SoundSet","DMR03_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.2;
+			recoil = "recoil_single_ebr";
+			recoilProne = "recoil_single_prone_ebr";
+			dispersion = 0;
+			minRange=10;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=550;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class single_medium_optics1: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: Single
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
+	};
+	class TKE_MDPistolBlack;
+	class GWEAPON(pdfrm): TKE_MDPistolBlack
+	{
+		baseWeapon = QGWEAPON(pdfrm);
+		scope = 2;
+		scopeCurator = 2;
+		displayName = "[12th] Personal Defense Firearm";
+		magazines[] = {QGMAG(12rnd_10x31)};
+		magazineWell[] = {QGMAGWELL(12rnd_10x31)};
+	};
 };

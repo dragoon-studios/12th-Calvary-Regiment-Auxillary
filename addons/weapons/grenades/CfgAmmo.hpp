@@ -68,4 +68,8 @@ class CfgAmmo {
         soundImpactFoliage5[] = {"\z\cra\addons\weapons\sounds\grenade\dirt\frag_drop2_dirt.wss",1.41254,1,45};
         soundImpactFoliage6[] = {"\z\cra\addons\weapons\sounds\grenade\dirt\frag_drop3_dirt.wss",1.41254,1,45};
     };
+    class GVAR(handgrenade_impact): GVAR(handgrenade) {
+        explosionTime = 0.1;
+        explosionEffects = "MineExplosion";
+    };
 };
