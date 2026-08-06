@@ -20,10 +20,12 @@ class XtdGearModels {
 
 			class name {
 				changeingame = 0;
-				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
+				values[] = {"Bendy", "Bruska", "Carmine", "Cat", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
 
+				class Bendy { label = "Bendy"; };
 				class Bruska { label = "Bruska"; };
 				class Carmine { label = "Carmine"; };
+				class Cat { label = "Cat"; };
 				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
 				class Moca { label = "Moca"; };
@@ -49,10 +51,12 @@ class XtdGearModels {
 
 			class name {
 				changeingame = 0;
-				values[] = {"Bruska", "Carmine", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
+				values[] = {"Bendy", "Bruska", "Carmine", "Cat", "Kay", "Marlowe", "Moca", "Ripley", "Robertsor", "Roscoe"};
 
+				class Bendy { label = "Bendy"; };
 				class Bruska { label = "Bruska"; };
 				class Carmine { label = "Carmine"; };
+				class Cat { label = "Cat"; };
 				class Kay { label = "Kay"; };
 				class Marlowe { label = "Marlowe"; };
 				class Moca { label = "Moca"; };

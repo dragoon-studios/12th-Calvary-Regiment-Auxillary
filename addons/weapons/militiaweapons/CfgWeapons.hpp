@@ -263,17 +263,18 @@ class CfgWeapons {
 		magazines[] = {"30Rnd_762x39_Mag_F","30Rnd_762x39_Mag_Green_F","30Rnd_762x39_Mag_Tracer_F","30Rnd_762x39_Mag_Tracer_Green_F"};
 		hiddenSelectionsTextures[] = {QPATHTOF(data\vanillareskin\kestrel.paa)};
 	};
-	class GWEAPON(pruner): arifle_AKS_F
+	class srifle_DMR_07_blk_F;
+	class GWEAPON(pruner): srifle_DMR_07_blk_F
 	{
 		discreteDistance[] = {100,200};
 		discreteDistanceInitIndex = 0;
 		author = "FreeBird0964, Modified by WebKnight";
 		picture = "\z\cra\addons\weapons\militiaweapons\icons\Volk.paa";
-		magazines[] = {"cra_mag_15rd_762x51"};
-		magazineWell[] = {"cra_magwell_15rd_762x51","cra_magwell_30rd_762x51","cra_magwell_32rd_762x51","cra_magwell_36rd_762x51"};
+		magazines[] = {"10Rnd_Mk14_762x51_Mag","20Rnd_650x39_Cased_Mag_F"};
+		magazineWell[] = {"M14_762x51","CBA_762x51_M14"};
 		model=QPATHTOF(data\models\Volkssturmgewehr.p3d);
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\volkSturmGewerhtex_CO.paa"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\models\volkSturmGewerhtex_CO.paa)};
 		hiddenSelectionsMaterials[] = {};
 		selectionfireanim="muzzleFlash";
 		handAnim[]=
@@ -281,97 +282,40 @@ class CfgWeapons {
 			"OFP2_ManSkeleton",
 			QPATHTOF(animations\Volk_Idle.rtm)
 		};
-		displayName = "[12th] Innie Pruner";
+		displayName = "[12th] Deerfield";
 		baseWeapon = QGWEAPON(pruner);
 	    reloadAction = "WBK_Volk_Reload";
 		muzzles[]=
 		{
 			"this"
 		};
-		class Single: Mode_SemiAuto
+		class WeaponSlotsInfo
 		{
-			sounds[]=
+			allowedSlots[] = {901};
+			mass = 92;
+			class CowsSlot: asdg_OpticRail1913
 			{
-				"StandardSound"
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
 			};
-			class BaseSoundModeType
+			class MuzzleSlot: asdg_MuzzleSlot_762
 			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
 			};
-			class StandardSound: BaseSoundModeType
-			{
-				soundSetShot[] = {"OPTRE_M6_Pistol_Shot_SoundSet","4Five_Tail_SoundSet","4Five_InteriorTail_SoundSet"};
-			};
-			reloadTime = 0.085;
-			recoil = "recoil_single_primary_3outof10";
-			recoilProne = "recoil_single_primary_prone_3outof10";
-			dispersion = 0;
-			minRange=50;
-			minRangeProbab=0.30000001;
-			midRange=200;
-			midRangeProbab=0.69999999;
-			maxRange=350;
-			maxRangeProbab=0.050000001;
-			aiDispersionCoefX=0;
-			aiDispersionCoefY=0;
-			aiRateOfFire=2;
-			aiRateOfFireDistance=500;
 		};
-		class FullAuto: Mode_FullAuto
+		class LinkedItems
 		{
-			sounds[]=
+			class LinkedItemsOptic
 			{
-				"StandardSound"
+				slot = "CowsSlot";
+				item = "OPTRE_M393_ACOG";
 			};
-			class BaseSoundModeType
+			class LinkedItemsMuzzle
 			{
+				slot = "MuzzleSlot";
+				item = "TCP_muzzle_brake_762_03";
 			};
-			class StandardSound: BaseSoundModeType
-			{
-				soundSetShot[] = {"OPTRE_M6_Pistol_Shot_SoundSet","4Five_Tail_SoundSet","4Five_InteriorTail_SoundSet"};
-			};
-			reloadTime = 0.2;
-			recoil = "recoil_auto_primary_3outof10";
-			recoilProne = "recoil_auto_primary_prone_3outof10";
-			dispersion = 0;
-			minRange=0;
-			minRangeProbab=0.1;
-			midRange=25;
-			midRangeProbab=0.69999999;
-			maxRange=70;
-			maxRangeProbab=0.050000001;
-			aiRateOfFire=0.0049999999;
-			aiRateOfFireDistance=70;
-			aiDispersionCoefY=3;
-			aiDispersionCoefX=2;
-		};
-		class single_medium_optics1: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 8;
-			aiRateOfFireDistance = 700;
-		};
-		class single_medium_optics2: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 5;
-			aiRateOfFireDistance = 500;
-		};
-		class single_far_optics1: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 5;
-			aiRateOfFireDistance = 500;
-		};
-		class fullauto_medium: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 0.0049999999;
-			aiRateOfFireDistance = 500;
-			aiBurstTerminable = 1;
 		};
 	};
 
@@ -674,10 +618,11 @@ class CfgWeapons {
 		};
 		model="\z\cra\addons\weapons\militiaweapons\data\models\M50.p3d";
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\ReisingM50_CO.paa"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\models\ReisingM50_CO.paa)};
 		displayName = "[12th] Reising M50";
 		baseWeapon = QGWEAPON(sweeper);
 		reloadAction = "WBK_M50_Reload";
+		scope = 0;
 		class Single: Mode_SemiAuto
 		{
 			sounds[]=
@@ -780,7 +725,7 @@ class CfgWeapons {
 		magazineWell[] = {"CBA_3006_Spring"};
 		model="\z\cra\addons\weapons\militiaweapons\data\ncnr\JonhsonRifle.p3d";
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"\WBK_AlterHistWeapons\texture\honshonRifle_CO.paa"};
+		hiddenSelectionsTextures[] = {QPATHTOF(data\ncnr\honshonRifle_CO.paa)};
 		selectionfireanim="muzzleFlash";
 		handAnim[]=
 		{
@@ -790,10 +735,6 @@ class CfgWeapons {
 		displayName = "[12th] New Carthage Naval Rifle";
 		baseWeapon = QGWEAPON(jonhson_rifle);
 	    reloadAction = "WBK_Jonhson_Reload";
-		class Library
-		{
-			libTextDesc="The M1941 Johnson Rifle is an American short-recoil operated semi-automatic rifle designed by Melvin Johnson prior to World War II. The M1941 unsuccessfully competed with the contemporary M1 Garand rifle but was used in limited numbers by the US Marines during the Second World War.";
-		};
 		muzzles[]=
 		{
 			"this"
@@ -810,7 +751,7 @@ class CfgWeapons {
 			};
 			class StandardSound: BaseSoundModeType
 			{
-				soundSetShot[] = {"WBK_Jonhson_Rifle_SoundSet","DMR03_tail_SoundSet","DMR03_InteriorTail_SoundSet"};
+				soundSetShot[] = {"DMR03_Shot_SoundSet","DMR03_tail_SoundSet","DMR03_InteriorTail_SoundSet"};
 			};
 			reloadTime = 0.2;
 			recoil = "recoil_single_ebr";

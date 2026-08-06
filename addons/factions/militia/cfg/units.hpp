@@ -322,8 +322,8 @@ class GUNIT(Base): O_Soldier_base_F
         {QGWEAPON(trg21), {{"30Rnd_762x39_Mag_Tracer_Green_F", 8}}}, 1,
 		{QGWEAPON(microkalash), {{"ACE_10Rnd_762x51_Mk319_Mod_0_Mag", 8}}}, 1,
 		{"cra_weapon_ppsh", {{"30Rnd_762x39_AK12_Mag_Tracer_F", 8}}}, 1,
-		{"cra_weapon_sweeper", {{"cra_mag_60Rnd_5x23_Mag", 8}}}, 1,
-		{"cra_weapon_db_sawedoff", {{"2Rnd_12Gauge_Pellets", 8}}}, 0.2
+		{"cra_weapon_db_sawedoff", {{"2Rnd_12Gauge_Pellets", 8}}}, 0.2,
+		{"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1
     };
 };
 class GUNIT(rifleman): GUNIT(Base)
@@ -345,7 +345,7 @@ class GUNIT(sniper): GUNIT(Base)
 	respawnMagazines[] = {MACRO_REPEAT_5(QGMAG(4rd_127x99)),"HandGrenade_Stone","HandGrenade_Stone"};
     CBA_primaryList[] = {
         {"cra_weapon_cbs", {{"cra_mag_4rd_127x99", 8}}}, 1,
-        {"srifle_DMR_06_hunter_khs_F", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
+        {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
 		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
     };
 };
@@ -404,7 +404,7 @@ class GUNIT(sharpshooter): GUNIT(Base)
 	scope = 2;
 	displayName = "Sharpshooter";
     CBA_primaryList[] = {
-        {"srifle_DMR_06_hunter_khs_F", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
+        {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
 		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1,
 		{"cra_weapon_jonhson_rifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
     };

@@ -13,7 +13,8 @@
 "cra_weapon_db_sawedoff", \
 "cra_weapon_huntingrifle", \
 "cra_weapon_sweeper", \
-"cra_weapon_jonhson_rifle"
+"cra_weapon_jonhson_rifle", \
+"cra_weapon_pdfrm"
 
 #define UNIT_LIST \
 "cra_weapon_br55_GH"

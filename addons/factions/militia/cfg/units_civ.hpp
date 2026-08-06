@@ -238,7 +238,8 @@ class GUNIT(hunter_civ): GUNIT(Base_Civ)
     scope = 2;
     displayName = "Hunter"; 
     CBA_primaryList[] = {
-        {"cra_weapon_huntingrifle",{{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
+        {"cra_weapon_huntingrifle",{{"cra_mag_15rd_762x51_BTHP", 8}}}, 1,
+        {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1
     };
 };
 class GUNIT(shotgunner_civ): GUNIT(Base_Civ)
@@ -256,7 +257,7 @@ class GUNIT(sniper_civ): GUNIT(Base_Civ)
     displayName = "Sniper"; 
     CBA_primaryList[] = {
         {"cra_weapon_cbs",{{"cra_mag_4rd_127x99", 8}}}, 1,
-        {"srifle_DMR_06_hunter_khs_F",{{"10Rnd_Mk14_762x51_Mag", 8}}}, 1
+        {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1
     };
 };
 class GUNIT(smg_civ): GUNIT(Base_Civ)

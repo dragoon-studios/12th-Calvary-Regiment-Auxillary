@@ -3,7 +3,9 @@
 
 #define ITEM_LIST \
 "cra_weapon_vk78", \
-"cra_weapon_vk78_hGrip"
+"cra_weapon_vk78_hGrip", \
+"cra_weapon_vk78_gray", \
+"cra_weapon_vk78_gray_hGrip"
 
 #define UNIT_LIST \
 "cra_weapon_vk78_GH", \
