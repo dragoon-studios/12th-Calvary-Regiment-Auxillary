@@ -31,10 +31,4 @@
 "cra_factions_vfs_offroad_4", \
 "cra_factions_vfs_quadbike_1", \
 "cra_factions_vfs_van_transport", \
-"cra_factions_vfs_van_transport_2", \
-"cra_factions_vfs_unit_bandit_1_melee", \
-"cra_factions_vfs_unit_bandit_2_melee", \
-"cra_factions_vfs_unit_bandit_3_melee", \
-"cra_factions_vfs_unit_bandit_4_melee", \
-"cra_factions_vfs_unit_bandit_5_melee", \
-"cra_factions_vfs_unit_bandit_6_melee"
+"cra_factions_vfs_van_transport_2"

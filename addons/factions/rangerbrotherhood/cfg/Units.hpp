@@ -24,9 +24,6 @@ class GUNIT(Base): O_Soldier_base_F
 	side = 0;
 	
 	identityTypes[] = {"Head_Greek","Head_Tanoan",QGVAR(Ranger_Gear),"LanguageENG_F"};
-	class EventHandlers: DefaultEventHandlers {
-		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;};";
-	};
 	class HitPoints: HitPoints
 	{
 		class HitFace: HitFace
@@ -200,14 +197,28 @@ class GUNIT(Base): O_Soldier_base_F
 		};
 	};
 	BASICMEDICAL;
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(cowboy),0.6,
 		QGHELMET(cowboy_black),1,
-		QGHELMET(cowboy_white),0.1,
 		QGHELMET(cowboy_green),0.6,
 		QGHELMET(cowboy_darkbrown),0.6,
 		QGHELMET(none),1,
 		"cra_factions_urf_helmet_heavy", 0.2
+	};
+	CBA_vestList[] = {
+		QGVEST(ranger),1,
+		QGVEST(ranger_webbing),1,
+		"V_TacVestIR_blk",0.5,
+		"V_CarrierRigKBT_01_Olive_F",0.5,
+		"V_SmershVest_01_F",0.5,
+		"V_SmershVest_01_radio_F",0.5,
+		"cra_factions_slm_vest_TacVest",0.5,
+		"cra_factions_urf_vest_light",0.5
+	};
+	CBA_uniformList[] = {
+		QGUNIFORM(Base),1,
+		QGUNIFORM(stalker),0.2,
+		QGUNIFORM(enforcer),1
 	};
 };
 class GUNIT(rifleman): GUNIT(Base)
@@ -239,6 +250,14 @@ class GUNIT(stalker): GUNIT(rifleman)
 	handgunAmmoCoef = 0.1;
 	cost = 250000;
 	uniformClass = QGUNIFORM(stalker);
+    CBA_primaryList[] = {
+        {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
+		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
+    };
+	CBA_uniformList[] = {
+		QGUNIFORM(stalker),10,
+		QGUNIFORM(Base),1
+	};
 };
 class GUNIT(enforcer): GUNIT(rifleman)
 {
@@ -254,6 +273,13 @@ class GUNIT(enforcer): GUNIT(rifleman)
 
 	weapons[] = {QGVAR(HunterShotgun),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(HunterShotgun),"Throw","Put"};
+	CBA_primaryList[] = {
+        {"cra_weapon_m45", {{"cra_mag_8Rnd_12Gauge_Slug", 8}}}, 1,
+		{"cra_weapon_m45", {{"cra_mag_8Rnd_12Gauge_Pellets", 8}}}, 1,
+		{"cra_weapon_db_sawedoff", {{"2Rnd_12Gauge_Pellets", 8}}}, 1,
+		{"cra_weapon_db", {{"2Rnd_12Gauge_Slug", 8}}}, 1,
+		{QGVAR(HunterShotgun), {{"TCP_1Rnd_12Gauge_Shell_Pellets", 8}}}, 1
+    };
 	magazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Pellets"),MACRO_REPEAT_4("TCP_1Rnd_12Gauge_Shell_Slug"),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	linkedItems[] = {QGHELMET(cowboy),QGVEST(ranger_webbing),"TKE_ReconNVGFCF","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
@@ -303,4 +329,25 @@ class GUNIT(gunslinger): GUNIT(rifleman)
 	respawnWeapons[] = {QGWEAPON(M6G2),"Throw","Put"};
 	magazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
 	respawnMagazines[] = {MACRO_REPEAT_4(QGMAG(8Rnd_127x30_46)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
+};
+class GUNIT(officer): GUNIT(rifleman)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Officer";
+	CBA_headgearList[] = {
+		QGHELMET(cowboy_white),1
+	};
+	CBA_uniformList[] = {
+		"TKE_CombatUniRolledV2FCF_U_B",1
+	};
+	CBA_vestList[] = {
+		"TKE_FCFHArmour",1
+	};
+	CBA_primaryList[] = {};
+	CBA_handgunList[] = {
+        {"cra_weapon_comet", {{QGMAG(4rd_127x99), 8}}}, 1,
+		{"cra_weapon_comet_gold", {{QGMAG(4rd_127x99), 8}}}, 1
+    };
 };

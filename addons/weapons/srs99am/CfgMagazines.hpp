@@ -163,4 +163,11 @@ class CfgMagazines {
         displayNameShort = "Tracer (DIM)";
         ammo = QGAMMO(127x99_HVAP_Tracer_DIM);
     };
+    class GMAG(4rnd_127x99_IAP): TCP_4Rnd_127x99_Mag_APFSDS
+    {
+        displayname = "[12th] 12.7x99mm 4Rnd IAP Mag";
+        cra_logistics_arsenals_whitelists[] = {"UNSC"};
+        ammo = QGAMMO(127x99_IAP);
+        displayNameShort = "Incendiary AP";
+    };
 };

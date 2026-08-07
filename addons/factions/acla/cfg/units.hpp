@@ -9,7 +9,7 @@ class O_Soldier_base_F: SoldierEB
 class GUNIT(Base): O_Soldier_base_F
 {
 	scope = 1;
-	scopeArsenal = 1;
+	scopeCurator = 1;
 	author = AUTHOR;
 	displayName = "Base";
 	backpack = QGBACKPACK(netting);
@@ -208,8 +208,8 @@ class GUNIT(Base): O_Soldier_base_F
 };
 class GUNIT(rifleman): GUNIT(Base)
 {
-    scope = 2;
-    scopeArsenal = 2;
+    scope = 1;
+    scopeCurator = 1;
     author = AUTHOR;
     displayName = "Insurgent";
     weapons[] = {QGWEAPON(AK), "Throw", "Put"};
@@ -221,16 +221,16 @@ class GUNIT(rifleman): GUNIT(Base)
 };
 class GUNIT(medic): GUNIT(rifleman)
 {
-    scope = 2;
-    scopeArsenal = 2;
+    scope = 1;
+    scopeCurator = 1;
     author = AUTHOR;
     displayName = "Combat Medic";
     backpack = "B_AssaultPack_rgr_Medic";
 };
 class GUNIT(sniper): GUNIT(rifleman)
 {
-    scope = 2;
-    scopeArsenal = 2;
+    scope = 1;
+    scopeCurator = 1;
     author = AUTHOR;
     displayName = "Sniper";
     weapons[] = {QGWEAPON(cbs), "Throw", "Put"};

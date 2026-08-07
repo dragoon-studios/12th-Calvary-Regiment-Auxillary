@@ -26,6 +26,7 @@
 "cra_factions_rangerbrotherhood_unit_specialist", \
 "cra_factions_rangerbrotherhood_unit_raider", \
 "cra_factions_rangerbrotherhood_unit_gunslinger", \
+"cra_factions_rangerbrotherhood_unit_officer", \
 "cra_factions_rangerbrotherhood_offroad", \
 "cra_factions_rangerbrotherhood_offroad_lmg", \
 "cra_factions_rangerbrotherhood_offroad_at", \
@@ -35,6 +36,7 @@
 "cra_factions_rangerbrotherhood_trakker_ammo", \
 "cra_factions_rangerbrotherhood_trakker_box", \
 "cra_factions_rangerbrotherhood_trakker_fuel", \
+"cra_factions_rangerbrotherhood_Varsuk", \
 "cra_factions_rangerbrotherhood_helmet_cowboy_GH", \
 "cra_factions_rangerbrotherhood_helmet_cowboy_black_GH", \
 "cra_factions_rangerbrotherhood_helmet_cowboy_white_GH", \

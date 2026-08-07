@@ -1,6 +1,6 @@
 class CfgGroups
 {
-	class East
+	class Indep
 	{
 		// Faction
 		class EGVAR(faction,vfs)

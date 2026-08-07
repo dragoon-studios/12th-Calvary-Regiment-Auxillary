@@ -15,7 +15,11 @@ class CfgVehicles {
         visualTarget=1;
 		memoryPointDriverOptics = "PIP2_pos";
 		hiddenSelections[] = {"camo1","camo2","camo3"};
-		hiddenSelectionsTextures[] = {"Foundries\Splits_Vehicles\Pelican\data\H2_grey\body_co.paa","Foundries\Splits_Vehicles\Pelican\data\H2_grey\wings_and_gear_co.paa","Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
+		hiddenSelectionsTextures[] = {
+            "Foundries\Splits_Vehicles\Pelican\data\H2_grey\body_co.paa",
+            QPATHTOF(data\Pelican_WingsGear_co.paa),
+            "Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"
+        };
 		weapons[] = {"Laserdesignator_mounted","CMFlareLauncher","Splits_missiles_Anvil1"};
 		magazines[] = {"Laserbatteries","168Rnd_CMFlare_Chaff_Magazine","168Rnd_CMFlare_Chaff_Magazine","Splits_60Rnd_Anvil1_missiles"};
         VEHICLE_INVENTORY_LARGE;
@@ -107,9 +111,33 @@ class CfgVehicles {
 				displayName = "Grey";
 				cra_vehicles_scope = 1;
 				hiddenSelections[] = {"camo1","camo2","camo3"};
-				textures[] = {"Foundries\Splits_Vehicles\Pelican\data\H2_grey\body_co.paa","Foundries\Splits_Vehicles\Pelican\data\H2_grey\wings_and_gear_co.paa","Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
+				textures[] = {"Foundries\Splits_Vehicles\Pelican\data\H2_grey\body_co.paa",QPATHTOF(data\Pelican_WingsGear_co.paa),"Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
 				factions[] = {QEGVAR(faction,cra)};
 			};
+            class Enfield {
+                author = AUTHOR;
+                displayName = "Enfield";
+                cra_vehicles_scope = 1;
+                hiddenSelections[] = {"camo1","camo2","camo3"};
+                textures[] = {QPATHTOF(data\Pelican_Body_EjectorSeat_co.paa),QPATHTOF(data\Pelican_WingsGear_co.paa),"Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
+                factions[] = {QEGVAR(faction,cra)};
+            };
+            class EjectorSeat {
+                author = AUTHOR;
+                displayName = "Ejector Seat";
+                cra_vehicles_scope = 1;
+                hiddenSelections[] = {"camo1","camo2","camo3"};
+                textures[] = {QPATHTOF(data\Pelican_Body_Enfield_co.paa),QPATHTOF(data\Pelican_WingsGear_co.paa),"Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
+                factions[] = {QEGVAR(faction,cra)};
+            };
+            class Fenrir {
+                author = AUTHOR;
+                displayName = "Fenrir";
+                cra_vehicles_scope = 1;
+                hiddenSelections[] = {"camo1","camo2","camo3"};
+                textures[] = {QPATHTOF(data\Pelican_Body_Fenrir_co.paa),QPATHTOF(data\Pelican_WingsGear_co.paa),"Foundries\Splits_Vehicles\Pelican\data\H2_grey\weaponry_co.paa"};
+                factions[] = {QEGVAR(faction,cra)};
+            };
 			class Green{
 				author = AUTHOR;
 				displayName = "Green";

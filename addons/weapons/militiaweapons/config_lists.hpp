@@ -14,7 +14,9 @@
 "cra_weapon_huntingrifle", \
 "cra_weapon_sweeper", \
 "cra_weapon_jonhson_rifle", \
-"cra_weapon_pdfrm"
+"cra_weapon_pdfrm", \
+"cra_weapon_comet", \
+"cra_weapon_comet_gold"
 
 #define UNIT_LIST \
 "cra_weapon_br55_GH"

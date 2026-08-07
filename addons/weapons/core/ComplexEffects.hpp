@@ -94,6 +94,16 @@ class GVAR(gunfire_smoke_hp): GVAR(gunfire_smoke)
 
 class GVAR(Thermal_Impact)
 {
+	class Fire1
+	{
+		simulation = "particles";
+		type = "SmallFireBarrel";
+		position[] = {0,0,0};
+		intensity = 1;
+		interval = 1;
+		lifeTime = 6;
+		qualityLevel = 2;
+	};
 	class Light1
 	{
 		simulation="light";

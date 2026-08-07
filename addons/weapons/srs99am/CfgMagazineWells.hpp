@@ -26,7 +26,8 @@ class CfgMagazineWells {
             QGMAG(4rd_127x99_HVAP_Green),
             QGMAG(4rd_127x99_HVAP_Red),
             QGMAG(4rd_127x99_HVAP_Yellow),
-            QGMAG(4rd_127x99_HVAP_DIM)
+            QGMAG(4rd_127x99_HVAP_DIM),
+            QGMAG(4rnd_127x99_IAP)
         };
     };
 };

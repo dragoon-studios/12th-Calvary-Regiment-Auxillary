@@ -13,7 +13,7 @@ class GUNIT(bandit_1): I_C_Soldier_Bandit_1_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m7","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_m7","Throw","Put"};
@@ -47,7 +47,7 @@ class GUNIT(bandit_2): I_C_Soldier_Bandit_2_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     weapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
@@ -81,7 +81,7 @@ class GUNIT(bandit_3): I_C_Soldier_Bandit_3_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     headgearList[] = {
@@ -112,7 +112,7 @@ class GUNIT(bandit_4): I_C_Soldier_Bandit_4_F
     scope = 2;
     scopeCurator = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_MA37","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_MA37","Throw","Put"};
@@ -145,7 +145,7 @@ class GUNIT(bandit_5): I_C_Soldier_Bandit_5_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m392","Throw","Put"};
@@ -179,7 +179,7 @@ class GUNIT(bandit_6): I_C_Soldier_Bandit_6_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     displayName = "Smuggler";
@@ -214,7 +214,7 @@ class GUNIT(bandit_7): I_C_Soldier_Bandit_7_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     displayName = "Dealer";
@@ -249,7 +249,7 @@ class GUNIT(bandit_8): I_C_Soldier_Bandit_8_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m45","Throw","Put"};
@@ -283,7 +283,7 @@ class GUNIT(pilot): I_C_Pilot_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_M6G2","Throw","Put"};
@@ -329,7 +329,7 @@ class GUNIT(Para_1): I_C_Soldier_Para_1_F
     author = AUTHOR;
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_MA37","Throw","Put"};
@@ -356,7 +356,7 @@ class GUNIT(Para_2): I_C_Soldier_Para_2_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_MA40","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_MA40","Throw","Put"};
@@ -378,7 +378,7 @@ class GUNIT(Para_3): I_C_Soldier_Para_3_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m45","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_m45","Throw","Put"};
@@ -400,7 +400,7 @@ class GUNIT(Para_4): I_C_Soldier_Para_4_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_M731","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_M731","Throw","Put"};
@@ -425,7 +425,7 @@ class GUNIT(Para_5): I_C_Soldier_Para_5_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
     respawnWeapons[] = {"cra_weapon_m7",QGWEAPON(rpg7),"Throw","Put"};
@@ -447,7 +447,7 @@ class GUNIT(Para_6): I_C_Soldier_Para_6_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_MA37_GL","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_MA37_GL","Throw","Put"};
@@ -470,7 +470,7 @@ class GUNIT(Para_7): I_C_Soldier_Para_7_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_MA40","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_MA40","Throw","Put"};
@@ -489,7 +489,7 @@ class GUNIT(Para_8): I_C_Soldier_Para_8_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_m7","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_m7","Throw","Put"};
@@ -511,7 +511,7 @@ class GUNIT(Helipilot): I_C_Helipilot_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     weapons[] = {"cra_weapon_M6G2","Throw","Put"};
     respawnWeapons[] = {"cra_weapon_M6G2","Throw","Put"};
@@ -525,7 +525,7 @@ class GUNIT(Soldier_unarmed): I_C_Soldier_base_unarmed_F
     identityTypes[] = {"LanguageFRE_F","Head_Tanoan",QGVAR(vfs_gear),"LanguagePOL_F","Head_Enoch","Head_Euro","G_HAF_default","Head_Russian","Head_Asian","G_RUS_SF"};
     scope = 2;
     scopeCurator = 2;
-    side = 0;
+    side = 2;
     faction = QEGVAR(faction,vfs);
     headgearList[] = {
         "",2,

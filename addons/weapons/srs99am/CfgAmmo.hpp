@@ -133,4 +133,38 @@ class CfgAmmo {
     class GAMMO(127x99_HVAP_Tracer_DIM): GAMMO(127x99_HVAP_Tracer_Yellow) {
         nvgOnly = 1;
     };
+    class GAMMO(127x99_IAP): TCP_B_127x99_APFSDS
+    {
+        EGVAR(weapons_core,ammoType) = AMMOTYPE_FIRE;
+        explosionEffects  = QEGVAR(weapons_core,Thermal_Impact);
+        craterEffects = QEGVAR(weapons_core,Thermal_Impact);
+        class HitEffects
+        {
+            default_mat = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_Banana = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_Dead = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_green = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_Green_big = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_Palm = QEGVAR(weapons_core,Thermal_Impact);
+            Hit_Foliage_Pine = QEGVAR(weapons_core,Thermal_Impact);
+            hitBuilding = QEGVAR(weapons_core,Thermal_Impact);
+            hitConcrete = QEGVAR(weapons_core,Thermal_Impact);
+            hitFoliage = QEGVAR(weapons_core,Thermal_Impact);
+            hitGlass = QEGVAR(weapons_core,Thermal_Impact);
+            hitGlassArmored = QEGVAR(weapons_core,Thermal_Impact);
+            hitGroundHard = QEGVAR(weapons_core,Thermal_Impact);
+            hitGroundRed = QEGVAR(weapons_core,Thermal_Impact);
+            hitGroundSoft = QEGVAR(weapons_core,Thermal_Impact);
+            hitHay = QEGVAR(weapons_core,Thermal_Impact);
+            hitMan = QEGVAR(weapons_core,Thermal_Impact);
+            hitMetal = QEGVAR(weapons_core,Thermal_Impact);
+            hitMetalPlate = QEGVAR(weapons_core,Thermal_Impact);
+            hitPlastic = QEGVAR(weapons_core,Thermal_Impact);
+            hitRubber = QEGVAR(weapons_core,Thermal_Impact);
+            hitTyre = QEGVAR(weapons_core,Thermal_Impact);
+            hitVirtual = QEGVAR(weapons_core,Thermal_Impact);
+            hitWater = QEGVAR(weapons_core,Thermal_Impact);
+            hitWood = QEGVAR(weapons_core,Thermal_Impact);
+        };
+    };
 };

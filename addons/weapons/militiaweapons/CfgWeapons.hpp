@@ -808,4 +808,24 @@ class CfgWeapons {
 		magazines[] = {QGMAG(12rnd_10x31)};
 		magazineWell[] = {QGMAGWELL(12rnd_10x31)};
 	};
+	class optre_hgun_comet_F;
+	class optre_hgun_comet_gold_F;
+	class GWEAPON(comet): optre_hgun_comet_F
+	{
+		baseWeapon = QGWEAPON(comet);
+		scope = 2;
+		scopeCurator = 2;
+		displayName = "[12th] Comet Pistol";
+		magazines[] = {QGMAG(4rd_145x114_APFSDS)};
+		magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
+	};
+	class GWEAPON(comet_gold): optre_hgun_comet_gold_F
+	{
+		baseWeapon = QGWEAPON(comet_gold);
+		scope = 2;
+		scopeCurator = 2;
+		displayName = "[12th] Comet Pistol (Gold)";
+		magazines[] = {QGMAG(4rd_145x114_APFSDS)};
+		magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
+	};
 };

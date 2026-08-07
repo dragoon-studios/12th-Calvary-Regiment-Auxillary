@@ -32,7 +32,7 @@ class DefaultEventHandlers;
 class CfgFactionClasses {
 	class EGVAR(faction,vfs) {
 		displayName = "[12th] Venezian Freeport Syndicate";
-		side = 0;
+		side = 2;
 		priority = 1;
 	};
 };
