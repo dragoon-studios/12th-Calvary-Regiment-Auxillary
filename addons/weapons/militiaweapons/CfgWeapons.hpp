@@ -606,115 +606,115 @@ class CfgWeapons {
 			aiBurstTerminable = 1;
 		};
 	};
-	class GWEAPON(sweeper): GWEAPON(greaser)
-	{
-		picture = "\z\cra\addons\weapons\militiaweapons\icons\reising.paa";
-		magazines[] = {"cra_mag_60Rnd_5x23_Mag"};
-		magazineWell[] = {};
-		handAnim[]=
-		{
-			"OFP2_ManSkeleton",
-			"\z\cra\addons\weapons\militiaweapons\animations\M50_Idle.rtm"
-		};
-		model="\z\cra\addons\weapons\militiaweapons\data\models\M50.p3d";
-		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {QPATHTOF(data\models\ReisingM50_CO.paa)};
-		displayName = "[12th] Reising M50";
-		baseWeapon = QGWEAPON(sweeper);
-		reloadAction = "WBK_M50_Reload";
-		scope = 0;
-		class Single: Mode_SemiAuto
-		{
-			sounds[]=
-			{
-				"StandardSound"
-			};
-			class BaseSoundModeType
-			{
-			};
-			class StandardSound: BaseSoundModeType
-			{
-				soundSetShot[]=
-				{
-					"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
-				};
-			};
-			reloadTime = 0.025;
-			recoil = "recoil_single_primary_3outof10";
-			recoilProne = "recoil_single_primary_prone_3outof10";
-			dispersion = 0;
-			minRange=50;
-			minRangeProbab=0.30000001;
-			midRange=200;
-			midRangeProbab=0.69999999;
-			maxRange=350;
-			maxRangeProbab=0.050000001;
-			aiDispersionCoefX=0;
-			aiDispersionCoefY=0;
-			aiRateOfFire=2;
-			aiRateOfFireDistance=500;
-		};
-		class FullAuto: Mode_FullAuto
-		{
-			sounds[]=
-			{
-				"StandardSound"
-			};
-			class BaseSoundModeType
-			{
-			};
-			class StandardSound: BaseSoundModeType
-			{
-				soundSetShot[]=
-				{
-					"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
-				};
-			};
-			reloadTime = 0.09;
-			recoil = "recoil_auto_primary_3outof10";
-			recoilProne = "recoil_auto_primary_prone_3outof10";
-			dispersion = 0;
-			minRange=0;
-			minRangeProbab=0.1;
-			midRange=25;
-			midRangeProbab=0.69999999;
-			maxRange=70;
-			maxRangeProbab=0.050000001;
-			aiRateOfFire=0.0049999999;
-			aiRateOfFireDistance=70;
-			aiDispersionCoefY=3;
-			aiDispersionCoefX=2;
-		};
-		class single_medium_optics1: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 8;
-			aiRateOfFireDistance = 700;
-		};
-		class single_medium_optics2: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 5;
-			aiRateOfFireDistance = 500;
-		};
-		class single_far_optics1: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 5;
-			aiRateOfFireDistance = 500;
-		};
-		class fullauto_medium: FullAuto
-		{
-			showToPlayer = 0;
-			dispersion = 0.00087;
-			aiRateOfFire = 0.0049999999;
-			aiRateOfFireDistance = 500;
-			aiBurstTerminable = 1;
-		};
-	};
+	// class GWEAPON(sweeper): GWEAPON(greaser)
+	// {
+	// 	picture = "\z\cra\addons\weapons\militiaweapons\icons\reising.paa";
+	// 	magazines[] = {"cra_mag_60Rnd_5x23_Mag"};
+	// 	magazineWell[] = {};
+	// 	handAnim[]=
+	// 	{
+	// 		"OFP2_ManSkeleton",
+	// 		"\z\cra\addons\weapons\militiaweapons\animations\M50_Idle.rtm"
+	// 	};
+	// 	model="\z\cra\addons\weapons\militiaweapons\data\models\M50.p3d";
+	// 	hiddenSelections[] = {"camo"};
+	// 	hiddenSelectionsTextures[] = {QPATHTOF(data\models\ReisingM50_CO.paa)};
+	// 	displayName = "[12th] Reising M50";
+	// 	baseWeapon = QGWEAPON(sweeper);
+	// 	reloadAction = "WBK_M50_Reload";
+	// 	scope = 0;
+	// 	class Single: Mode_SemiAuto
+	// 	{
+	// 		sounds[]=
+	// 		{
+	// 			"StandardSound"
+	// 		};
+	// 		class BaseSoundModeType
+	// 		{
+	// 		};
+	// 		class StandardSound: BaseSoundModeType
+	// 		{
+	// 			soundSetShot[]=
+	// 			{
+	// 				"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
+	// 			};
+	// 		};
+	// 		reloadTime = 0.025;
+	// 		recoil = "recoil_single_primary_3outof10";
+	// 		recoilProne = "recoil_single_primary_prone_3outof10";
+	// 		dispersion = 0;
+	// 		minRange=50;
+	// 		minRangeProbab=0.30000001;
+	// 		midRange=200;
+	// 		midRangeProbab=0.69999999;
+	// 		maxRange=350;
+	// 		maxRangeProbab=0.050000001;
+	// 		aiDispersionCoefX=0;
+	// 		aiDispersionCoefY=0;
+	// 		aiRateOfFire=2;
+	// 		aiRateOfFireDistance=500;
+	// 	};
+	// 	class FullAuto: Mode_FullAuto
+	// 	{
+	// 		sounds[]=
+	// 		{
+	// 			"StandardSound"
+	// 		};
+	// 		class BaseSoundModeType
+	// 		{
+	// 		};
+	// 		class StandardSound: BaseSoundModeType
+	// 		{
+	// 			soundSetShot[]=
+	// 			{
+	// 				"WBK_MP3008_SoundSet","SMGSting_Tail_SoundSet","SMGSting_InteriorTail_SoundSet"
+	// 			};
+	// 		};
+	// 		reloadTime = 0.09;
+	// 		recoil = "recoil_auto_primary_3outof10";
+	// 		recoilProne = "recoil_auto_primary_prone_3outof10";
+	// 		dispersion = 0;
+	// 		minRange=0;
+	// 		minRangeProbab=0.1;
+	// 		midRange=25;
+	// 		midRangeProbab=0.69999999;
+	// 		maxRange=70;
+	// 		maxRangeProbab=0.050000001;
+	// 		aiRateOfFire=0.0049999999;
+	// 		aiRateOfFireDistance=70;
+	// 		aiDispersionCoefY=3;
+	// 		aiDispersionCoefX=2;
+	// 	};
+	// 	class single_medium_optics1: FullAuto
+	// 	{
+	// 		showToPlayer = 0;
+	// 		dispersion = 0.00087;
+	// 		aiRateOfFire = 8;
+	// 		aiRateOfFireDistance = 700;
+	// 	};
+	// 	class single_medium_optics2: FullAuto
+	// 	{
+	// 		showToPlayer = 0;
+	// 		dispersion = 0.00087;
+	// 		aiRateOfFire = 5;
+	// 		aiRateOfFireDistance = 500;
+	// 	};
+	// 	class single_far_optics1: FullAuto
+	// 	{
+	// 		showToPlayer = 0;
+	// 		dispersion = 0.00087;
+	// 		aiRateOfFire = 5;
+	// 		aiRateOfFireDistance = 500;
+	// 	};
+	// 	class fullauto_medium: FullAuto
+	// 	{
+	// 		showToPlayer = 0;
+	// 		dispersion = 0.00087;
+	// 		aiRateOfFire = 0.0049999999;
+	// 		aiRateOfFireDistance = 500;
+	// 		aiBurstTerminable = 1;
+	// 	};
+	// };
 	class GWEAPON(jonhson_rifle): arifle_AKS_F
 	{
 		recoil = "recoil_dmr_03";
@@ -722,7 +722,8 @@ class CfgWeapons {
 		discreteDistanceInitIndex = 0;
 		author = "WebKnight";
 		picture = "\z\cra\addons\weapons\militiaweapons\icons\jonhson.paa";
-		magazineWell[] = {"CBA_3006_Spring"};
+		magazines[] = {"cra_mag_8Rnd_127x30_46"};
+		magazineWell[] = {"cra_magwell_8Rnd_127x30_46"};
 		model="\z\cra\addons\weapons\militiaweapons\data\ncnr\JonhsonRifle.p3d";
 		hiddenSelections[] = {"camo"};
 		hiddenSelectionsTextures[] = {QPATHTOF(data\ncnr\honshonRifle_CO.paa)};
@@ -751,7 +752,7 @@ class CfgWeapons {
 			};
 			class StandardSound: BaseSoundModeType
 			{
-				soundSetShot[] = {"DMR03_Shot_SoundSet","DMR03_tail_SoundSet","DMR03_InteriorTail_SoundSet"};
+				soundSetShot[] = {"CRA_Magnum_SoundSet","TCP_M6_tail_SoundSet","TCP_M6_InteriorTail_SoundSet"};
 			};
 			reloadTime = 0.2;
 			recoil = "recoil_single_ebr";

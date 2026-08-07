@@ -13,9 +13,6 @@ class GUNIT(bj): GUNIT(Base)
 	linkedItems[] = {QGHELMET(bj),QGVEST(bj),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(bj),QGVEST(bj),"ItemMap","ItemCompass","ItemWatch","ItemRadio"};
     identityTypes[] = {QGVAR(Insurrectionist),"LanguageENG_F"};
-	headgearList[] = {
-		QGHELMET(bj),1
-	};
     model = "\OPTRE_Ins_Units\BJ\uniform.p3d";
     hiddenSelectionsTextures[] = {"\OPTRE_Ins_Units\BJ\data\BodySuit_CO.paa"};
     uniformClass = QGUNIFORM(bj);

@@ -9,14 +9,17 @@ class GUNIT(rifleman_w): GUNIT(rifleman)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(radio_w): GUNIT(radio)
 {
@@ -29,14 +32,17 @@ class GUNIT(radio_w): GUNIT(radio)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(autorifleman_w): GUNIT(autorifleman)
 {
@@ -49,14 +55,10 @@ class GUNIT(autorifleman_w): GUNIT(autorifleman)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
 };
 class GUNIT(marksman_w): GUNIT(marksman)
 {
@@ -69,14 +71,17 @@ class GUNIT(marksman_w): GUNIT(marksman)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(lightat_w): GUNIT(lightat)
 {
@@ -89,14 +94,17 @@ class GUNIT(lightat_w): GUNIT(lightat)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(lightaa_w): GUNIT(lightaa)
 {
@@ -109,14 +117,17 @@ class GUNIT(lightaa_w): GUNIT(lightaa)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(at_w): GUNIT(at)
 {
@@ -129,14 +140,17 @@ class GUNIT(at_w): GUNIT(at)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(aa_w): GUNIT(aa)
 {
@@ -149,14 +163,17 @@ class GUNIT(aa_w): GUNIT(aa)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(sniper_w): GUNIT(sniper)
 {
@@ -169,14 +186,17 @@ class GUNIT(sniper_w): GUNIT(sniper)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(medic_w): GUNIT(medic)
 {
@@ -189,14 +209,17 @@ class GUNIT(medic_w): GUNIT(medic)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(grenadier_w): GUNIT(grenadier)
 {
@@ -209,14 +232,17 @@ class GUNIT(grenadier_w): GUNIT(grenadier)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(engineer_w): GUNIT(engineer)
 {
@@ -229,14 +255,17 @@ class GUNIT(engineer_w): GUNIT(engineer)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };
 class GUNIT(squadleader_w): GUNIT(squadleader)
 {
@@ -249,12 +278,15 @@ class GUNIT(squadleader_w): GUNIT(squadleader)
     identityTypes[] = {QGVAR(Insurrectionist_Winter),QGVAR(Insurrectionist_Gear_Winter),"LanguageENG_F"};
 	linkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 	respawnLinkedItems[] = {QGHELMET(medium_w),QGVEST(medium_w),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	headgearList[] = {
+	CBA_headgearList[] = {
 		QGHELMET(medium_w), 0.9,
         "TCP_H_WatchCap_White", 0.2
 	};
-    model = "\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\CBUU_TacShirt.p3d";
-    hiddenSelections[] = {"camo","camo1","camo2","insignia","clan","shirtClosed","sleeve3QuarterRoll","sleeveHalfRoll","sleeveQuarterRoll","sleeveSlim","hands","foreArms","upperArms","pantshknees","pantsBloused","nameM43A","nameM43D","nameCH43A","affiliationBaseSec","affiliationGungnirS","affiliationGungnirL","affiliationODST","affiliationPatrolCap","affiliationUtilityCap","affiliationUtilityCover","rankM43A","rankM43D","bloodTypeBaseSec","bloodTypeGungnirS","bloodTypeGungnirL","bloodTypeODST","bloodTypeBREACHER","bloodTypeSHARPSHOOTER"};
-    hiddenSelectionsTextures[] = {"\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_TacShirt_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\White\CBUU_Pants_CO.paa","\TCP\Characters\BLUFOR\UNSC\Army\Uniforms\CBUU\data\camo\Black\CBUU_Gloves_CO.paa"};
-    uniformClass = QGUNIFORM(winter);
+    CBA_uniformList[] = {
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_White", 0.9,
+        "TCP_U_B_CBUU_TacShirt_Full_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Gloves_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_QuarterRoll_Unzipped_White", 0.6,
+        "TCP_U_B_CBUU_TacShirt_Full_Unzipped_White", 0.6
+    };
 };

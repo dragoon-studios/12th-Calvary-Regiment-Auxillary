@@ -15,17 +15,13 @@ class GUNIT(Base): O_Soldier_base_F
 	modelSides[] = {0, 1, 2, 3, 4, 5, 6, 7};
 	uniformClass = QGUNIFORM(Base);
 	backpack = "TCP_B_Marksman_3_M43_Medium_Rucksack_Assault_Green";
-	model = "\A3\characters_F\BLUFOR\b_soldier_01.p3d";
+	model = "\A3\Characters_F_Beta\INDEP\ia_soldier_01.p3d";
 	hiddenSelections[] = {"Camo","insignia"};
 	hiddenSelectionsTextures[] = {QPATHTOF(data\uniform.paa)};	
-	hiddenSelectionsMaterials[] = {"\TKE_Kuiper_Engagements\TKE_Uniforms\data\TKE_uniform.rvmat"};
 	faction = QEGVAR(faction,urf);
 	editorSubcategory = "EdSubcat_Personnel";
 	side = 0;
 	identityTypes[] = {QGVAR(Insurrectionist),QGVAR(Insurrectionist_Gear),"LanguageENG_F"};
-	class EventHandlers: DefaultEventHandlers {
-		init = "if (local (_this select 0)) then {[(_this select 0), [], nil] call BIS_fnc_unitHeadgear;};";
-	};
 	weapons[] = {QGVAR(MA5A),"Throw","Put"};
 	respawnWeapons[] = {QGVAR(MA5A),"Throw","Put"};
 	magazines[] = {MACRO_REPEAT_4(QGMAG(30rd_762x51)),"cra_weapons_grenades_M9_HandGrenade","cra_weapons_grenades_M9_HandGrenade"};
@@ -203,7 +199,23 @@ class GUNIT(Base): O_Soldier_base_F
 		};
 	};
 	BASICMEDICAL;
-	headgearList[] = {
+};
+
+class GUNIT(rifleman): GUNIT(Base)
+{
+	scope = 2;
+	scopeCurator = 2;
+	author = AUTHOR;
+	displayName = "Rifleman";
+	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
+	CBA_uniformList[] = {
+		QGUNIFORM(Base), 0.9,
+		QGUNIFORM(rolled), 0.6,
+		QGUNIFORM(tanktop), 0.6,
+		QGUNIFORM(tanktop_nogloves), 0.6
+	};
+	CBA_headgearList[] = {
 		QGHELMET(medium), 0.9,
 		QGHELMET(mediumv2), 0.6,
 		QGHELMET(mediumv3), 0.6,
@@ -235,18 +247,11 @@ class GUNIT(Base): O_Soldier_base_F
 		QGHELMET(mediumv29), 0.6,
 		QGHELMET(mediumv30), 0.6,
 		QGHELMET(mediumv31), 0.6,
-		QGHELMET(mediumv32), 0.6
+		QGHELMET(mediumv32), 0.6,
+		"TCP_H_PatrolCap_Olive", 0.2,
+		"TCP_H_UtilityCover_Woodland", 0.2,
+		"TCP_H_PatrolCap_Woodland", 0.2
 	};
-};
-
-class GUNIT(rifleman): GUNIT(Base)
-{
-	scope = 2;
-	scopeCurator = 2;
-	author = AUTHOR;
-	displayName = "Rifleman";
-	linkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
-	respawnLinkedItems[] = {QGHELMET(medium),QGVEST(medium),"cra_factions_urf_Spraycan","ItemMap","ItemCompass","ItemWatch","ItemRadio"};
 };
 class GUNIT(radio): GUNIT(rifleman)
 {
@@ -373,4 +378,35 @@ class GUNIT(engineer): GUNIT(rifleman)
 	scopeCurator = 2;
 	author = AUTHOR;
 	displayName = "Engineer";
+};
+
+
+// UniformUnits
+class GUNIT(rolled): GUNIT(Base)
+{
+	scope = 1;
+	scopeCurator = 1;
+	author = AUTHOR;
+	model = "\A3\Characters_F_Beta\INDEP\ia_soldier_02.p3d";
+	uniformClass = QGUNIFORM(rolled);
+};
+class GUNIT(tanktop): GUNIT(Base)
+{
+	scope = 1;
+	scopeCurator = 1;
+	author = AUTHOR;
+	model = "\a3\Characters_F_Enoch\Uniforms\I_E_Soldier_01_TankTop_F.p3d";
+	uniformClass = QGUNIFORM(tanktop);
+	hiddenSelections[] = {"camo1","camo2","camo3","insignia"};
+	hiddenSelectionsTextures[] = {"\WOLFoT_TcP\INS\Kos\U\Tee_Kos_2.paa",QPATHTOF(data\uniform.paa),"a3\characters_f_enoch\uniforms\data\i_e_soldier_01_gloves_camo_co.paa"};
+};
+class GUNIT(tanktop_nogloves): GUNIT(Base)
+{
+	scope = 1;
+	scopeCurator = 1;
+	author = AUTHOR;
+	hiddenSelections[] = {"camo1","camo2"};
+	model = "\A3\Characters_F_Exp\Syndikat\I_C_Soldier_Para_4_F.p3d";
+	uniformClass = QGUNIFORM(tanktop_nogloves);
+	hiddenSelectionsTextures[] = {"\WOLFoT_TcP\INS\Kos\U\Tee_Kos_2.paa",QPATHTOF(data\uniform.paa)};
 };

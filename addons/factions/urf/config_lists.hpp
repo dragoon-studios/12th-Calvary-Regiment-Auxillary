@@ -41,9 +41,13 @@
 "cra_factions_urf_helmet_bj", \
 "cra_factions_urf_helmet_juggernaut", \
 "cra_factions_urf_uniform_Base", \
+"cra_factions_urf_uniform_rolled", \
+"cra_factions_urf_uniform_tanktop", \
+"cra_factions_urf_uniform_tanktop_nogloves", \
 "cra_factions_urf_uniform_bj", \
 "cra_factions_urf_vest_light", \
 "cra_factions_urf_vest_medium", \
+"cra_factions_urf_vest_lightv2", \
 "cra_factions_urf_vest_bj", \
 "cra_factions_urf_vest_juggernaut", \
 "cra_factions_urf_MA5A", \
@@ -157,6 +161,9 @@
 "cra_factions_urf_unit_grenadier", \
 "cra_factions_urf_unit_squadleader", \
 "cra_factions_urf_unit_engineer", \
+"cra_factions_urf_unit_rolled", \
+"cra_factions_urf_unit_tanktop", \
+"cra_factions_urf_unit_tanktop_nogloves", \
 "cra_factions_urf_unit_bj", \
 "cra_factions_urf_unit_bjradio", \
 "cra_factions_urf_unit_bjautorifleman", \

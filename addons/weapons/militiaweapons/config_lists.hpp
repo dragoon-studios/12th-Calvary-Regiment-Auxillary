@@ -12,7 +12,6 @@
 "cra_weapon_db", \
 "cra_weapon_db_sawedoff", \
 "cra_weapon_huntingrifle", \
-"cra_weapon_sweeper", \
 "cra_weapon_jonhson_rifle", \
 "cra_weapon_pdfrm", \
 "cra_weapon_comet", \

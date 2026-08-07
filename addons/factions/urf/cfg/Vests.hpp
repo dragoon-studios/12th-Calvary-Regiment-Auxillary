@@ -17,6 +17,16 @@ class GVEST(medium): OPTRE_Ins_URF_Armor1{
         MEDIUM_VEST_PROTECTION;
     };
 };
+class GVEST(lightv2): GVEST(medium){
+    scope = 2;
+    scopeArsenal = 2;
+    author = AUTHOR;
+    displayName = "[12th] URF Light Vest v2";
+    hiddenSelectionsTextures[] = {QPATHTOF(data\plates_CO.paa),"","",""};
+    class ItemInfo: ItemInfo{
+        LIGHT_VEST_PROTECTION;
+    };
+};
 // class GVEST(heavy): TCP_V_M43A_GungnirL_1_Base{
 //     scope = 2;
 //     scopeArsenal = 2;

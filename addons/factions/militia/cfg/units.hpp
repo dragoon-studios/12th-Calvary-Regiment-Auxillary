@@ -406,6 +406,6 @@ class GUNIT(sharpshooter): GUNIT(Base)
     CBA_primaryList[] = {
         {"cra_weapon_pruner", {{"10Rnd_Mk14_762x51_Mag", 8}}}, 1,
 		{"cra_weapon_huntingrifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1,
-		{"cra_weapon_jonhson_rifle", {{"cra_mag_15rd_762x51_BTHP", 8}}}, 1
+		{"cra_weapon_jonhson_rifle", {{"cra_mag_8Rnd_127x30_46", 8}}}, 1
     };
 };
