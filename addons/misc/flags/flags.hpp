@@ -27,3 +27,9 @@ class GVAR(flag_bisexual): GVAR(flag_trans) {
         init = "(_this select 0) setFlagTexture 'z\cra\addons\misc\flags\data\flag_bi_co.paa'";
     };
 };
+class GVAR(flag_cado): GVAR(flag_trans) {
+    displayName = "Flag (Cado the Cat)";
+    class EventHandlers: DefaultEventhandlers {
+        init = "(_this select 0) setFlagTexture 'z\cra\addons\misc\flags\data\flag_cado_co.paa'";
+    };
+};
