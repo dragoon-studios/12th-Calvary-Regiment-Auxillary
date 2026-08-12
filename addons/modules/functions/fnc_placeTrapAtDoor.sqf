@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * Places traps/mines at garrison positions around a building
  * Uses a random mix of mine types for variety
  * Optionally spawns clutter to disguise traps

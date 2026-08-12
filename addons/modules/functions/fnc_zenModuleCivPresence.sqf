@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * ZEN Module: Civilian Presence
  * Starts or stops civ-only dynamic civilian presence using ZEN criteria.
  */

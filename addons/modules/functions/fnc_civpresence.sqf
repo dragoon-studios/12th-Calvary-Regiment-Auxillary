@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
-Function: dc_main_fnc_civpresence
+Function: cra_modules_fnc_civpresence
 
 Description:
     Starts the civilian presence system from a config preset.

@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 
 /*
-Function: mti_doors_fnc_getDoorAnim
+Function: cra_modules_fnc_getDoorAnim
 
 Description:
     Returns the animationName of the supplied door.
@@ -16,7 +16,7 @@ Return Value:
 
 Example:
     (begin example)
-        [ACE_Interaction_Target, 1, ""] call mti_doors_fnc_getDoorAnim;
+        [ACE_Interaction_Target, 1, ""] call cra_modules_fnc_getDoorAnim;
     (end)
 
 Author:

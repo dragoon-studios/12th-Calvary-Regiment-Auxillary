@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 
 /*
-Function: mti_doors_fnc_getHouseActions
+Function: cra_modules_fnc_getHouseActions
 
 Description:
     Scans the building type and returns memPoints and actions.
@@ -16,7 +16,7 @@ Return Value:
 
 Example:
     (begin example)
-        ["Land_i_House_Big_01_V1_F"] call mti_doors_fnc_getHouseActions;
+        ["Land_i_House_Big_01_V1_F"] call cra_modules_fnc_getHouseActions;
     (end)
 
 Author:

@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * ZEN Module: Unlock Doors in Area
  * Unlocks all doors in a selected area
  *
@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [getPos player, objNull] call z_cra_modules_fnc_zenModuleDoorUnlock
+ * [getPos player, objNull] call cra_modules_fnc_zenModuleDoorUnlock
  */
 
 params ["_position", "_attachedObject"];

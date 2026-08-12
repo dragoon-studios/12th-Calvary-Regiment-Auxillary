@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * Locks doors and optionally places traps in a specified area
  *
  * Arguments:

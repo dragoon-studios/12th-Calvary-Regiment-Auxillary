@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * ZEN Module: Lock Doors and Place Traps in Area
  * Opens a dialog to configure door locking and trap placement in a selected area
  *

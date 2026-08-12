@@ -1,6 +1,6 @@
 #include "..\script_component.hpp"
 /*
- * Author: 12th CRA
+ * Author: Ramsey
  * Unlocks doors and optionally removes traps in a specified area
  *
  * Arguments:
