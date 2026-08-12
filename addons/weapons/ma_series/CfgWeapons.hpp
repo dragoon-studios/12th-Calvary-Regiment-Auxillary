@@ -60,7 +60,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -71,7 +71,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -82,7 +82,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -93,7 +93,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -104,7 +104,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -166,7 +166,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -177,7 +177,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -188,7 +188,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -199,7 +199,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -210,7 +210,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -232,7 +232,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -243,7 +243,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -254,7 +254,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -265,7 +265,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -276,7 +276,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -298,7 +298,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -309,7 +309,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -320,7 +320,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -331,7 +331,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{
@@ -342,7 +342,7 @@ class CfgWeapons {
 		{
 			class SilencedSound
 			{
-				soundSetShot[] = {"CRA_MA37_SoundSet","TCP_MA37_tail_SoundSet","TCP_MA37_InteriorTail_SoundSet"};
+				soundSetShot[] = {"TCP_ARSup_Shot_SoundSet","TCP_ARSup_tail_SoundSet","TCP_ARSup_InteriorTail_SoundSet"};
 			};
 			class StandardSound
 			{

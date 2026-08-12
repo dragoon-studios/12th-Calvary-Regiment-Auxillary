@@ -1,4 +1,4 @@
-cra_weapons_m90s
+cra_weapons_m139
 ===================
 
 Blank template weapon subaddon.

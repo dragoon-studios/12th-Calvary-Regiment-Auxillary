@@ -4,6 +4,4 @@
 #define ITEM_LIST \
 
 #define UNIT_LIST \
-"cra_vehicles_warthog_base", \
-"cra_vehicles_warthog_troop", \
-"cra_vehicles_warthog_mongoose"
+"cra_vehicles_cargotruck_base"

@@ -1010,4 +1010,5 @@
 "cra_misc_flag_lesbian", \
 "cra_misc_flag_pride", \
 "cra_misc_flag_bisexual", \
+"cra_misc_flag_cado", \
 "cra_misc_babyfirstsr_GH"
