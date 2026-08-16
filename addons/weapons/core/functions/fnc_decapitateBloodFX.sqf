@@ -109,18 +109,20 @@ _gore setParticleRandom [
 _gore setDropInterval 0.01;
 
 
-[_blood, _gore] spawn {
+[_blood, _gore] call {
     params ["_blood", "_gore"];
 
-    sleep 0.2;
+    [{
+        params ["_gore"];
+        if (!isNull _gore) then {
+            deleteVehicle _gore;
+        };
+    }, [_gore], 0.2] call CBA_fnc_waitAndExecute;
 
-    if (!isNull _gore) then {
-        deleteVehicle _gore;
-    };
-
-    sleep 0.8;
-
-    if (!isNull _blood) then {
-        deleteVehicle _blood;
-    };
+    [{
+        params ["_blood"];
+        if (!isNull _blood) then {
+            deleteVehicle _blood;
+        };
+    }, [_blood], 0.8] call CBA_fnc_waitAndExecute;
 };

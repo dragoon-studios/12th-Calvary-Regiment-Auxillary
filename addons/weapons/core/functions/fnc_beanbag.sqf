@@ -8,22 +8,24 @@ _target setVariable [QGVAR(isbeanbagged), true, true];
 if !(isPlayer _target) then {
     _target call ace_common_fnc_disableAI;
 };
-private _effectsHandle = 0 spawn {};
+_target setVariable [QGVAR(effectsDone), true];
 if (isNull (objectParent _target)) then {
-    _effectsHandle = [_target, _duration] spawn {
-        params ["_target", "_duration"];
-        switch (stance _target) do {
-            default {
-                [_target, true, _duration, true] call ace_medical_fnc_setUnconscious;
-            };
+    _target setVariable [QGVAR(effectsDone), false];
+    switch (stance _target) do {
+        default {
+            [_target, true, _duration, true] call ace_medical_fnc_setUnconscious;
         };
-        sleep 1;
-        [_target] call ace_common_fnc_throwWeapon;
-        sleep 0.5;
     };
+    [{
+        params ["_target"];
+        [_target] call ace_common_fnc_throwWeapon;
+        [{
+            (_this select 0) setVariable [QGVAR(effectsDone), true];
+        }, [_target], 0.5] call CBA_fnc_waitAndExecute;
+    }, [_target], 1] call CBA_fnc_waitAndExecute;
 };
 [
-    {!((_this select 0) getVariable ["ACE_isUnconscious", false]) && (scriptDone (_this select 1))},
+    {!((_this select 0) getVariable ["ACE_isUnconscious", false]) && ((_this select 0) getVariable [QGVAR(effectsDone), false])},
     {(_this select 0) setVariable [QGVAR(isbeanbagged), false, true];},
-    [_target, _effectsHandle]
+    [_target]
 ] call CBA_fnc_waitUntilAndExecute;

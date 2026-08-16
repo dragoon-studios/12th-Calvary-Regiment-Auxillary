@@ -43,7 +43,7 @@ private _posAGL = ASLToAGL _position;
         [format ["Processed doors in %1m radius - %2%% lock chance%3", 
             round _radius, 
             round _lockChance,
-            if (_placeTraps) then {", traps placed"} else {""}
+            ["", ", traps placed"] select _placeTraps
         ]] call zen_common_fnc_showMessage;
     },
     {},

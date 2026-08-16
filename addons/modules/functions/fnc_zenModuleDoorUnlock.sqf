@@ -38,7 +38,7 @@ private _posAGL = ASLToAGL _position;
         // Notify Zeus
         [format ["Unlocked doors in %1m radius%2", 
             round _radius,
-            if (_removeTraps) then {", traps removed"} else {""}
+            ["", ", traps removed"] select _removeTraps
         ]] call zen_common_fnc_showMessage;
     },
     {},
