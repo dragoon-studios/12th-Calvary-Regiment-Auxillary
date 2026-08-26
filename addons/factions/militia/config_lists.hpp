@@ -20,4 +20,16 @@
 "cra_factions_militia_unit_smg_civ", \
 "cra_factions_militia_pickup", \
 "cra_factions_militia_m12", \
-"cra_factions_militia_m12_vbied"
+"cra_factions_militia_m12_vbied", \
+"cra_factions_militia_unit_Base_I", \
+"cra_factions_militia_unit_rifleman_i", \
+"cra_factions_militia_unit_marksman_i", \
+"cra_factions_militia_unit_shotgunner_i", \
+"cra_factions_militia_unit_AT_i", \
+"cra_factions_militia_unit_autorifleman_i", \
+"cra_factions_militia_unit_medic_i", \
+"cra_factions_militia_unit_sniper_i", \
+"cra_factions_militia_m12a", \
+"cra_factions_militia_m12a_m41", \
+"cra_factions_militia_m831a", \
+"cra_factions_militia_m274r"

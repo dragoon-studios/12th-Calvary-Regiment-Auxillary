@@ -38,6 +38,11 @@ class CfgFactionClasses {
 		side = 0;
 		priority = 1;
 	};
+    class EGVAR(faction,militia_indep) {
+        displayName = "[12th] Colonial Militia";
+        side = 2;
+        priority = 1;
+    };
 };
 
 class CfgEditorSubcategories {

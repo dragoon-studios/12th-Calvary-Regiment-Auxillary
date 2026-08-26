@@ -741,6 +741,21 @@ class CfgWeapons {
 			"this"
 		};
 		modes[] = {"Single"};
+		class WeaponSlotsInfo
+		{
+			allowedSlots[] = {901};
+			mass = 92;
+			class CowsSlot: asdg_OpticRail1913
+			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
+			};
+			class UnderBarrelSlot: asdg_UnderSlot
+			{
+				iconPosition[] = {0.0,0.45};
+				iconScale = 0.2;
+			};
+		};
 		class Single: Mode_SemiAuto
 		{
 			sounds[]=
@@ -828,5 +843,113 @@ class CfgWeapons {
 		displayName = "[12th] Comet Pistol (Gold)";
 		magazines[] = {QGMAG(4rd_145x114_APFSDS)};
 		magazineWell[] = {QGMAGWELL(4rd_127x99),QGMAGWELL(srs99am)};
+	};
+
+	class GWEAPON(mp50): arifle_AKS_F
+	{
+		discreteDistance[] = {100,200};
+		discreteDistanceInitIndex = 0;
+		model=QPATHTOF(data\mp40\mp40.p3d);
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\z\cra\addons\weapons\militiaweapons\data\mp40\MP41_CO.paa"};
+		hiddenSelectionsMaterials[] = {};
+		selectionfireanim="muzzleFlash";
+		handAnim[]=
+		{
+			"OFP2_ManSkeleton",
+			"\z\cra\addons\weapons\militiaweapons\data\mp40\MP41_Idle.rtm"
+		};
+		displayName = "[12th] MP-50";
+		magazineWell[] = {"MX_65x39","MX_65x39_Large","CBA_65x39_MX","CBA_65x39_MX_XL"};
+		baseWeapon = QGWEAPON(mp50);
+		muzzles[]=
+		{
+			"this"
+		};
+		class Single: Mode_SemiAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				SoundSetShot[] = {"SMGPDW2000_Shot_SoundSet","SMGPDW2000_Tail_SoundSet","SMGPDW2000_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.025;
+			recoil = "recoil_single_primary_3outof10";
+			recoilProne = "recoil_single_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=50;
+			minRangeProbab=0.30000001;
+			midRange=200;
+			midRangeProbab=0.69999999;
+			maxRange=350;
+			maxRangeProbab=0.050000001;
+			aiDispersionCoefX=0;
+			aiDispersionCoefY=0;
+			aiRateOfFire=2;
+			aiRateOfFireDistance=500;
+		};
+		class FullAuto: Mode_FullAuto
+		{
+			sounds[]=
+			{
+				"StandardSound"
+			};
+			class BaseSoundModeType
+			{
+			};
+			class StandardSound: BaseSoundModeType
+			{
+				SoundSetShot[] = {"SMGPDW2000_Shot_SoundSet","SMGPDW2000_Tail_SoundSet","SMGPDW2000_InteriorTail_SoundSet"};
+			};
+			reloadTime = 0.12;
+			recoil = "recoil_auto_primary_3outof10";
+			recoilProne = "recoil_auto_primary_prone_3outof10";
+			dispersion = 0;
+			minRange=0;
+			minRangeProbab=0.1;
+			midRange=25;
+			midRangeProbab=0.69999999;
+			maxRange=70;
+			maxRangeProbab=0.050000001;
+			aiRateOfFire=0.0049999999;
+			aiRateOfFireDistance=70;
+			aiDispersionCoefY=3;
+			aiDispersionCoefX=2;
+		};
+		class single_medium_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 8;
+			aiRateOfFireDistance = 700;
+		};
+		class single_medium_optics2: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class single_far_optics1: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 5;
+			aiRateOfFireDistance = 500;
+		};
+		class fullauto_medium: FullAuto
+		{
+			showToPlayer = 0;
+			dispersion = 0.00087;
+			aiRateOfFire = 0.0049999999;
+			aiRateOfFireDistance = 500;
+			aiBurstTerminable = 1;
+		};
 	};
 };

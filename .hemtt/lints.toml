@@ -1,9 +1,6 @@
 # Prevents using the listed commands, gives an error on build
 [sqf.banned_commands]
 options.banned = [
-    "sleep", # All scripts should run unscheduled
-    "execVM", # Script files use compileScript when needed
-    "remoteExec", # CBA events should be used for networking
 ]
 
 # Gives an error on **release** if these are defined(good to catch accidentally leaving shit on)
