@@ -40,4 +40,9 @@
 "cra_factions_koslovic_unit_breacher_w", \
 "cra_factions_koslovic_unit_grenadier_w", \
 "cra_factions_koslovic_unit_sniper_w", \
-"cra_factions_koslovic_unit_commissar_w"
+"cra_factions_koslovic_unit_commissar_w", \
+"cra_factions_koslovic_pickup", \
+"cra_factions_koslovic_pickupA", \
+"cra_factions_koslovic_van", \
+"cra_factions_koslovic_vanAmb", \
+"cra_factions_koslovic_ambulance"

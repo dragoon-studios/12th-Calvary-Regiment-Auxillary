@@ -45,4 +45,4 @@ class CfgEditorSubcategories {
     };
 };
 #include "CfgVehicles.hpp"
-
+#include "CfgGroups.hpp"

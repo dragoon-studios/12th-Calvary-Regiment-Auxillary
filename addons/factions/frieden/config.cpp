@@ -42,3 +42,4 @@ class CfgFactionClasses {
 
 #include "CfgVehicles.hpp"
 #include "CfgWeapons.hpp"
+#include "CfgGroups.hpp"

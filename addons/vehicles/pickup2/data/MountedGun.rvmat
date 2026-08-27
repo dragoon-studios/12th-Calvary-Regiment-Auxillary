@@ -21,7 +21,7 @@ PixelShaderID = "Super";
 VertexShaderID = "Super";
 class Stage1
 {
-	texture = "MEOP_vehicles\static\turretMach\data\Mountedgun01_nohq.paa";
+	texture = "z\cra\addons\vehicles\pickup2\data\Mountedgun01_nohq.paa";
 	uvSource = "tex";
 	class uvTransform
 	{

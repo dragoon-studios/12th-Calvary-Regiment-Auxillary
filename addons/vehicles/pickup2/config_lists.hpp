@@ -4,5 +4,11 @@
 #define ITEM_LIST \
 
 #define UNIT_LIST \
-"cra_vehicles_pickup_pickup", \
-"cra_vehicles_pickup_civ"
+"cra_vehicles_pickup2_VanBase_F", \
+"cra_vehicles_pickup2_VanBaseAmb_F", \
+"cra_vehicles_pickup2_PickupBase_F", \
+"cra_vehicles_pickup2_PickupBaseA_F", \
+"cra_vehicles_pickup2_civ", \
+"cra_vehicles_pickup2_civ_amb", \
+"cra_vehicles_pickup2_civ_ambulance", \
+"cra_vehicles_pickup2_civ_pickup"

@@ -23,10 +23,14 @@
 "cra_factions_frieden_unit_breacher", \
 "cra_factions_frieden_unit_grenadier", \
 "cra_factions_frieden_unit_sniper", \
-"cra_factions_frieden_unit_commissar", \
 "cra_factions_frieden_unit_raincoat_uniform", \
 "cra_factions_frieden_Wiesel3_AT", \
 "cra_factions_frieden_Wiesel3_MK", \
 "cra_factions_frieden_Wiesel3_A", \
 "cra_factions_frieden_Wiesel3_AA", \
-"cra_factions_frieden_Leopard"
+"cra_factions_frieden_Leopard", \
+"cra_factions_frieden_pickup", \
+"cra_factions_frieden_pickupA", \
+"cra_factions_frieden_van", \
+"cra_factions_frieden_vanAmb", \
+"cra_factions_frieden_ambulance"

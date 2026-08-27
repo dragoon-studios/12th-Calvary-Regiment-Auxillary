@@ -57,7 +57,7 @@ class Stage3
 };
 class Stage4
 {
-	texture = "MEOP_vehicles\empty_as.paa";
+	texture = "z\cra\addons\vehicles\pickup2\data\empty_as.paa";
 	uvSource = "tex";
 	class uvTransform
 	{
